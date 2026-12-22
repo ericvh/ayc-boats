@@ -50,6 +50,8 @@ export default {
   cockpit: { aft: 0.5, fwd: 3.75, half: 1.18, open: true, seatAft: 2.01, teak: true },
   trunk: { fwd: 8, half: 1.02, fwdH: 0.16, rake: 1 },
   toeRail: 'wood',
+  hatches: [[0, 7.45, 0.5], [0.55, 4.7, 0.3]],
+  sternSeats: false,
   // below
   cabin: { type: 'cruiser', wood: 0xb5804f, headroom: 1.88, bulkheadT: 0.34, sole: -0.38, aft: 2, head: 'aft', navSide: 'starboard', galleyTo: 5.75, main: 7.5, fore: 7.85, end: 9.7 },
   // colours

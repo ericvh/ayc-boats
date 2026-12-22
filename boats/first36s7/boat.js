@@ -48,6 +48,7 @@ export default {
   cockpit: { aft: 0.55, fwd: 3.7, half: 1.22, open: true },
   trunk: { fwd: 8, half: 1.1, fwdH: 0.2, rake: 0.9, frames: 'long', windows: [[4.05, 7, 0.24, 0.8]] },
   hatches: [[-0.5, 5.6], [0.5, 5.6]],
+  sternSeats: false,
   toeRail: 'alu',
   // below
   cabin: { type: 'cruiser', wood: 0x8f4f30, headroom: 1.9, bulkheadT: 0.34, sole: -0.38, aft: 1, head: 'aft', galleyTo: 5.7, main: 7.5, fore: 7.85, end: 9.8 },

@@ -50,12 +50,12 @@ export default {
   sheetEnds: [[-0.22, 2.96, 3.55], [0.22, 2.96, 3.55]],
   fit: { sheetS: 3.55, sheetY: 2.96, track: 0 },
   // deck and cockpit
-  cockpit: { aft: 0.3, fwd: 4, half: 1.45, well: 0.62, open: true },
+  cockpit: { aft: 0.3, fwd: 4, half: 1.45, well: 0.62, open: true, teak: true },
   trunk: { fwd: 8.4, half: 1.25, fwdH: 0.24, rake: 0.9, windows: [[4.35, 6.3, 0.3, 0.76], [6.45, 7.4, 0.34, 0.74]] },
   toeRail: 'alu',
   arch: { s: 3.55, y: 3 },
   // below
-  cabin: { type: 'cruiser', headroom: 1.98, sole: -0.42, aft: 2, head: 'aft', galleyLine: true, navSide: 'port', table: false, galleyTo: 5.8, main: 7.9, fore: 8.3 },
+  cabin: { type: 'cruiser', headroom: 1.98, sole: -0.42, aft: 2, head: 'aft', galleyLine: true, saloonT: 0.26, navSide: 'port', table: false, galleyTo: 5.8, main: 7.9, fore: 8.3 },
   // colours
   colours: { stripe: 0x3a3f46, boot: 0x3a3f46, cover: 0x8d949c, cushion: 0xb8b1a4 },
 };

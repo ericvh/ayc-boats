@@ -50,7 +50,7 @@ export default {
   toeRail: 'alu',
   hatches: [[0, 6.72, 0.5], [0.62, 4.85, 0.32]],
   // below
-  cabin: { type: 'cruiser', style: 'trad', headroom: 1.95, sole: -0.36, aft: 1, head: 'aft', saloon: 'u', dinette: 'starboard', navSide: 'port', galleyTo: 5.3, main: 6.6, fore: 6.95, end: 8.9 },
+  cabin: { type: 'cruiser', style: 'trad', headroom: 1.95, sole: -0.36, aft: 1, head: 'aft', saloonT: -0.22, saloon: 'u', dinette: 'starboard', navSide: 'port', galleyTo: 5.3, main: 6.6, fore: 6.95, end: 8.9 },
   // colours
   colours: { stripe: 0x24426c, boot: 0x24426c, cover: 0x24426c, cushion: 0x4d6a86 },
 };
