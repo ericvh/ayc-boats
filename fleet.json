@@ -17,6 +17,8 @@
   "lib/joinery.js",
   "lib/parts.js",
   "lib/rig.js",
+  "lib/rigparts.js",
+  "lib/rigsmall.js",
   "lib/shape.js",
   "lib/spec.js",
   "lib/trimaran.js"
