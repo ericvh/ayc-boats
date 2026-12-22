@@ -8,7 +8,7 @@ export default {
   id: 'southcoast21',
   name: 'South Coast 21',
   type: 'keelboat',
-  layout: 'small masthead sloop with long overhangs, fin keel and a cuddy cabin',
+  layout: 'small fractional sloop with long overhangs, a fin keel, a spade rudder and a cuddy cabin',
   // hull and weights
   loa: 6.5,
   lwl: 4.37,
@@ -26,8 +26,8 @@ export default {
   counter: 0.28,
   stem: 1.6,
   // keel, rudder and steering
-  keel: { centre: 3.2, chord: 1.02, rows: [[-0.1, 4.45, 3.2, 0.05], [-0.35, 4.1, 2.75, 0.07], [-0.62, 3.7, 2.22, 0.085], [-0.91, 3.3, 1.7, 0.085]] },
-  rudder: { s: 1.12, chord: 0.36, draft: 0.72, rows: [[-0.02, 1.18, 0.3, 0.06], [-0.38, 1.34, 0.44, 0.06], [-0.72, 1.5, 0.4, 0.06]] },
+  keel: { centre: 3.2, chord: 1.02, root: 1.3, tip: 0.74, sweep: 0.5 },
+  rudder: { s: 1.12, chord: 0.36, draft: 0.72 },
   tiller: { y: 0.86, length: 0.95 },
   outboard: { t: -0.4, y: 0.3 },
   // rig and sails
@@ -40,10 +40,11 @@ export default {
   ],
   fit: { sheetS: 0.25, sheetY: 0.8, track: 0.3 },
   // deck and cockpit
-  cockpit: { aft: 0.55, fwd: 2.55, half: 0.72, well: 0.3, sole: 0.2, seat: 0.5, coaming: 0.76 },
-  trunk: { half: 0.66, fwd: 4.85, aftH: 0.34, fwdH: 0.2, windows: [[2.85, 4.1, 0.34, 0.74]], hatch: 0.55 },
+  cockpit: { aft: 0.55, fwd: 2.55, half: 0.72, well: 0.3, sole: 0.2, seat: 0.5, coaming: 0.76, wood: true },
+  trunk: { half: 0.66, fwd: 4.85, aftH: 0.27, fwdH: 0.18, windows: [[2.95, 3.5, 0.3, 0.74], [3.72, 4.22, 0.3, 0.74]], hatch: 0.55 },
+  lifelines: false,
   // below
-  cabin: { type: 'cuddy', sole: -0.12, vee: 4.2, seat: 0.3, end: 5.4 },
+  cabin: { type: 'cuddy', sole: -0.08, vee: 4.2, seat: 0.26, end: 5.4, head: false },
   // colours
   colours: { stripe: 0xa3342c, boot: 0xa3342c, cover: 0xa3342c, bottom: 0x27323d },
 };

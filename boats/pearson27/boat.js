@@ -29,7 +29,7 @@ export default {
   tiller: { y: 1.26 },
   outboard: { t: -0.62, y: 0.5 },
   // rig and sails
-  rig: { I: 10.45, J: 3.29, P: 8.69, E: 3.14, spreaders: 1, sweep: 0.35, backstay: 'split', furler: true },
+  rig: { I: 10.45, J: 3.29, P: 8.69, E: 3.14, spreaders: 1, sweep: 0.35, backstay: 'split', furler: true, halyards: 'aft' },
   sails: [
     { id: 'jib', name: '100% jib', kind: 'jib', lp: 1 },
     { id: 'genoa', name: '135% genoa', kind: 'genoa', lp: 1.35 },
@@ -39,7 +39,8 @@ export default {
   fit: { track: 0.55, sheetS: 3.75, sheetY: 1.66, bar: 1.5 },
   // deck and cockpit
   cockpit: { fwd: 2.85 },
-  trunk: { fwd: 6.1, windows: [[3.2, 4.25], [4.4, 5.15]] },
+  trunk: { fwd: 6.1, frames: 'long', windows: [[3.25, 4.62, 0.34, 0.74], [5.02, 5.36, 0.3, 0.72, 'port']] },
+  ledAft: 2,
   toeRail: 'alu',
   // below
   cabin: { headroom: 1.83, sole: -0.27, head: 'aft' },

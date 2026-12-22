@@ -22,11 +22,11 @@ export default {
   widest: 0.45,
   transom: 0.7,
   freeboard: [0.94, 0.95, 1.2],
-  reverse: 0.14,
+  reverse: 0.05,
   // keel, rudder and steering
   keel: { centre: 4.05, chord: 1.2, root: 1.5, tip: 0.92, sweep: 0.46 },
   rudder: { s: 0.78, chord: 0.46, draft: 1 },
-  outboard: { t: -0.6, y: 0.5 },
+  outboard: { well: [0.2, 0.44, 0.3] },
   // rig and sails
   rig: { I: 10.52, J: 3.43, P: 8.74, E: 3.2, spreaders: 1, forwardLowers: true },
   sails: [
@@ -37,9 +37,12 @@ export default {
   // deck and cockpit
   cockpit: { fwd: 2.8 },
   trunk: { fwd: 6.05, half: 0.88, windows: [[3.12, 4.2], [4.35, 5.1]] },
-  toeRail: 'alu',
+  toeRail: 'low',
+  rubRail: 'alu',
+  fit: { bar: 0.975 },
   // below
-  cabin: { headroom: 1.85, sole: -0.33, galley: 'starboard', saloon: 'dinette', nav: false, quarter: false },
+  cabin: { headroom: 1.85, sole: -0.33, galley: 'starboard', galleyTo: 4.66, saloon: 'dinette', nav: false },
+  placeAt: { saloon: { s: 3.85 } },
   // colours
   colours: { stripe: 0x7c4a22, boot: 0x7c4a22, cover: 0x2f4d6a, cushion: 0x9c7d56 },
   sheerStripe: [0.15, 0.05, 0.025, 0.018],

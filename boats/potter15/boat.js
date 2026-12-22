@@ -43,12 +43,14 @@ export default {
   fit: { sheetS: 0.08, sheetY: 0.56, track: 0 },
   // deck and cockpit
   cockpit: { aft: 0.16, fwd: 1.75, half: 0.62, well: 0.3, sole: 0.1, seat: 0.36, coaming: 0.62 },
-  trunk: { half: 0.56, fwd: 3.75, halfFwd: 0.34, aftH: 0.36, fwdH: 0.26, rake: 0.2, lean: 0.12, hatch: 0.5, door: 0.24, windows: [[2.05, 2.75, 0.3, 0.74]] },
+  trunk: { half: 0.56, fwd: 3.75, halfFwd: 0.34, aftH: 0.44, fwdH: 0.3, rake: 0.2, lean: 0.12, hatch: 0.5, door: 0.24, windows: [[2.05, 2.75, 0.3, 0.74]] },
   toeRail: 'low',
   lifelines: false,
+  pulpit: true,
+  chine: 13,
   foreHatch: false,
   // below
-  cabin: { type: 'cuddy', sole: 0, vee: 3.1, seat: 0.18, end: 3.95, aisle: 0.16 },
+  cabin: { type: 'cuddy', sole: -0.06, vee: 3.1, seat: 0.18, end: 3.95, aisle: 0.16 },
   // colours
   colours: { stripe: 0x2a5b9c, boot: 0x2a5b9c, cover: 0x2a5b9c, bottom: 0xe8e6df, foil: 0xb9bec3 },
 };
