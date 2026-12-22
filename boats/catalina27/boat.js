@@ -41,4 +41,5 @@ export default {
   cabin: { headroom: 1.85, sole: -0.33 },
   // colours
   colours: { stripe: 0x7c4a22, boot: 0x7c4a22, cover: 0x2f4d6a, cushion: 0x9c7d56 },
+  sheerStripe: [0.15, 0.05, 0.025, 0.018],
 };

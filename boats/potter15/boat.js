@@ -29,7 +29,7 @@ export default {
   counter: 0.06,
   residuary: 'tub',
   // keel, rudder and steering
-  keel: { kind: 'board', up: 0.18, centre: 2.45, chord: 0.38, sweep: 0.05, top: 0.62, deckY: 0.35, ballastY: -0.5 },
+  keel: { kind: 'board', shape: 'plate', up: 0.18, centre: 2.45, chord: 0.38, sweep: 0.05, top: 0.62, deckY: 0.35, ballastY: -0.5 },
   rudder: { hung: true, s: -0.12, chord: 0.24, draft: 0.62, head: 0.62, top: 0.34 },
   tiller: { y: 0.7, length: 0.8 },
   outboard: { t: -0.4, y: 0.2 },

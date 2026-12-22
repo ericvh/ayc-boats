@@ -1,6 +1,7 @@
 // South Coast 21 (Carl Alberg, 1960s).
 // Published: LOA 21 ft 4 in, LWL 14 ft 4 in, beam 6 ft 11 in, draft 3 ft with the fin keel, 2,000 lb with 625 lb of ballast; I 22, J 7.3, P 24, E 10.5 ft; mainsail 126 and jib 80.3 sq ft; 39 in of headroom.
 // Estimated: hull sections, freeboard, the rudder, the layout and all positions.
+// Drawn, not published: the outline of the long keel with the rudder hung on it (keel.rows, rudder.rows), as Alberg's boats of those years have. The physics keeps the shorter chord.
 
 export default {
   // what she is
@@ -25,8 +26,8 @@ export default {
   counter: 0.28,
   stem: 1.6,
   // keel, rudder and steering
-  keel: { centre: 3.2, chord: 1.02, root: 1.4, tip: 0.72, sweep: 0.42 },
-  rudder: { s: 1.12, chord: 0.36, draft: 0.72 },
+  keel: { centre: 3.2, chord: 1.02, rows: [[-0.1, 4.45, 3.2, 0.05], [-0.35, 4.1, 2.75, 0.07], [-0.62, 3.7, 2.22, 0.085], [-0.91, 3.3, 1.7, 0.085]] },
+  rudder: { s: 1.12, chord: 0.36, draft: 0.72, rows: [[-0.02, 1.18, 0.3, 0.06], [-0.38, 1.34, 0.44, 0.06], [-0.72, 1.5, 0.4, 0.06]] },
   tiller: { y: 0.86, length: 0.95 },
   outboard: { t: -0.4, y: 0.3 },
   // rig and sails

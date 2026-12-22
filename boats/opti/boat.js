@@ -35,7 +35,7 @@ export default {
   engine: { n: 1, kw: 0, sep: 0 },
   // keel, rudder and steering
   keel: { kind: 'board', up: 0.12, centre: 1.35, chord: 0.28, sweep: 0, top: 0.42, deckY: 0.3, box: [1.18, 1.52, 0.3] },
-  rudder: { hung: true, s: -0.1, chord: 0.22, draft: 0.42, head: 0.36, top: 0.22 },
+  rudder: { hung: true, kick: false, s: -0.1, chord: 0.22, draft: 0.42, head: 0.36, top: 0.22 },
   tiller: { y: 0.42, length: 0.62, wood: false },
   // rig and sails
   rig: { kind: 'sprit', I: 2, J: 0.3, P: 1.73, E: 2, mast: 1.93, tack: 2.25, boom: 0.6, masthead: 2.42 },

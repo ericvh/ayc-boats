@@ -30,8 +30,10 @@ export default {
   residuary: 'dinghy',
   windage: { front: 0.55, side: 1.5, y: 0.5 },
   engine: { n: 1, kw: 0, sep: 0 },
+  rubRail: 'rubber',
+  chute: true,
   // keel, rudder and steering
-  keel: { kind: 'board', up: 0.18, centre: 2.15, chord: 0.34, sweep: 0.12, top: 0.4, deckY: 0.3, box: [1.75, 2.55, 0.34] },
+  keel: { kind: 'board', pivots: true, up: 0.18, centre: 2.15, chord: 0.34, sweep: 0.12, top: 0.4, deckY: 0.3, box: [1.75, 2.55, 0.34] },
   rudder: { hung: true, s: -0.12, chord: 0.24, draft: 0.62, head: 0.46, top: 0.3 },
   tiller: { y: 0.54, length: 0.95, wood: false },
   // rig and sails

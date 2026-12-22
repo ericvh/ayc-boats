@@ -42,4 +42,5 @@ export default {
   cabin: { type: 'cuddy', sole: -0.12, vee: 4.05, seat: 0.36, end: 5.75, aisle: 0.26 },
   // colours
   colours: { stripe: 0x2c5fa5, boot: 0x2c5fa5, cover: 0x2c5fa5, cushion: 0x8d7f63 },
+  sheerStripe: [0.15, 0.05, 0.025, 0.018],
 };

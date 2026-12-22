@@ -42,4 +42,5 @@ export default {
   cabin: { type: 'cruiser', headroom: 1.93, sole: -0.36, fore: 6.55 },
   // colours
   colours: { stripe: 0x1f4f8f, boot: 0x1f4f8f, cover: 0x1f4f8f, cushion: 0x55708f },
+  sheerStripe: [0.15, 0.05, 0.025, 0.018],
 };

@@ -33,6 +33,7 @@ export default {
   windage: { front: 0.4, side: 1, y: 0.42 },
   engine: { n: 1, kw: 0, sep: 0 },
   wet: { drain: 5 },
+  rubRail: 'trim',
   // keel, rudder and steering
   keel: { kind: 'board', up: 0.14, centre: 2.32, chord: 0.36, sweep: 0.03, top: 0.5, deckY: 0.3 },
   rudder: { hung: true, s: -0.11, chord: 0.26, draft: 0.5, head: 0.32, top: 0.2 },

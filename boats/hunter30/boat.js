@@ -1,6 +1,7 @@
 // Hunter 30 (John Cherubini, 1970s). The club's results do not give the year; this is the first Hunter 30.
 // Published: LOA 30 ft 5 in, LWL 25 ft 9 in, beam 10 ft 2 in, 9,700 lb with 4,100 lb of ballast; I 40, J 12.8, P 34.2, E 11.5 ft.
 // Estimated: draft (the deep keel, 5 ft 3 in), hull sections, freeboard, the layout inside and all positions.
+// Estimated too: the skeg ahead of the rudder, as the Cherubini Hunters have.
 
 export default {
   // what she is
@@ -25,7 +26,7 @@ export default {
   engine: { n: 1, kw: 11, sep: 0 },
   // keel, rudder and steering
   keel: { centre: 4.6, chord: 1.35, root: 1.7, tip: 1, sweep: 0.5 },
-  rudder: { s: 0.92, chord: 0.52, draft: 1.3 },
+  rudder: { s: 0.92, chord: 0.52, draft: 1.3, skeg: true },
   wheels: [0],
   // rig and sails
   rig: { I: 12.19, J: 3.9, P: 10.42, E: 3.5, spreaders: 1, forwardLowers: true, furler: true },

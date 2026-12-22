@@ -1,5 +1,6 @@
 // J/24. Published: LOA 24 ft, LWL 20 ft, beam 8 ft 11 in, draft 4 ft; I 26.25, J 9.5, P 28, E 9.75 ft. Weight, crew and sail areas are those of
 // an ORC certificate. Estimated: hull sections, freeboard, the layout inside and all positions.
+// Estimated too: the keel's sweep, from photographs of the class's swept fin.
 export default {
   // what she is
   id: 'j24',
@@ -24,7 +25,7 @@ export default {
   camber: 0.05,
   residuary: ['sport', 0.9],
   // keel, rudder and steering
-  keel: { centre: 3.75, chord: 0.86, root: 1.12, tip: 0.66, sweep: 0.42, le: 4.35 },
+  keel: { centre: 3.75, chord: 0.86, root: 1.12, tip: 0.66, sweep: 0.68, le: 4.35 },
   rudder: { hung: true, s: -0.16, chord: 0.38, draft: 0.95, head: 0.88, top: 0.62 },
   tiller: { y: 0.98, length: 1.15 },
   // rig and sails

@@ -27,6 +27,7 @@ export default {
   // keel, rudder and steering
   keel: { centre: 5.4, chord: 1.4, root: 1.7, tip: 1.1, sweep: 0.45 },
   rudder: { s: 1.05, chord: 0.5, draft: 1.65 },
+  propBlades: 2,
   wheels: [0],
   wheel: { r: 0.55 },
   // rig and sails
