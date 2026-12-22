@@ -10,7 +10,7 @@ export function extra(K, C, { D, L, S }) {
     for (const g of [0.22, A.deck - 0.09]) K.box(t - 0.014, t + 0.014, sp - 0.012, A.s0 + 0.004, g - 0.006, g + 0.006, C.steel);
     K.as(`rudder${i}`, () => {
       blade(K, C.foil, [[by - 0.03, sp - 0.02, c * 0.8, 0.09], [0.05, sp - 0.02, c, 0.09], [-dr * 0.6, sp - 0.03, c * 0.95, 0.09], [-dr * 0.9, sp - 0.02 - c * 0.1, c * 0.75, 0.09], [-dr, sp - 0.02 - c * 0.22, c * 0.5, 0.09]], { t, foot: 0.005, n: 8 });
-      for (const o of [-1, 1]) K.box(t + o * 0.017 - 0.002, t + o * 0.017 + 0.002, sp - c * 0.8, sp + 0.014, 0.17, by + 0.03, C.alu);      // the casting the blade lifts in
+      for (const o of [-1, 1]) K.box(t + o * 0.017 - 0.002, t + o * 0.017 + 0.002, sp - c * 0.72, sp + 0.014, A.deck - 0.12, by + 0.03, C.alu);      // the casting the blade lifts in
       K.rod([t, 0.18, sp], [t, A.deck - 0.03, sp], 0.005, C.steel, { seg: 6 }); K.rod([t - 0.022, 0.25, sp - c * 0.45], [t + 0.022, 0.25, sp - c * 0.45], 0.008, C.steel, { seg: 6 });
       K.rod([t, by, sp - c * 0.6], [t, by, sb], 0.014, C.black, { seg: 8 }); K.box(t - 0.018, t + 0.018, sb - 0.03, sb + 0.02, by - 0.016, by + 0.016, C.black);
     }, { at: [t, 0.2, sp] });
