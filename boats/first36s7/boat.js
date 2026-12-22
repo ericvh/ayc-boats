@@ -51,7 +51,7 @@ export default {
   sternSeats: false,
   toeRail: 'alu',
   // below
-  cabin: { type: 'cruiser', wood: 0x8f4f30, headroom: 1.9, bulkheadT: 0.34, sole: -0.38, aft: 1, head: 'aft', galleyTo: 5.7, main: 7.5, fore: 7.85, end: 9.8 },
+  cabin: { type: 'cruiser', wood: 0x8f4f30, headroom: 1.9, bulkheadT: 0.34, saloonT: 0.3, sole: -0.38, aft: 1, head: 'aft', galleyTo: 5.7, main: 7.5, fore: 7.85, end: 9.8 },
   // colours
   colours: { stripe: 0x18407c, boot: 0x18407c, cover: 0x18407c, cushion: 0x39577c },
 };

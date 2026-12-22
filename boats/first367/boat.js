@@ -53,7 +53,7 @@ export default {
   hatches: [[0, 7.45, 0.5], [0.55, 4.7, 0.3]],
   sternSeats: false,
   // below
-  cabin: { type: 'cruiser', wood: 0xb5804f, headroom: 1.88, bulkheadT: 0.34, sole: -0.38, aft: 2, head: 'aft', navSide: 'starboard', galleyTo: 5.75, main: 7.5, fore: 7.85, end: 9.7 },
+  cabin: { type: 'cruiser', wood: 0xb5804f, headroom: 1.88, bulkheadT: 0.34, saloonT: 0.3, sole: -0.38, aft: 2, head: 'aft', navSide: 'starboard', galleyTo: 5.75, main: 7.5, fore: 7.85, end: 9.7 },
   // colours
   colours: { stripe: 0xb42b2b, boot: 0xb42b2b, cover: 0x2b2f36, cushion: 0x3b5575 },
 };
