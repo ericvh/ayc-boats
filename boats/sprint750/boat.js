@@ -38,7 +38,7 @@ export default {
     beams: [2.55, 4.85],
     netY: 0.7,
     beamR: 0.1,
-    stays: true,
+    beam: 'fold',
   },
   rail: 2.42,
   heel: 12,

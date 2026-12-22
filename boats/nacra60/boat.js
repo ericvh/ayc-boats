@@ -1,6 +1,7 @@
 // Nacra 6.0 (NA).
 // Published: 20 ft long, 8 ft 6 in beam, 420 lb, draft 3 ft 2 in with the boards down; I 26.3, J 7, P 28, E 8 ft; about 264 sq ft of mainsail and jib and a spinnaker of about 260 sq ft.
 // Estimated: hull shape and all positions.
+// Drawn from what the class is known for: deep V hulls with a deck flange, daggerboards, a spinnaker pole from the front beam with a chute; the deck gear's places are estimated.
 
 export default {
   // what she is
@@ -25,6 +26,8 @@ export default {
     rear: 0.59,
     front: 3.35,
     forefoot: 0.6,
+    section: 'vee',
+    stripes: [[0.42, 0.86, 'stripe', 0.02, 0.72]],
   },
   trapeze: 2.33,
   windage: { front: 1.1, side: 2.2, y: 0.6 },
@@ -42,5 +45,5 @@ export default {
   ],
   sprit: 0.75,
   // colours
-  colours: { stripe: 0x1a1d21 },
+  colours: { stripe: 0x1a1d21, cover: 0x596069, grip: 0xd4d6d6 },
 };

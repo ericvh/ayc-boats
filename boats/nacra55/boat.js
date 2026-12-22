@@ -1,6 +1,7 @@
 // Nacra 5.5, sailed as a sloop. The club also has them with the mainsail alone (uni rig).
 // Published: 18 ft long, 8 ft 6 in beam.
 // Estimated: weight (172 kg, that of the 18 ft cats of her time), sail areas, hull shape, boards and all positions; no class sheet was found.
+// Drawn from what the class is known for: deep V hulls with a deck flange, daggerboards, kick-up rudders, a rotating mast with diamonds; the deck gear's places are estimated.
 
 export default {
   // what she is
@@ -25,6 +26,8 @@ export default {
     rear: 0.53,
     front: 3.05,
     forefoot: 0.6,
+    section: 'vee',
+    stripes: [[0.7, 0.86]],
   },
   trapeze: 2.34,
   windage: { front: 1.1, side: 2.2, y: 0.6 },
@@ -40,5 +43,5 @@ export default {
     { id: 'jib', name: 'Jib', kind: 'jib', area: 4.2, lp: 1, high: 0.35 },
   ],
   // colours
-  colours: { stripe: 0xc8322b },
+  colours: { stripe: 0xc8322b, cover: 0xb02e28, grip: 0xd4d6d6 },
 };
