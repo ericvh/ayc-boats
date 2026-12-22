@@ -61,7 +61,7 @@ export default {
   sprit: 1.1,
   fit: { sheetS: 0.24, sheetY: 0.9, track: 0.55 },
   // deck and cockpit
-  cockpit: { aft: 0.35, fwd: 2.75, half: 0.72, well: 0.32, sole: 0.28, rim: 0.08 },
+  cockpit: { aft: 0.35, fwd: 2.75, half: 0.72, well: 0.32, sole: 0.28, rim: 0.18 },
   trunk: { half: 0.6, fwd: 4.95, rake: 0.7, halfFwd: 0.32, aftH: 0.34, fwdH: 0.2, lean: 0.3, windows: [[3.05, 4, 0.34, 0.78]] },
   toeRail: 'none',
   lifelines: false,

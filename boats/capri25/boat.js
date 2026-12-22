@@ -1,6 +1,6 @@
 // Capri 25 (Catalina Yachts, 1978 to 1986).
 // Published: LOA 24 ft 7 in, LWL 19 ft 2 in, beam 9 ft 2 in, draft 4 ft 2 in, 2,785 lb with 900 lb of ballast; I 30.75, J 9.83, P 26.5, E 9.5 ft.
-// Estimated: hull sections, freeboard, the layout inside and all positions.
+// Estimated: hull sections, freeboard, the layout inside and all positions. She is a racer by her gear (style: 'racer'): lines led aft, split pushpit, black window gaskets.
 
 export default {
   // what she is
@@ -40,6 +40,7 @@ export default {
   cockpit: { aft: 0.45, fwd: 2.6, half: 0.98, well: 0.4, sole: 0.3, seat: 0.64, coaming: 0.9 },
   trunk: { half: 0.86, fwd: 5.4, aftH: 0.34, fwdH: 0.16, rake: 0.6, lean: 0.4, windows: [[2.95, 4.4, 0.28, 0.76]] },
   toeRail: 'alu',
+  style: 'racer',
   // below
   cabin: { type: 'cuddy', sole: -0.2, vee: 4.75, seat: 0.38, end: 6.5 },
   // colours
