@@ -1,7 +1,9 @@
-// South Coast 21 (Carl Alberg, 1960s).
-// Published: LOA 21 ft 4 in, LWL 14 ft 4 in, beam 6 ft 11 in, draft 3 ft with the fin keel, 2,000 lb with 625 lb of ballast; I 22, J 7.3, P 24, E 10.5 ft; mainsail 126 and jib 80.3 sq ft; 39 in of headroom.
-// Estimated: hull sections, freeboard, the rudder, the layout and all positions.
-// Drawn, not published: the outline of the long keel with the rudder hung on it (keel.rows, rudder.rows), as Alberg's boats of those years have. The physics keeps the shorter chord.
+// South Coast 21 (Carl Alberg, 1965; about 300 built by South Coast Seacraft to 1979).
+// Published dimensions: LOA 21 ft 4 in, LWL 14 ft 4 in, beam 6 ft 11 in, draft 3 ft, 2,000 lb with 625 lb of ballast; I 22, J 7.3, P 24, E 10.5 ft; mainsail 126 and jib 80.3 sq ft.
+// Published (Wikipedia, Good Old Boat, the club's fleet page): a fin keel and a spade rudder with a tiller; a fractional rig; a spoon bow
+// and a counter; glass fibre with wood trim; two berths and no galley or head; 39 in of headroom; a small outboard.
+// Estimated: hull sections, freeboard, the keel's and rudder's outlines, the wooden coaming boards on moulded seats, two oblong ports a
+// side, no lifelines, the cabin's height, and all positions.
 
 export default {
   // what she is

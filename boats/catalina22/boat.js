@@ -1,7 +1,11 @@
-// Catalina 22 (Frank Butler, 1969), the swing-keel boat.
-// Published: LOA 21 ft 6 in, LWL 19 ft 4 in, beam 7 ft 8 in, draft 5 ft down and 2 ft up, 2,250 lb with 550 lb in the keel; I 25.83, J 8, P 21, E 9.66 ft; 150 sq ft genoa.
-// Estimated: hull sections, freeboard, the layout inside and all positions. The pop-top is known (it is in every description of her); where it begins and ends is estimated.
-// Below (estimated): the dinette to port, the galley that slides out from under the cockpit shown as a unit to starboard, the keel's winch under the step.
+// Catalina 22 (Frank Butler, 1969), the first design, with the swing keel.
+// Published dimensions: LOA 21 ft 6 in, LWL 19 ft 4 in, beam 7 ft 8 in, draft 5 ft down and 2 ft up, 2,250 lb with 550 lb in the keel; I 25.83, J 8, P 21, E 9.66 ft; 150 sq ft genoa.
+// Published in reviews (Practical Sailor, whichsailboat.com): the pop-top on four struts (shown down); the cast iron keel's winch under
+// the companionway step; three shrouds a side and one pair of spreaders; the mainsheet to a traveller at the stern; a winch on each
+// coaming; the outboard on a bracket to port and a ladder to starboard; the locker under the port seat, opened at its after end, which
+// holds the fuel; the hatch in the foredeck and no anchor locker; aluminium-framed windows; three hatch boards; 4 ft 4 in of headroom.
+// Below: dinette to port, settee to starboard with the galley that slides out from under the cockpit, V-berth, the mast's post.
+// Estimated: hull sections, freeboard, where the pop-top begins and ends, the backstay's side, the rub rail, and all positions.
 
 export default {
   // what she is
@@ -37,12 +41,11 @@ export default {
   ],
   fit: { sheetS: 0.12, sheetY: 0.9, track: 0.2 },
   // deck and cockpit
-  cockpit: { aft: 0.3, fwd: 2.15, half: 0.86, well: 0.32, sole: 0.24, seat: 0.62, coaming: 0.9, lockers: [] },
-  trunk: { half: 0.76, fwd: 4.95, aftH: 0.4, fwdH: 0.26, windows: [[2.45, 3.5, 0.3, 0.72], [3.65, 4.25, 0.3, 0.7]], popTop: [2.2, 3.72] },
+  cockpit: { aft: 0.3, fwd: 2.15, half: 0.86, well: 0.32, sole: 0.24, seat: 0.62, coaming: 0.9, lockers: [[0.02, 0.34]], lockerSide: -1 },
+  trunk: { half: 0.76, fwd: 4.95, aftH: 0.4, fwdH: 0.26, windows: [[2.45, 3.5, 0.3, 0.72], [3.65, 4.25, 0.3, 0.7]], popTop: [2.2, 3.72], boards: 3 },
   toeRail: 'low',
   rubRail: 'alu',
   anchorLocker: false,
-  foreHatch: 4.5,
   vents: [],
   ladder: 0.42,
   // below

@@ -92,7 +92,6 @@
    "dir": "boats/catalina22",
    "files": [
     "boat.js",
-    "detail.js",
     "polars.js",
     "sailing.js"
    ]
