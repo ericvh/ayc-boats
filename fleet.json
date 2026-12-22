@@ -164,6 +164,7 @@
    "dir": "boats/catalina320",
    "files": [
     "boat.js",
+    "detail.js",
     "polars.js",
     "sailing.js"
    ]
@@ -174,6 +175,7 @@
    "dir": "boats/first36s7",
    "files": [
     "boat.js",
+    "detail.js",
     "polars.js",
     "sailing.js"
    ]
@@ -184,6 +186,7 @@
    "dir": "boats/first367",
    "files": [
     "boat.js",
+    "detail.js",
     "polars.js",
     "sailing.js"
    ]
