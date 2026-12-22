@@ -31,6 +31,7 @@ export default {
   stem: 0.8,
   camber: 0,
   residuary: 'tub',
+  chine: true,
   windage: { front: 0.4, side: 0.6, y: 0.4 },
   engine: { n: 1, kw: 0, sep: 0 },
   // keel, rudder and steering

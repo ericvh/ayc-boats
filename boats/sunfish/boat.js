@@ -30,6 +30,7 @@ export default {
   stem: 1.1,
   camber: 0.07,
   residuary: 'dinghy',
+  chine: true,
   windage: { front: 0.4, side: 1, y: 0.42 },
   engine: { n: 1, kw: 0, sep: 0 },
   wet: { drain: 5 },
