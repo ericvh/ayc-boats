@@ -7,7 +7,7 @@
 // a wooden tiller with an extension, a 4 m aluminium spinnaker pole, pulpit and lifelines permitted but not required, the outboard and its
 // bracket not carried when racing, three to five crew who may not hike. From her encyclopedia entry: a raked stem, a sharply reverse
 // transom, a spade rudder, a fin with a lead bulb, a minimal cabin for stowage.
-// Estimated: hull sections, freeboard, the little cabin, every position and size, the console's shape.
+// Estimated: hull sections, freeboard, the little cabin, every position and size, the console's shape, the width of the cockpit.
 
 export default {
   // what she is
@@ -51,7 +51,7 @@ export default {
     symmetric: { car: [0.8, 0.82, 0.7], stbd: [[0.45, 1.15, 4.65]] },
   },
   // deck and cockpit
-  cockpit: { flush: true, aft: 0.75, fwd: 4.35, half: 0.95, well: 0.42, sole: 0.26, footrest: false },
+  cockpit: { flush: true, aft: 0.75, fwd: 4.35, half: 0.95, well: 0.62, sole: 0.26, footrest: false },
   trunk: { half: 0.74, fwd: 7.3, halfFwd: 0.3, aftH: 0.24, fwdH: 0.1, rake: 0.8, lean: 0.5, hatch: 0.55, sill: 0.46, windows: [[4.7, 6.1, 0.3, 0.76]] },
   toeRail: 'low',
   lifelines: false,

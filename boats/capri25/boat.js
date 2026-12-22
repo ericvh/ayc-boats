@@ -45,6 +45,7 @@ export default {
   ],
   boomBlock: 0.62,
   fit: { sheetS: 1.55, sheetY: 0.86, track: 0.5, bar: 0.66 },
+  winch: [1.08, 1, 1.98],
   // deck and cockpit
   cockpit: { aft: 0.2, fwd: 2.6, half: 0.98, well: 0.4, sole: 0.3, seat: 0.64, coaming: 0.9, bridge: 0.3, counter: true },
   trunk: { half: 0.86, fwd: 5.5, halfFwd: 0.36, aftH: 0.3, fwdH: 0.07, rake: 0.9, lean: 0.4, windows: [[2.95, 4.4, 0.28, 0.76]], rails: 'teak', trim: 'teak' },

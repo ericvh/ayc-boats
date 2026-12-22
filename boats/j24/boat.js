@@ -6,7 +6,7 @@
 // transom with a fixed outboard bracket, a keel-stepped mast with three internal halyards, swept spreaders and lowers led aft of the mast,
 // a backstay adjuster, a sliding hatch with no hood, a forward hatch, four berths, a sink, and a portable icebox that is the companionway step.
 // Estimated: hull sections, freeboard, the keel's sweep, every position and size on deck and below, the cockpit lockers' lids, the handrails,
-// the one long window a side, the side the bracket is on.
+// the one long window a side, the stern rail in one piece, the side the bracket is on.
 export default {
   // what she is
   id: 'j24',

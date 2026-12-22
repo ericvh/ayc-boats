@@ -1,9 +1,9 @@
 // 11:Metre: what only she has. Published in her class rules (see boat.js): the cockpit console with the mainsheet's cleat on a riser and
 // the runners' winch, and the jib's track traveller on the foredeck. Estimated: their shapes, sizes and places.
 
-import { beam, block, cam, padeye, winch, range } from '../../lib/parts.js';
+import { beam, block, cam, padeye, winch, range, mix } from '../../lib/parts.js';
 
-export function extra(K, C, { D, L, G, S }) {
+export function extra(K, C, { D, L, G, R, S }) {
   const c = D.cockpit, dy = (s, t) => L.deckY(s, t), [, , ts] = S.fit.traveller, T = S.sheeting.jib.track;
   // the console on the sole ahead of the traveller: the riser with the mainsheet's ratchet block and cam on its after end, the winch for
   // the runners on top, cam cleats down each side for the backstay, the traveller and the fine tune
@@ -17,6 +17,9 @@ export function extra(K, C, { D, L, G, S }) {
   for (const sd of [-1, 1]) { const t = sd * (T.half + 0.08); K.box(t - 0.02, t + 0.02, at(t) - 0.025, at(t) + 0.025, ty, ty + 0.03, C.alu); }
   K.as('car_self', () => { K.box(-0.06, 0.06, T.s - 0.028, T.s + 0.028, ty + 0.018, ty + 0.038, C.alu); block(K, C, [0, ty + 0.075, T.s], 0.03); }, { at: [0, T.y, T.s] });
   for (const sd of [-1, 1]) {
+    // a checkstay from the mast half way up to the runner, which the builder has already led to the quarter
+    const ra = [sd * L.De(L.aft + 0.7) * 0.8, L.sheer(L.aft + 0.7) + 0.03, L.aft + 0.7], rb = [0, R.hounds - 0.06, R.at(R.hounds)], j = ra.map((v, i) => mix(v, rb[i], 0.42)), my = mix(R.neck, R.hounds, 0.52);
+    K.rod([sd * 0.03, my, R.at(my) - 0.07], j, 0.0022, C.steel, { seg: 4 });
     // the jib sheet's lead aft over the cabin house to its cleat, and the spinnaker's blocks on the quarter and amidships
     const u = sd * 0.3, s0 = c.fwd + 0.25; cam(K, C, u, G.roofY(s0, 0.3) + 0.002, s0); K.rod([u, G.roofY(s0 + 0.2, 0.3), s0 + 0.2], [u, G.roofY(s0 + 0.2, 0.3) + 0.016, s0 + 0.2], 0.012, C.black, { seg: 8 });
     for (const s of [S.sheeting.symmetric.car[2], c.fwd - 0.4]) { const v = sd * (L.De(s) - 0.1); padeye(K, C, v, dy(s, Math.abs(v)) + 0.002, s); block(K, C, [v, dy(s, Math.abs(v)) + 0.055, s], 0.03); }
