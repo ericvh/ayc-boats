@@ -27,7 +27,13 @@ export default {
     front: 3.05,
     forefoot: 0.6,
     section: 'vee',
-    stripes: [[0.7, 0.86]],
+    stripes: [[0.66, 0.84], [0.56, 0.61, 'boot']],
+    lip: 0.012,
+    flare: 1.22,
+    vee: 0.7,
+    tramp: { sides: 'track' },
+    castings: 'nacra',
+    bridleFoil: 0.66,
   },
   trapeze: 2.34,
   windage: { front: 1.1, side: 2.2, y: 0.6 },
@@ -43,5 +49,5 @@ export default {
     { id: 'jib', name: 'Jib', kind: 'jib', area: 4.2, lp: 1, high: 0.35 },
   ],
   // colours
-  colours: { stripe: 0xc8322b, cover: 0xb02e28, grip: 0xd4d6d6 },
+  colours: { stripe: 0xc8322b, boot: 0x1f3f7a, cover: 0xb02e28, grip: 0xd4d6d6, foil: 0xecebe6 },
 };

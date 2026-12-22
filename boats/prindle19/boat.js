@@ -28,7 +28,11 @@ export default {
     forefoot: 0.6,
     section: 'slab',
     stripes: [[0.76, 0.88], [0.62, 0.74, 'boot']],
-    tramp: { sides: 'lace', centre: true },
+    tramp: { sides: 'track', mesh: true },
+    asym: 0,
+    castings: 'prindle',
+    tip: 'round',
+    tuck: [1.2, 0.4],
   },
   trapeze: 2.33,
   windage: { front: 1.1, side: 2.2, y: 0.6 },
@@ -44,5 +48,5 @@ export default {
     { id: 'jib', name: 'Jib', kind: 'jib', area: 5.39, lp: 0.98, high: 0.35 },
   ],
   // colours
-  colours: { stripe: 0xe0a020, boot: 0xd4601e, cover: 0xe0a020, tramp: 0x26395c, deck: 0xf2efe2 },
+  colours: { stripe: 0xe0a020, boot: 0xd4601e, cover: 0xe0a020, tramp: 0x1c1d20, deck: 0xf2efe2, foil: 0xecebe6 },
 };

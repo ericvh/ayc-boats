@@ -28,6 +28,12 @@ export default {
     forefoot: 0.6,
     section: 'vee',
     stripes: [[0.42, 0.86, 'stripe', 0.02, 0.72]],
+    lip: 0.012,
+    flare: 1.22,
+    vee: 0.7,
+    tramp: { sides: 'track' },
+    castings: 'nacra',
+    bridleFoil: 0.66,
   },
   trapeze: 2.33,
   windage: { front: 1.1, side: 2.2, y: 0.6 },
@@ -45,5 +51,5 @@ export default {
   ],
   sprit: 0.75,
   // colours
-  colours: { stripe: 0x1a1d21, cover: 0x596069, grip: 0xd4d6d6 },
+  colours: { stripe: 0x1a1d21, cover: 0x596069, grip: 0xd4d6d6, foil: 0xecebe6 },
 };

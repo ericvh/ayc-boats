@@ -31,13 +31,17 @@ export default {
     stripes: [[0.5, 0.86, 'stripe', 0.3, 1], [0.3, 0.42, 'boot', 0.3, 0.92]],
     selfTack: true,
     tramp: { sides: 'track' },
+    castings: 'stock',
+    tip: 'square',
+    step: [0.5, 0.14, 0.25],
+    mastSec: [0.032, 0.15],
   },
   trapeze: 2.34,
   windage: { front: 1.1, side: 2.2, y: 0.6 },
   engine: { n: 1, kw: 0, sep: 0 },
   tuning: { rig: { upwind: 0.95, seal: 0.95 } },
   // keel, rudder and steering
-  keel: { kind: 'board', up: 0.2, centre: 2.65, chord: 0.2, top: 0.95 },
+  keel: { kind: 'board', up: 0.2, centre: 2.65, chord: 0.2 },
   rudder: { s: -0.14, chord: 0.2, draft: 0.75 },
   // rig and sails
   rig: { P: 8.5, E: 2.35, I: 6.2, J: 1.7, mast: 2.95, tack: 4.65, y0: 0.62, boom: 0.95, hounds: 6.9 },
@@ -48,5 +52,5 @@ export default {
   ],
   sprit: 1.2,
   // colours
-  colours: { stripe: 0x1a1d21, boot: 0xc23a2e, spar: 0x23262a, foil: 0x17191c, beam: 0x2a2d31, cover: 0xc23a2e, grip: 0xc9cccd },
+  colours: { stripe: 0x1a1d21, boot: 0xc23a2e, spar: 0x23262a, foil: 0x17191c, beam: 0x2a2d31, tiller: 0x1d1f22, cover: 0xc23a2e, grip: 0xc9cccd },
 };
