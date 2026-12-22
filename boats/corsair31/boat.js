@@ -39,6 +39,7 @@ export default {
     netY: 0.84,
     beamR: 0.1,
     beam: 'fold',
+    sternRake: 0.22,
     bowNet: 8,
   },
   rail: 3.02,
