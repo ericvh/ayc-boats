@@ -15,9 +15,11 @@ const sun = new THREE.DirectionalLight(0xfff2dd, 2.4); sun.position.set(9, 16, 7
 const water = new THREE.Mesh(new THREE.PlaneGeometry(80, 80).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ color: 0x4d7f95, transparent: true, opacity: 0.45, roughness: 0.3 })); scene.add(water);
 let shown = null;
 window.view = async (id, names) => {
-  const mod = await import(`/fleet/boats/${id}/index.js`); if (shown) scene.remove(shown.group);
+  // id: a boat of this fleet, or "sim:mono26" for one of the simulator's own, to compare with
+  const own = id.startsWith('sim:') ? id.slice(4) : null, mod = await import(own ? `/sim/src/boats/${own}/index.js` : `/fleet/boats/${id}/index.js`); if (shown) scene.remove(shown.group);
+  const SIM = own ? (await import('/sim/src/sail/specs.js')).SAILING[own] : null;
   const b = shown = mod.build(M); scene.add(b.group); b.group.updateMatrixWorld(true); sun.target.position.set(0, 0, -b.spec.loa / 2); sun.position.set(9, 16, 7 - b.spec.loa / 2);
-  const L = b.spec.loa, S = mod.SAILING, top = S.main.head[0], cam = new THREE.PerspectiveCamera(38, W / H, 0.04, 200), out = { tris: Math.round(b.tris), draws: b.draws, headroom: b.spec.headroom, places: b.places.length };
+  const L = b.spec.loa, S = mod.SAILING || SIM, top = S.main.head[0], cam = new THREE.PerspectiveCamera(38, W / H, 0.04, 200), out = { tris: Math.round(b.tris), draws: b.draws, headroom: b.spec.headroom, places: b.places.length };
   const V = {
     rig: () => { cam.fov = 40; cam.position.set(-top * 1.35, top * 0.55, -L * 0.45); cam.lookAt(0, top * 0.42, -L * 0.45); },
     side: () => { cam.fov = 24; cam.position.set(L * 2.1, 1.2, -L / 2); cam.lookAt(0, 0.1, -L / 2); },
@@ -27,6 +29,9 @@ window.view = async (id, names) => {
     top: () => { cam.fov = 40; cam.position.set(0, L * 1.25, -L / 2); cam.up.set(1, 0, 0); cam.lookAt(0, 0, -L / 2); },
   };
   for (const p of b.places) V[p.id] = () => { cam.fov = 75; const sit = b.spec.stoop && p.y < 0.4 ? 1.02 : 1.35, a = (-p.heading * Math.PI) / 180; cam.position.set(p.t, p.y + sit, -p.s); cam.lookAt(p.t - Math.sin(a), p.y + sit - 0.22, -p.s - Math.cos(a)); };
+  // a view of one's own: "cam:t,y,s:t,y,s:fov", the eye and what it looks at in boat coordinates (starboard, up, forward of the stern), fov optional
+  for (const n of names || []) if (n.startsWith('cam:')) { const [, from, to, fov = 45] = n.split(':'), [a, c] = [from, to].map((q) => q.split(',').map(Number)); V[n] = () => { cam.fov = +fov; cam.position.set(a[0], a[1], -a[2]); cam.lookAt(c[0], c[1], -c[2]); }; }
+  for (const n of names || []) if (!V[n]) throw new Error(`no view "${n}": ${Object.keys(V).join(', ')}`);
   const list = names || Object.keys(V), cols = Math.min(4, list.length), rows = Math.ceil(list.length / cols); r.setSize(cols * W, rows * H, false); r.setScissorTest(true);
   list.forEach((n, i) => { cam.up.set(0, 1, 0); V[n](); cam.updateProjectionMatrix(); water.visible = !['below'].includes(n) && !(b.places.some((p) => p.id === n && p.y < 0.35 && b.dry)); const x = (i % cols) * W, y = (rows - 1 - Math.floor(i / cols)) * H; r.setViewport(x, y, W, H); r.setScissor(x, y, W, H); r.render(scene, cam); });
   out.views = list; return out;

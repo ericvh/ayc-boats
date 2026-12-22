@@ -3,19 +3,47 @@
 // Estimated: hull sections, freeboard, the layout inside (the after cabins are only doors) and all positions.
 
 export default {
-  id: 'first367', name: 'Beneteau First 36.7', type: 'keelboat', layout: 'fractional cruiser-racer, bulb keel, one large wheel, open transom',
-  loa: 10.9, lwl: 9.22, beam: 3.45, draft: 2.2, weight: 5870, ballast: 1745, crew: { n: 7, kg: 80 },
-  sections: 'wide', overhang: 0.5, widest: 0.42, transom: 0.74, freeboard: [1.1, 1.13, 1.36], reverse: 0.42,
-  keel: { centre: 5.45, chord: 1.15, root: 1.35, tip: 1.0, sweep: 0.3, bulb: [1.9, 0.17], ballastY: -1.75 },
+  // what she is
+  id: 'first367',
+  name: 'Beneteau First 36.7',
+  type: 'keelboat',
+  layout: 'fractional cruiser-racer, bulb keel, one large wheel, open transom',
+  // hull and weights
+  loa: 10.9,
+  lwl: 9.22,
+  beam: 3.45,
+  draft: 2.2,
+  weight: 5870,
+  ballast: 1745,
+  crew: { n: 7, kg: 80 },
+  sections: 'wide',
+  overhang: 0.5,
+  widest: 0.42,
+  transom: 0.74,
+  freeboard: [1.1, 1.13, 1.36],
+  reverse: 0.42,
   residuary: ['surfer', 0.95],
-  rudder: { s: 1.05, chord: 0.5, draft: 1.85 }, wheels: [0], wheel: { r: 0.72, y: 1.42 },
+  engine: { n: 1, kw: 21, sep: 0 },
+  // keel, rudder and steering
+  keel: { centre: 5.45, chord: 1.15, root: 1.35, tip: 1, sweep: 0.3, bulb: [1.9, 0.17], ballastY: -1.75 },
+  rudder: { s: 1.05, chord: 0.5, draft: 1.85 },
+  wheels: [0],
+  wheel: { r: 0.72, y: 1.42 },
+  // rig and sails
   rig: { I: 14.15, J: 3.97, P: 13.85, E: 4.75, boom: 2.2, spreaders: 2, sweep: 0.4, vang: 'rod' },
   sails: [
     { id: 'jib', name: '105% jib', kind: 'jib', lp: 1.05 },
     { id: 'genoa', name: '150% genoa', kind: 'genoa', lp: 1.5 },
     { id: 'symmetric', kind: 'symmetric' },
   ],
-  cockpit: { aft: 0.5, fwd: 3.75, half: 1.18, open: true }, trunk: { fwd: 8.0, half: 1.02, fwdH: 0.16, rake: 1.0 }, cabin: { type: 'cruiser', headroom: 1.88, sole: -0.38, fore: 7.75 },
-  fit: { sheetS: 1.95, sheetY: 0.98, track: 0.75, bar: 0.86 }, boomBlock: 0.62, engine: { n: 1, kw: 21, sep: 0 }, toeRail: 'alu',
+  boomBlock: 0.62,
+  fit: { sheetS: 1.95, sheetY: 0.98, track: 0.75, bar: 0.86 },
+  // deck and cockpit
+  cockpit: { aft: 0.5, fwd: 3.75, half: 1.18, open: true },
+  trunk: { fwd: 8, half: 1.02, fwdH: 0.16, rake: 1 },
+  toeRail: 'alu',
+  // below
+  cabin: { type: 'cruiser', headroom: 1.88, sole: -0.38, fore: 7.75 },
+  // colours
   colours: { stripe: 0xb42b2b, boot: 0xb42b2b, cover: 0x2b2f36, cushion: 0x3b5575 },
 };

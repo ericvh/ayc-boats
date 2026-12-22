@@ -3,16 +3,42 @@
 // Estimated: the mainsail's area with its full roach, hull shape and all positions.
 
 export default {
-  id: 'prindle19', name: 'Prindle 19', type: 'cat', layout: '19 ft beach catamaran, boards, rotating mast, main and jib',
-  loa: 5.86, lwl: 5.64, beam: 2.59, draft: 0.63, weight: 175, crew: { n: 2, kg: 75 },
-  cat: { c: 1.08, half: 0.17, deck: 0.42, sheer: 0.06, beamY: 0.52, rear: 0.56, front: 3.25, forefoot: 0.6 },
-  kg: 0.45, trapeze: 2.33, keel: { kind: 'board', up: 0.13, centre: 2.6, chord: 0.28 },
+  // what she is
+  id: 'prindle19',
+  name: 'Prindle 19',
+  type: 'cat',
+  layout: '19 ft beach catamaran, boards, rotating mast, main and jib',
+  // hull and weights
+  loa: 5.86,
+  lwl: 5.64,
+  beam: 2.59,
+  draft: 0.63,
+  weight: 175,
+  crew: { n: 2, kg: 75 },
+  kg: 0.45,
+  cat: {
+    c: 1.08,
+    half: 0.17,
+    deck: 0.42,
+    sheer: 0.06,
+    beamY: 0.52,
+    rear: 0.56,
+    front: 3.25,
+    forefoot: 0.6,
+  },
+  trapeze: 2.33,
+  windage: { front: 1.1, side: 2.2, y: 0.6 },
+  engine: { n: 1, kw: 0, sep: 0 },
+  tuning: { rig: { upwind: 0.95, seal: 0.95 } },
+  // keel, rudder and steering
+  keel: { kind: 'board', up: 0.13, centre: 2.6, chord: 0.28 },
   rudder: { s: -0.14, chord: 0.2, draft: 0.75 },
+  // rig and sails
   rig: { P: 8.75, E: 2.52, I: 5.8, J: 1.9, mast: 3.25, tack: 5.15, y0: 0.62, boom: 0.95, hounds: 6.5 },
-  main: { area: 17.2, clew: [1.0, 0.73], boomMax: 65, battens: { n: 8, full: 8 } },
+  main: { area: 17.2, clew: [1, 0.73], boomMax: 65, battens: { n: 8, full: 8 } },
   sails: [
     { id: 'jib', name: 'Jib', kind: 'jib', area: 5.39, lp: 0.98, high: 0.35 },
   ],
-  windage: { front: 1.1, side: 2.2, y: 0.6 }, engine: { n: 1, kw: 0, sep: 0 }, tuning: { rig: { upwind: 0.95, seal: 0.95 } },
+  // colours
   colours: { stripe: 0xe0a020 },
 };

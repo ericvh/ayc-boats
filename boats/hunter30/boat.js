@@ -3,17 +3,43 @@
 // Estimated: draft (the deep keel, 5 ft 3 in), hull sections, freeboard, the layout inside and all positions.
 
 export default {
-  id: 'hunter30', name: 'Hunter 30', type: 'keelboat', layout: 'masthead sloop, fin keel, wheel steering, family cruiser',
-  loa: 9.27, lwl: 7.86, beam: 3.11, draft: 1.6, weight: 4400, ballast: 1860, crew: { n: 4, kg: 80 },
-  sections: 'cruiser', overhang: 0.55, widest: 0.46, transom: 0.7, freeboard: [1.06, 1.07, 1.34], reverse: 0.18,
-  keel: { centre: 4.6, chord: 1.35, root: 1.7, tip: 1.0, sweep: 0.5 },
-  rudder: { s: 0.92, chord: 0.52, draft: 1.3 }, wheels: [0],
+  // what she is
+  id: 'hunter30',
+  name: 'Hunter 30',
+  type: 'keelboat',
+  layout: 'masthead sloop, fin keel, wheel steering, family cruiser',
+  // hull and weights
+  loa: 9.27,
+  lwl: 7.86,
+  beam: 3.11,
+  draft: 1.6,
+  weight: 4400,
+  ballast: 1860,
+  crew: { n: 4, kg: 80 },
+  sections: 'cruiser',
+  overhang: 0.55,
+  widest: 0.46,
+  transom: 0.7,
+  freeboard: [1.06, 1.07, 1.34],
+  reverse: 0.18,
+  engine: { n: 1, kw: 11, sep: 0 },
+  // keel, rudder and steering
+  keel: { centre: 4.6, chord: 1.35, root: 1.7, tip: 1, sweep: 0.5 },
+  rudder: { s: 0.92, chord: 0.52, draft: 1.3 },
+  wheels: [0],
+  // rig and sails
   rig: { I: 12.19, J: 3.9, P: 10.42, E: 3.5, spreaders: 1, forwardLowers: true, furler: true },
   sails: [
     { id: 'genoa', name: '135% genoa', kind: 'genoa', lp: 1.35 },
     { id: 'symmetric', kind: 'symmetric' },
   ],
-  cockpit: { fwd: 3.05 }, trunk: { fwd: 6.7, half: 1.0 }, cabin: { type: 'cruiser', headroom: 1.9, sole: -0.36, fore: 6.45, galley: 'starboard' },
-  fit: { sheetS: 0.42, sheetY: 1.22, track: 0.55 }, engine: { n: 1, kw: 11, sep: 0 }, toeRail: 'wood',
+  fit: { sheetS: 0.42, sheetY: 1.22, track: 0.55 },
+  // deck and cockpit
+  cockpit: { fwd: 3.05 },
+  trunk: { fwd: 6.7, half: 1 },
+  toeRail: 'wood',
+  // below
+  cabin: { type: 'cruiser', headroom: 1.9, sole: -0.36, fore: 6.45, galley: 'starboard' },
+  // colours
   colours: { stripe: 0x8a2f2a, boot: 0x8a2f2a, cover: 0x7a2b2b, cushion: 0x8a6d5a },
 };

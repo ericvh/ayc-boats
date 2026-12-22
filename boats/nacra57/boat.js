@@ -3,16 +3,42 @@
 // Estimated: the sail areas (those of the later 570 taken), hull shape, skegs and all positions.
 
 export default {
-  id: 'nacra57', name: 'Nacra 5.7', type: 'cat', layout: '18 ft 6 in beach catamaran, boardless hulls, boomless mainsail, main and jib',
-  loa: 5.64, lwl: 5.45, beam: 2.59, draft: 0.42, weight: 170, crew: { n: 2, kg: 72 },
-  cat: { c: 1.08, half: 0.17, deck: 0.42, sheer: 0.06, beamY: 0.52, rear: 0.55, front: 3.1, forefoot: 0.6 },
-  kg: 0.45, trapeze: 2.33, keel: { kind: 'fixed', centre: 2.3, chord: 1.1 },
+  // what she is
+  id: 'nacra57',
+  name: 'Nacra 5.7',
+  type: 'cat',
+  layout: '18 ft 6 in beach catamaran, boardless hulls, boomless mainsail, main and jib',
+  // hull and weights
+  loa: 5.64,
+  lwl: 5.45,
+  beam: 2.59,
+  draft: 0.42,
+  weight: 170,
+  crew: { n: 2, kg: 72 },
+  kg: 0.45,
+  cat: {
+    c: 1.08,
+    half: 0.17,
+    deck: 0.42,
+    sheer: 0.06,
+    beamY: 0.52,
+    rear: 0.55,
+    front: 3.1,
+    forefoot: 0.6,
+  },
+  trapeze: 2.33,
+  windage: { front: 1.1, side: 2.2, y: 0.6 },
+  engine: { n: 1, kw: 0, sep: 0 },
+  tuning: { rig: { upwind: 0.95, seal: 0.95 } },
+  // keel, rudder and steering
+  keel: { kind: 'fixed', centre: 2.3, chord: 1.1 },
   rudder: { s: -0.14, chord: 0.2, draft: 0.75 },
+  // rig and sails
   rig: { P: 8.3, E: 2.35, I: 5.6, J: 1.6, mast: 3.1, tack: 4.85, y0: 0.62, boom: 0.95, hounds: 6.3, boomless: true },
   main: { area: 16.5, clew: [1.15, 0.75], boomMax: 65, battens: { n: 8, full: 8 } },
   sails: [
     { id: 'jib', name: 'Jib', kind: 'jib', area: 4.9, lp: 1, high: 0.35 },
   ],
-  windage: { front: 1.1, side: 2.2, y: 0.6 }, engine: { n: 1, kw: 0, sep: 0 }, tuning: { rig: { upwind: 0.95, seal: 0.95 } },
+  // colours
   colours: { stripe: 0x2456a8 },
 };

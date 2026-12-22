@@ -3,20 +3,43 @@
 // Estimated: hull sections, freeboard, the layout inside and all positions.
 
 export default {
-  id: 'catalina22', name: 'Catalina 22', type: 'keelboat', layout: 'masthead sloop with a swing keel, pop-top and dinette',
-  loa: 6.55, lwl: 5.89, beam: 2.34, draft: 1.52, weight: 1021, ballast: 249, crew: { n: 2, kg: 80 },
-  sections: 'cruiser', overhang: 0.12, widest: 0.44, transom: 0.8, freeboard: [0.76, 0.76, 0.98], reverse: 0,
+  // what she is
+  id: 'catalina22',
+  name: 'Catalina 22',
+  type: 'keelboat',
+  layout: 'masthead sloop with a swing keel, pop-top and dinette',
+  // hull and weights
+  loa: 6.55,
+  lwl: 5.89,
+  beam: 2.34,
+  draft: 1.52,
+  weight: 1021,
+  ballast: 249,
+  crew: { n: 2, kg: 80 },
+  sections: 'cruiser',
+  overhang: 0.12,
+  widest: 0.44,
+  transom: 0.8,
+  freeboard: [0.76, 0.76, 0.98],
+  reverse: 0,
+  // keel, rudder and steering
   keel: { kind: 'swing', type: 'swing', up: 0.61, centre: 3.3, le: 3.62, chord: 0.52, sweep: 0.5, ballastY: -0.85 },
-  rudder: { hung: true, s: -0.15, chord: 0.3, draft: 0.74, head: 0.86, top: 0.56 }, tiller: { y: 0.96, length: 1.0 },
+  rudder: { hung: true, s: -0.15, chord: 0.3, draft: 0.74, head: 0.86, top: 0.56 },
+  tiller: { y: 0.96, length: 1 },
+  outboard: { t: -0.5, y: 0.35 },
+  // rig and sails
   rig: { I: 7.87, J: 2.44, P: 6.4, E: 2.94, spreaders: 1, forwardLowers: true },
   sails: [
     { id: 'jib', name: '110% jib', kind: 'jib', lp: 1.1 },
     { id: 'genoa', name: '150% genoa', kind: 'genoa', lp: 1.5, area: 13.94 },
     { id: 'symmetric', kind: 'symmetric' },
   ],
+  fit: { sheetS: 0.12, sheetY: 0.9, track: 0.2 },
+  // deck and cockpit
   cockpit: { aft: 0.3, fwd: 2.15, half: 0.86, well: 0.32, sole: 0.24, seat: 0.62, coaming: 0.9 },
   trunk: { half: 0.76, fwd: 4.95, aftH: 0.4, fwdH: 0.26, windows: [[2.45, 3.5, 0.3, 0.72], [3.65, 4.25, 0.3, 0.7]] },
+  // below
   cabin: { type: 'cuddy', sole: -0.12, vee: 4.05, seat: 0.36, end: 5.75, aisle: 0.26 },
-  fit: { sheetS: 0.12, sheetY: 0.9, track: 0.2 }, outboard: { t: -0.5, y: 0.35 },
+  // colours
   colours: { stripe: 0x2c5fa5, boot: 0x2c5fa5, cover: 0x2c5fa5, cushion: 0x8d7f63 },
 };

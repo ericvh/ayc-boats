@@ -3,17 +3,44 @@
 // Estimated: hull shape and all positions.
 
 export default {
-  id: 'nacra60', name: 'Nacra 6.0', type: 'cat', layout: '20 ft beach catamaran, boards, rotating mast, main, jib and spinnaker',
-  loa: 6.1, lwl: 5.9, beam: 2.59, draft: 0.97, weight: 190, crew: { n: 2, kg: 75 },
-  cat: { c: 1.08, half: 0.175, deck: 0.42, sheer: 0.06, beamY: 0.52, rear: 0.59, front: 3.35, forefoot: 0.6 },
-  kg: 0.45, trapeze: 2.33, keel: { kind: 'board', up: 0.2, centre: 2.75, chord: 0.25 },
+  // what she is
+  id: 'nacra60',
+  name: 'Nacra 6.0',
+  type: 'cat',
+  layout: '20 ft beach catamaran, boards, rotating mast, main, jib and spinnaker',
+  // hull and weights
+  loa: 6.1,
+  lwl: 5.9,
+  beam: 2.59,
+  draft: 0.97,
+  weight: 190,
+  crew: { n: 2, kg: 75 },
+  kg: 0.45,
+  cat: {
+    c: 1.08,
+    half: 0.175,
+    deck: 0.42,
+    sheer: 0.06,
+    beamY: 0.52,
+    rear: 0.59,
+    front: 3.35,
+    forefoot: 0.6,
+  },
+  trapeze: 2.33,
+  windage: { front: 1.1, side: 2.2, y: 0.6 },
+  engine: { n: 1, kw: 0, sep: 0 },
+  tuning: { rig: { upwind: 0.95, seal: 0.95 } },
+  // keel, rudder and steering
+  keel: { kind: 'board', up: 0.2, centre: 2.75, chord: 0.25 },
   rudder: { s: -0.14, chord: 0.2, draft: 0.75 },
-  rig: { P: 8.55, E: 2.44, I: 8.0, J: 2.13, mast: 3.35, tack: 5.45, y0: 0.62, boom: 0.97, hounds: 7.0 },
+  // rig and sails
+  rig: { P: 8.55, E: 2.44, I: 8, J: 2.13, mast: 3.35, tack: 5.45, y0: 0.62, boom: 0.97, hounds: 7 },
   main: { area: 18.9, clew: [1.02, 0.91], boomMax: 65, battens: { n: 8, full: 8 } },
   sails: [
     { id: 'jib', name: 'Jib', kind: 'jib', area: 5.6, lp: 0.9, high: 0.35 },
     { id: 'spinnaker', name: 'Asymmetric spinnaker', kind: 'spinnaker', area: 24, foot: 3.6 },
   ],
-  windage: { front: 1.1, side: 2.2, y: 0.6 }, engine: { n: 1, kw: 0, sep: 0 }, tuning: { rig: { upwind: 0.95, seal: 0.95 } },
-  sprit: 0.75, colours: { stripe: 0x1a1d21 },
+  sprit: 0.75,
+  // colours
+  colours: { stripe: 0x1a1d21 },
 };

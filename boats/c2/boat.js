@@ -3,17 +3,44 @@
 // Estimated: hull shape, boards and all positions.
 
 export default {
-  id: 'c2', name: 'Goodall C2', type: 'cat', layout: 'Formula 18 catamaran, wave-piercing bows, main, self-tacking jib and spinnaker',
-  loa: 5.52, lwl: 5.5, beam: 2.6, draft: 1.3, weight: 180, crew: { n: 2, kg: 75 },
-  cat: { c: 1.09, half: 0.17, deck: 0.42, sheer: 0.06, beamY: 0.52, rear: 0.55, front: 2.95, forefoot: 0.6 },
-  kg: 0.45, trapeze: 2.34, keel: { kind: 'board', up: 0.2, centre: 2.65, chord: 0.2, top: 0.95 },
+  // what she is
+  id: 'c2',
+  name: 'Goodall C2',
+  type: 'cat',
+  layout: 'Formula 18 catamaran, wave-piercing bows, main, self-tacking jib and spinnaker',
+  // hull and weights
+  loa: 5.52,
+  lwl: 5.5,
+  beam: 2.6,
+  draft: 1.3,
+  weight: 180,
+  crew: { n: 2, kg: 75 },
+  kg: 0.45,
+  cat: {
+    c: 1.09,
+    half: 0.17,
+    deck: 0.42,
+    sheer: 0.06,
+    beamY: 0.52,
+    rear: 0.55,
+    front: 2.95,
+    forefoot: 0.6,
+  },
+  trapeze: 2.34,
+  windage: { front: 1.1, side: 2.2, y: 0.6 },
+  engine: { n: 1, kw: 0, sep: 0 },
+  tuning: { rig: { upwind: 0.95, seal: 0.95 } },
+  // keel, rudder and steering
+  keel: { kind: 'board', up: 0.2, centre: 2.65, chord: 0.2, top: 0.95 },
   rudder: { s: -0.14, chord: 0.2, draft: 0.75 },
+  // rig and sails
   rig: { P: 8.5, E: 2.35, I: 6.2, J: 1.7, mast: 2.95, tack: 4.65, y0: 0.62, boom: 0.95, hounds: 6.9 },
-  main: { area: 17, clew: [1.0, 0.6], boomMax: 65, battens: { n: 8, full: 8 } },
+  main: { area: 17, clew: [1, 0.6], boomMax: 65, battens: { n: 8, full: 8 } },
   sails: [
     { id: 'jib', name: 'Self-tacking jib', kind: 'jib', area: 4.15, lp: 0.85, high: 0.4 },
     { id: 'spinnaker', name: 'Asymmetric spinnaker', kind: 'spinnaker', area: 21, foot: 3.4 },
   ],
-  windage: { front: 1.1, side: 2.2, y: 0.6 }, engine: { n: 1, kw: 0, sep: 0 }, tuning: { rig: { upwind: 0.95, seal: 0.95 } },
-  sprit: 1.2, colours: { stripe: 0x1a1d21, spar: 0x23262a, foil: 0x17191c },
+  sprit: 1.2,
+  // colours
+  colours: { stripe: 0x1a1d21, spar: 0x23262a, foil: 0x17191c },
 };

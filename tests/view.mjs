@@ -1,4 +1,6 @@
-// Draws a contact sheet of a boat: node tests/view.mjs <id>[,<id>...] <folder for the pictures> [view,view,...]
+// Draws a contact sheet of a boat: node tests/view.mjs <id>[,<id>...] <folder for the pictures> [view;view;...]
+// Views: rig, side, below, quarter, bow, top, any of her places' ids, or cam:t,y,s:t,y,s[:fov] (eye, target; boat coordinates).
+// An id like sim:mono26 draws one of the simulator's own boats, to compare with.
 // The simulator's repository is taken to be beside this one (../boats); say SIM=/path/to/it if it is elsewhere.
 import { createServer } from 'node:http';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
@@ -21,8 +23,8 @@ await page.goto(`http://localhost:${server.address().port}/fleet/tests/view.html
 await mkdir(dir, { recursive: true });
 for (const id of ids.split(',')) {
   try {
-    const r = await page.evaluate(([id, n]) => window.view(id, n), [id, names ? names.split(',') : null]);
-    await writeFile(path.join(dir, `${id}.jpg`), Buffer.from(await page.evaluate(() => document.getElementById('c').toDataURL('image/jpeg', 0.85).split(',')[1]), 'base64')); console.log(id, JSON.stringify(r));
+    const r = await page.evaluate(([id, n]) => window.view(id, n), [id, names ? names.split(names.includes(';') || names.includes('cam:') ? ';' : ',') : null]);
+    await writeFile(path.join(dir, `${id.replace(':', '-')}.jpg`), Buffer.from(await page.evaluate(() => document.getElementById('c').toDataURL('image/jpeg', 0.85).split(',')[1]), 'base64')); console.log(id, JSON.stringify(r));
   } catch (e) { bad++; console.error(id, e.message.split('\n').slice(0, 4).join('\n')); }
 }
 await browser.close(); server.close(); process.exit(bad ? 1 : 0);
