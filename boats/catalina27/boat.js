@@ -5,7 +5,7 @@
 // sea hood, anchor well or roller on the early boats; handrails on the cabin top; the dinette layout with the galley alongside to port
 // and the dinette to starboard, quarter berths, the head forward; about six feet of headroom.
 // Estimated: hull sections, freeboard, the transom's rake, the well's size and that it is cut through the transom (as remembered, not
-// from a drawing), the windows' sizes, the rub rail, and all positions. Only one quarter berth is modelled, and her double lifelines are single.
+// from a drawing), the windows' sizes, the rub rail, and all positions. Only one quarter berth is modelled.
 
 export default {
   // what she is
@@ -45,10 +45,11 @@ export default {
   rubRail: 'alu',
   anchorLocker: false,
   anchor: false,
+  lifelines: 2,
   fit: { bar: 0.975 },
   // below
   cabin: { headroom: 1.85, sole: -0.33, galley: 'port', galleyTo: 4.66, saloon: 'dinette', nav: false },
-  placeAt: { saloon: { s: 3.85 } },
+  placeAt: { saloon: { s: 3.35 } },
   // colours
   colours: { stripe: 0x7c4a22, boot: 0x7c4a22, cover: 0x2f4d6a, cushion: 0x9c7d56 },
   sheerStripe: [0.15, 0.05, 0.025, 0.018],

@@ -7,7 +7,7 @@
 // a roller. Below: an open saloon with no forward cabin, settees running forward round a table that the mast's post comes through, the head
 // aft to starboard with the chart table ahead of it, the galley to port, six feet of headroom. She was sold with an inboard or an outboard.
 // Estimated: hull sections, freeboard, the windows (one long fixed light and an opening port a side), and all positions. Not modelled:
-// the double berth under the cockpit abaft the galley, the settees meeting at the bow (a locker is there instead), her double lifelines.
+// the double berth under the cockpit abaft the galley, the settees meeting at the bow (a locker is there instead).
 
 export default {
   // what she is
@@ -52,6 +52,8 @@ export default {
   foreHatch: 5.84,
   vents: [],
   winchR: 0.058,
+  winch: [1.13, 1.26, 2.38],
+  lifelines: 2,
   // below
   cabin: { headroom: 1.83, sole: -0.27, head: 'aft', galley: 'port', main: 5.9, vee: 5.92, arch: 0.3, table: 'leaf' },
   placeAt: { head: { t: -0.22 }, saloon: { s: 4.25, t: -0.12 } },

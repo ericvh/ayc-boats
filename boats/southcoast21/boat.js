@@ -45,9 +45,10 @@ export default {
   cockpit: { aft: 0.55, fwd: 2.55, half: 0.72, well: 0.3, sole: 0.2, seat: 0.5, coaming: 0.76, wood: 'coaming' },
   trunk: { half: 0.66, fwd: 4.85, aftH: 0.27, fwdH: 0.18, windows: [[2.95, 3.5, 0.3, 0.74], [3.72, 4.22, 0.3, 0.74]], hatch: 0.55 },
   lifelines: false,
+  rubRail: 'wood',
   // below
   cabin: { type: 'cuddy', sole: -0.08, vee: 4.2, seat: 0.26, end: 5.4, head: false },
-  placeAt: { saloon: { y: -0.35 }, vberth: { y: -0.35, t: 0.2, s: 3.75 } },
+  placeAt: { saloon: { y: -0.35, t: 0.17, s: 3.25 }, vberth: { y: -0.35, t: 0.2, s: 3.75 } },
   // colours
   colours: { stripe: 0xa3342c, boot: 0xa3342c, cover: 0xa3342c, bottom: 0x27323d },
 };

@@ -49,6 +49,7 @@ export default {
   anchorLocker: false,
   anchor: false,
   vents: [],
+  winch: [1.08, 1.19, 1.62],
   fit: { bar: 0.93 },
   // below
   cabin: { headroom: 1.73, sole: -0.3, galley: 'starboard', galleyTo: 3.4, saloon: 'dinette', dinette: 'port', quarter: false, main: 4.55, fore: 5.25, end: 7.05, post: false },
