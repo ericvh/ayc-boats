@@ -1,14 +1,17 @@
-// Prindle 19 (Geoff Prindle).
-// Published: 19 ft 3 in long, LWL 18 ft 6 in, beam 8 ft 6 in, draft 2 ft 1 in down and 5 in up, 385 lb; mainsail luff 8.75 and foot 2.52 m, jib luff 5.8 and foot 1.98 m, 58 sq ft.
-// Estimated: the mainsail's area with its full roach, hull shape and all positions.
-// Drawn from what the class is known for: slab-sided hulls with raked bows, centreboards that swing up (drawn sliding into the hulls), a trampoline in two halves laced to the hulls; the deck gear's places are estimated.
+// Prindle 19 (1985).
+// Published (sailboat data sheets): 19 ft 3 in long, LWL 18 ft 6 in, beam 8 ft 6 in, draft 2 ft 1 in down and 5 in up, 385 lb, symmetric hulls; mainsail luff 8.75 and foot 2.52 m, jib luff 5.8 and foot 1.98 m, 58 sq ft.
+// Published (a chandler's parts list for the 18-2 and 19): centreboards, a black mesh trampoline, left and right rudder castings, round-tip rudder blades, jib blocks on four-way
+// wires, double trapezes, a dolphin striker rod, diamond wires. Owners on thebeachcats.com: the boards are held down by shock cord and lifted by a line, the deck meets the hull at a hard angle.
+// (One data sheet says daggerboards; the parts list and the owners are followed.)
+// Estimated: the mainsail's area with its full roach, hull sections, her sheer, all positions. The centreboards cannot swing in the simulator: they slide up into the hulls, out of sight.
+// Stripes in the colours of her time are our own.
 
 export default {
   // what she is
   id: 'prindle19',
   name: 'Prindle 19',
   type: 'cat',
-  layout: '19 ft beach catamaran, boards, rotating mast, main and jib',
+  layout: '19 ft beach catamaran, centreboards, rotating mast, main and jib',
   // hull and weights
   loa: 5.86,
   lwl: 5.64,

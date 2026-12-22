@@ -1,7 +1,10 @@
-// Nacra 5.7.
-// Published: 18 ft 6 in long, 8 ft 6 in beam, 375 lb, no boards and no boom; the 570 Sport's sails are 16.55 and 4.9 m2.
-// Estimated: the sail areas (those of the later 570 taken), hull shape, skegs and all positions.
-// Drawn from what the class is known for: deep V hulls with skegs in place of boards, a mainsail without a boom sheeted from its clew, kick-up rudders; the deck gear's places are estimated.
+// Nacra 5.7 (1984).
+// Published (data sheets, first round): 18 ft 6 in long, 375 lb, no boards and no boom; the 570 Sport's sails are 16.55 and 4.9 m2. The beam here is 8 ft 6 in; other sheets give 8 ft (left: it is what she sails on).
+// Published (owners on thebeachcats.com): skeg hulls with no boards, a boomless mainsail on which sheet tension does the work of a boom, a big uncluttered trampoline,
+// a mast extrusion of 29 ft, longer rudders than the 5.2's, sharp bows; early boats were solid glass.
+// Estimated: the sail areas (those of the later 570 taken), hull sections, the skegs' outline, all positions.
+// From what the Nacras of her time are known for, not from a drawing: deep V hulls with flare and a deck lip, the plate with a row of holes at the clew, jib blocks on the
+// front beam, black rudder castings, a black trampoline in tracks. Hulls were often moulded in colour: yellow here, with our own stripes.
 
 export default {
   // what she is

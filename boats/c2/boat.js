@@ -1,7 +1,10 @@
-// Goodall C2, a Formula 18.
-// Published: 5.5 m long, 2.6 m beam, 180 kg, 9.1 m mast; mainsail 17, jib 4, spinnaker 21 m2.
-// Estimated: hull shape, boards and all positions.
-// Drawn from what the class is known for: wave-piercing bows with reverse stems and flat decks, a self-tacking jib on a curved track, a spinnaker chute on the pole; the deck gear's places are estimated.
+// Goodall C2, a Formula 18 (2010).
+// Published (the builder's owner's manual): 5.5 m long, 2.6 m beam, 180 kg, 9.1 m mast, draft 1.25 m; jib 4.15, spinnaker 21 m2. The trampoline in tracks on the hulls and a groove in
+// the front beam, laced to the rear beam, with toe straps and a halyard pocket; a striker strap over a post; the two boards joined by a cord; rudder stocks with a sprung lock-down rod, a
+// crossbar and extension; diamonds; the pole pinned to the front beam, braced from the bows and hung from the bridle, the chute strapped to it; spinnaker sheets through ratchets on the
+// decks and turning blocks on the front beam; the jib's sheet from its car by a cheek block on the pole.
+// Published (the builder's page): wave-piercing, high-volume stepped bows, high-aspect boards, a wing mast, a self-tacking jib, a carbon tiller, foam deck grip; mainsail 17 m2.
+// Estimated: hull sections, the step's height, boards' and rudders' outlines, all positions; the self-tacking track stands ahead of the beam on struts. Graphics are our own.
 
 export default {
   // what she is
@@ -34,7 +37,7 @@ export default {
     tramp: { sides: 'track' },
     castings: 'stock',
     tip: 'square',
-    step: [0.5, 0.14, 0.25],
+    step: [0.5, 0.22, 0.2],
     mastSec: [0.032, 0.15],
   },
   trapeze: 2.34,

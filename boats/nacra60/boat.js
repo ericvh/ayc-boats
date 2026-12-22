@@ -1,7 +1,8 @@
 // Nacra 6.0 (NA).
-// Published: 20 ft long, 8 ft 6 in beam, 420 lb, draft 3 ft 2 in with the boards down; I 26.3, J 7, P 28, E 8 ft; about 264 sq ft of mainsail and jib and a spinnaker of about 260 sq ft.
-// Estimated: hull shape and all positions.
-// Drawn from what the class is known for: deep V hulls with a deck flange, daggerboards, a spinnaker pole from the front beam with a chute; the deck gear's places are estimated.
+// Published (sailboat data sheets): 20 ft long, 8 ft 6 in beam, 420 lb, draft 3 ft 2 in with the boards down, twin daggerboards, a rotating mast, trapezes for two; Roy Seaman, 1988;
+// I 26.3, J 7, P 28, E 8 ft; about 264 sq ft of mainsail and jib and a spinnaker of about 260 sq ft. Owners' forums name the foil between the bows (as on the 5.5).
+// Estimated: hull sections and all positions; the pole's length and the chute's place (the North American boats carry a spinnaker on a pole with a snuffer).
+// From what the Nacras of her time are known for, not from a drawing: deep V hulls with flare and a deck lip, black rudder castings, a black trampoline in tracks, white boards. Stripes are our own.
 
 export default {
   // what she is

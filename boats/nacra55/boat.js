@@ -1,7 +1,10 @@
-// Nacra 5.5, sailed as a sloop. The club also has them with the mainsail alone (uni rig).
-// Published: 18 ft long, 8 ft 6 in beam.
-// Estimated: weight (172 kg, that of the 18 ft cats of her time), sail areas, hull shape, boards and all positions; no class sheet was found.
-// Drawn from what the class is known for: deep V hulls with a deck flange, daggerboards, kick-up rudders, a rotating mast with diamonds; the deck gear's places are estimated.
+// Nacra 5.5, sailed as a sloop (the 5.5 SL). The club also has them with the mainsail alone (uni rig).
+// Published (sailboat data sheets): 18 ft long, twin daggerboards, a rotating mast; Tom Roland and the Nacra design group, Performance Catamarans.
+// Published (a Nacra class measurement sheet): mast 8.86 m with the hounds 6.40 m up it, two trapeze wires, a mainsheet of 8:1 at most, and on the 5.5 a foil 1.32 m long
+// between the bows that the forestay comes down to. Owners' forums name the same bow foil on the 5.5 and the 6.0.
+// Estimated: weight (172 kg, that of the 18 ft cats of her time), sail areas, the 8 ft 6 in beam taken in the first round (some sheets give 8 ft), hull sections, all positions.
+// From what the Nacras of her time are known for, not from a drawing: deep V hulls with flare and a deck lip, black rudder castings with round arms, round beams in
+// saddles, a black trampoline in tracks on the hulls, white boards and blades. Stripes are our own.
 
 export default {
   // what she is
