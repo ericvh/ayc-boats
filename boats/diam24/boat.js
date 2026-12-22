@@ -57,7 +57,7 @@ export default {
   rudder: { hung: true, s: -0.15, chord: 0.26, draft: 1, head: 0.72, top: 0.52, draw: false },
   tiller: { y: 0.8, length: 1.15, wood: false },
   // rig and sails
-  rig: { I: 9, J: 2.55, P: 10.8, E: 2.9, tack: 6.95, boom: 1.3, spreaders: 1, sweep: 1.1, chainAt: [2.51, 0.66, 3.35], rake: 0.35 },
+  rig: { I: 9, J: 2.55, P: 10.8, E: 2.9, tack: 6.95, boom: 1.3, spreaders: 1, sweep: 1.1, chainAt: [2.51, 0.66, 3.35], rake: 0.35, furler: true },
   main: { area: 24, battens: { n: 6, full: 6 }, boomMax: 70 },
   sails: [
     { id: 'jib', name: 'Jib', kind: 'jib', area: 9.5, lp: 1.1 },
@@ -78,7 +78,7 @@ export default {
   toeRail: 'none',
   lifelines: false,
   foreHatch: false,
-  places: [{ id: 'helm', label: 'At the tiller extension', t: 1.8, s: 2.7, y: 0.57, heading: -10 }],
+  places: [{ id: 'helm', label: 'At the tiller extension', t: 1.8, s: 2.7, y: 0.57, heading: -10 }, { id: 'foredeck', label: 'Foredeck', t: 0.1, s: 5.3, y: 0.73, heading: 0 }],
   // colours
   colours: { hull: 0xf5f5f3, stripe: 0x1a1d21, boot: 0xd13a30, cover: 0x23272d, spar: 0x17191c, foil: 0x17191c, bottom: 0xf5f5f3 },
 };
