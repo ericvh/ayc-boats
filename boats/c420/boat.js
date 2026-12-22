@@ -1,6 +1,6 @@
 // Club 420, the stouter American version of the 420.
 // Published: 4.20 m long, beam 1.63 m, draft 0.97 m, 100 kg, mast 6.26 m; mainsail 7.45, jib 2.8, spinnaker 8.83 m2.
-// Estimated: 8 kg of sails, the sections, side tanks and all positions.
+// Estimated: 8 kg of sails, the sections, side tanks and all positions. The crew's trapeze, the pole and the spinnaker bags are the class's; where they hang is estimated.
 
 export default {
   // what she is
@@ -53,6 +53,7 @@ export default {
   lifelines: false,
   foreHatch: false,
   straps: [-0.22, 0.22],
+  kit: { trapeze: true },
   // colours
   colours: { boot: 0xf3f2ee, bottom: 0xf3f2ee, stripe: 0xb02a2a, cover: 0xf2f1ec, foil: 0xf0efe9 },
   sheerStripe: null,
