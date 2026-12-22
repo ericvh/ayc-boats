@@ -1,6 +1,7 @@
 // Nacra 5.7.
 // Published: 18 ft 6 in long, 8 ft 6 in beam, 375 lb, no boards and no boom; the 570 Sport's sails are 16.55 and 4.9 m2.
 // Estimated: the sail areas (those of the later 570 taken), hull shape, skegs and all positions.
+// Drawn from what the class is known for: deep V hulls with skegs in place of boards, a mainsail without a boom sheeted from its clew, kick-up rudders; the deck gear's places are estimated.
 
 export default {
   // what she is
@@ -25,6 +26,8 @@ export default {
     rear: 0.55,
     front: 3.1,
     forefoot: 0.6,
+    section: 'vee',
+    stripes: [[0.74, 0.86], [0.62, 0.68]],
   },
   trapeze: 2.33,
   windage: { front: 1.1, side: 2.2, y: 0.6 },
@@ -40,5 +43,5 @@ export default {
     { id: 'jib', name: 'Jib', kind: 'jib', area: 4.9, lp: 1, high: 0.35 },
   ],
   // colours
-  colours: { stripe: 0x2456a8 },
+  colours: { stripe: 0x2456a8, cover: 0x2456a8, grip: 0xd4d6d6 },
 };

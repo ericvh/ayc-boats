@@ -1,6 +1,7 @@
 // Goodall C2, a Formula 18.
 // Published: 5.5 m long, 2.6 m beam, 180 kg, 9.1 m mast; mainsail 17, jib 4, spinnaker 21 m2.
 // Estimated: hull shape, boards and all positions.
+// Drawn from what the class is known for: wave-piercing bows with reverse stems and flat decks, a self-tacking jib on a curved track, a spinnaker chute on the pole; the deck gear's places are estimated.
 
 export default {
   // what she is
@@ -20,11 +21,15 @@ export default {
     c: 1.09,
     half: 0.17,
     deck: 0.42,
-    sheer: 0.06,
+    sheer: -0.04,
     beamY: 0.52,
     rear: 0.55,
     front: 2.95,
     forefoot: 0.6,
+    section: 'pierce',
+    stem: -0.3,
+    stripes: [[0.5, 0.86, 'stripe', 0.3, 1], [0.3, 0.42, 'boot', 0.3, 0.92]],
+    selfTack: true,
   },
   trapeze: 2.34,
   windage: { front: 1.1, side: 2.2, y: 0.6 },
@@ -42,5 +47,5 @@ export default {
   ],
   sprit: 1.2,
   // colours
-  colours: { stripe: 0x1a1d21, spar: 0x23262a, foil: 0x17191c },
+  colours: { stripe: 0x1a1d21, boot: 0xc23a2e, spar: 0x23262a, foil: 0x17191c, beam: 0x2a2d31, cover: 0xc23a2e, grip: 0xc9cccd },
 };
