@@ -107,7 +107,10 @@ their dimensions, and are not checked against anything. The multihulls' are the 
 
 `boats/<id>/boat.js` holds all there is to say about a boat: her dimensions, sails, keel, deck, cabin and colours. `lib/` turns it into the
 model and into the specification the physics sails on. What only she has (a fitting or a shape no other boat shares) goes in a `detail.js` beside it,
-which exports `extra(K, C, ctx)` and is run after the rest is built. `node tests/view.mjs sim:mono26 /tmp/views` draws one of the simulator's own
+which exports `extra(K, C, ctx)` and is run after the rest is built. The keys a `boat.js` may carry are listed at the top of the `lib/` file that reads them:
+`deck.js` and `fittings.js` (deck, cockpit, cabin trunk and deck gear), `cabin.js` (below), `rig.js` (mast, boom and rigging), `hull.js` and
+`foils.js` (hull, paint, keel and rudder), `dinghy.js` (a dinghy's cockpit and gear), `cat.js` (a beach cat), `trimaran.js` (floats, beams and nets).
+Each boat's header says which of her facts are published and which are estimated. `node tests/view.mjs sim:mono26 /tmp/views` draws one of the simulator's own
 boats the same way, to compare with, and `node tests/specsum.mjs` shows whether a change has touched what the physics sails a boat on. To add a boat:
 
 1. Copy the `boat.js` of the boat most like her to `boats/<id>/`, change it, and add her id to `tests/order.json`.
