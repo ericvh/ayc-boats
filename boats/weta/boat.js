@@ -1,6 +1,8 @@
 // Weta 4.4 (Roger, Chris and TC Kitchen, New Zealand, 2006).
 // Published: 4.40 m long, 3.50 m beam, about 120 kg ready to sail, 6.6 m carbon mast; mainsail 9.3, jib 3.2, gennaker 8.0 m2; sailed by one to three.
-// Estimated: the shapes of the three hulls, board and rudder, and all positions.
+// Published, from the class's rigging guide and pages: a two-piece carbon mast with the sail in a track and no boom (the sheet goes to the clew); shrouds to the floats;
+// a gennaker rolled on a furler at the end of a carbon prod; a rudder that kicks up; hulls in one colour without stripes (white, grey, yellow, red or blue).
+// Estimated: the shapes of the three hulls, board and rudder, and all positions; that the mast is round and does not rotate (from memory).
 
 export default {
   // what she is
@@ -55,7 +57,7 @@ export default {
   rudder: { hung: true, s: -0.12, chord: 0.22, draft: 0.66, head: 0.4, top: 0.24 },
   tiller: { y: 0.46, length: 0.85, wood: false },
   // rig and sails
-  rig: { I: 4.9, J: 1.5, P: 5.55, E: 2.3, tack: 4.2, boom: 0.86, spreaders: 0, sweep: 0.5, chainAt: [1.58, 0.4, 2.35], rake: 0.35 },
+  rig: { I: 4.9, J: 1.5, P: 5.55, E: 2.3, tack: 4.2, boom: 0.86, spreaders: 0, sweep: 0.5, chainAt: [1.58, 0.4, 2.35], rake: 0.35, rotating: false, section: 'round', boomless: true },
   main: { area: 9.3, battens: { n: 5, full: 5 }, boomMax: 75 },
   mastArea: 0.4,
   sails: [
@@ -63,6 +65,7 @@ export default {
     { id: 'gennaker', name: 'Gennaker', kind: 'gennaker', area: 8, high: 0.4 },
   ],
   sprit: 1.1,
+  spritR: 0.021,
   boomBlock: 0.72,
   fit: { sheetS: 0.95, sheetY: 0.42, track: 0 },
   // deck and cockpit
@@ -71,6 +74,9 @@ export default {
   toeRail: 'none',
   lifelines: false,
   foreHatch: false,
+  straps: [-0.19, 0.19],
+  sheerStripe: null,
+  bootTop: 0,
   // colours
   colours: { stripe: 0xd4472a, boot: 0xd4472a, cover: 0xf2f1ec, spar: 0x1b1d20, foil: 0x1b1d20, bottom: 0xf5f5f3 },
 };
