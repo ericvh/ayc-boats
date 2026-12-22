@@ -1,6 +1,11 @@
 // Club FJ, the collegiate version of the Flying Junior.
 // Published: 13 ft 3 in long, beam 4 ft 11 in, 100 kg, draft 0.76 m down and 0.18 m up; mainsail 65 and jib 36.5 sq ft.
-// Estimated: 5 kg of sails, the sections, side tanks and all positions.
+// From the builder's parts guides for the collegiate and club boats: the mast on a step by the centreboard case, the mainsheet
+// from the boom's blocks to a block on a spring (no bridle at the stern), the jib's ratchet blocks on cars on tracks, hiking straps
+// fore and aft, an uphaul cleat for the centreboard, scuppers shut by tennis balls, a bumper on the stem. No spinnaker gear is
+// drawn: college boats sail without, and she has no chute in the foredeck.
+// Estimated: 5 kg of sails, the sections, the width of the side tanks, the thwart, the mast gate's shape, and all positions.
+// Her own pieces are in detail.js.
 
 export default {
   // what she is

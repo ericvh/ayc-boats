@@ -1,6 +1,10 @@
 // Optimist (Clark Mills, 1947).
 // Published: 2.30 m long, beam 1.13 m, hull 35 kg, mast 2.35 m, daggerboard 1,067 x 285 mm, sail about 3.3 m2.
-// Estimated: 10 kg of rig and foils, a 45 kg sailor, the sections and all positions.
+// From the class rules: three air bags of 45 litres, one across the after transom and one along each side between the midship
+// frame and the mast thwart, three straps each; the mainsheet's two blocks on the floor 786 and 894 mm from the transom; two
+// toe straps; a painter, a bailer and a paddle; the boom's jaws; the sprit on a tackle.
+// Estimated: 10 kg of rig and foils, a 45 kg sailor, the sections (her bottom is drawn flat between the chines), where the
+// frame and thwart are, and all other positions.
 
 export default {
   // what she is

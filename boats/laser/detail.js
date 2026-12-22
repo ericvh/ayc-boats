@@ -22,8 +22,8 @@ export function extra(K, C, { D, G, R, S }) {
   });
   // put away: the sail rolled round the mast and tied, and the sheet down from the boom's end to the traveller
   K.as('mainStow', () => {
-    rolled(K, C.sail, [0, nk + 0.16, at(nk + 0.16)], [0, top - 0.03, at(top - 0.03)], 0.066, 0.16, C.cover, 6);
-    for (const y of [nk + 0.5, nk + 1.7]) hoop(y, 0.064 - (y - nk) * 0.006, C.stripe);
+    rolled(K, C.sail, [0, nk + 0.16, at(nk + 0.16)], [0, top - 0.03, at(top - 0.03)], 0.085, 0.14, C.cover, 7);
+    for (const y of [nk + 0.5, nk + 1.7]) hoop(y, 0.083 - (y - nk) * 0.012, C.stripe);
     const tr = G.tub.tr; if (tr) K.rod([0, eb[1] - 0.02, eb[2]], [0, D.tiller.y + 0.1, (tr.s ?? 0.07) + 0.005], 0.0034, C.sheet, { seg: 5 });
   });
   // the rudder's downhaul along the tiller to its cleat, and the plate the traveller rubs on

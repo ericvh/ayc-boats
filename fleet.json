@@ -333,6 +333,7 @@
    "dir": "boats/sunfish",
    "files": [
     "boat.js",
+    "detail.js",
     "polars.js",
     "sailing.js"
    ]
