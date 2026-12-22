@@ -51,6 +51,7 @@ export default {
   lifelines: false,
   foreHatch: false,
   straps: [-0.22, 0.22],
+  kit: { trapeze: true },
   // colours
   colours: { boot: 0xf3f2ee, bottom: 0xf3f2ee, stripe: 0xb02a2a, cover: 0xf2f1ec, foil: 0xf0efe9 },
   sheerStripe: null,

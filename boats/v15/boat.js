@@ -51,6 +51,7 @@ export default {
   lifelines: false,
   foreHatch: false,
   straps: [-0.22, 0.22],
+  tub: { step: 'deck' },
   // colours
   colours: { boot: 0xf3f2ee, bottom: 0xf3f2ee, stripe: 0x22303f, cover: 0xf2f1ec, foil: 0xf0efe9 },
   sheerStripe: null,
