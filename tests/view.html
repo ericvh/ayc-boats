@@ -1,0 +1,35 @@
+<!doctype html><meta charset="utf-8"><title>Fleet viewer</title>
+<style>html,body{margin:0;background:#9fb4c2}canvas{display:block}</style>
+<script type="importmap">{ "imports": { "three": "/sim/vendor/three/three.module.min.js", "three/addons/": "/sim/vendor/three/addons/", "boats/": "/sim/src/" } }</script>
+<canvas id="c"></canvas>
+<script type="module">
+import * as THREE from 'three';
+import * as MAT from 'boats/materials.js';
+const M = MAT.makeMaterials();
+const canvas = document.getElementById('c'), W = 640, H = 460;
+const r = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true }); r.toneMapping = THREE.ACESFilmicToneMapping; r.shadowMap.enabled = true;
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0xa9c0cf);
+const sky = new THREE.Scene(); sky.add(new THREE.Mesh(new THREE.SphereGeometry(5, 32, 16), new THREE.ShaderMaterial({ side: THREE.BackSide, vertexShader: 'varying vec3 p; void main(){ p = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }', fragmentShader: 'varying vec3 p; void main(){ float h = normalize(p).y; gl_FragColor = vec4(h > 0. ? mix(vec3(.95,.97,1.), vec3(.35,.55,.9), sqrt(h)) : vec3(.3,.4,.45), 1.); }' })));
+scene.environment = new THREE.PMREMGenerator(r).fromScene(sky, 0.02).texture; scene.environmentIntensity = 0.55;
+const sun = new THREE.DirectionalLight(0xfff2dd, 2.4); sun.position.set(9, 16, 7); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); sun.shadow.camera.left = sun.shadow.camera.bottom = -9; sun.shadow.camera.right = sun.shadow.camera.top = 9; sun.shadow.bias = -0.0006; sun.shadow.normalBias = 0.02; scene.add(sun, sun.target);
+const water = new THREE.Mesh(new THREE.PlaneGeometry(80, 80).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ color: 0x4d7f95, transparent: true, opacity: 0.45, roughness: 0.3 })); scene.add(water);
+let shown = null;
+window.view = async (id, names) => {
+  const mod = await import(`/fleet/boats/${id}/index.js`); if (shown) scene.remove(shown.group);
+  const b = shown = mod.build(M); scene.add(b.group); b.group.updateMatrixWorld(true); sun.target.position.set(0, 0, -b.spec.loa / 2); sun.position.set(9, 16, 7 - b.spec.loa / 2);
+  const L = b.spec.loa, S = mod.SAILING, top = S.main.head[0], cam = new THREE.PerspectiveCamera(38, W / H, 0.04, 200), out = { tris: Math.round(b.tris), draws: b.draws, headroom: b.spec.headroom, places: b.places.length };
+  const V = {
+    rig: () => { cam.fov = 40; cam.position.set(-top * 1.35, top * 0.55, -L * 0.45); cam.lookAt(0, top * 0.42, -L * 0.45); },
+    side: () => { cam.fov = 24; cam.position.set(L * 2.1, 1.2, -L / 2); cam.lookAt(0, 0.1, -L / 2); },
+    below: () => { cam.fov = 38; cam.position.set(L * 0.8, -L * 0.28, L * 0.35); cam.lookAt(0, -0.2, -L * 0.45); },
+    quarter: () => { cam.fov = 34; cam.position.set(-L * 0.62, L * 0.42, L * 0.55); cam.lookAt(0, 0.4, -L * 0.42); },
+    bow: () => { cam.fov = 34; cam.position.set(L * 0.65, L * 0.3, -L * 1.6); cam.lookAt(0, 0.4, -L * 0.52); },
+    top: () => { cam.fov = 40; cam.position.set(0, L * 1.25, -L / 2); cam.up.set(1, 0, 0); cam.lookAt(0, 0, -L / 2); },
+  };
+  for (const p of b.places) V[p.id] = () => { cam.fov = 75; const sit = b.spec.stoop && p.y < 0.4 ? 1.02 : 1.35, a = (-p.heading * Math.PI) / 180; cam.position.set(p.t, p.y + sit, -p.s); cam.lookAt(p.t - Math.sin(a), p.y + sit - 0.22, -p.s - Math.cos(a)); };
+  const list = names || Object.keys(V), cols = Math.min(4, list.length), rows = Math.ceil(list.length / cols); r.setSize(cols * W, rows * H, false); r.setScissorTest(true);
+  list.forEach((n, i) => { cam.up.set(0, 1, 0); V[n](); cam.updateProjectionMatrix(); water.visible = !['below'].includes(n) && !(b.places.some((p) => p.id === n && p.y < 0.35 && b.dry)); const x = (i % cols) * W, y = (rows - 1 - Math.floor(i / cols)) * H; r.setViewport(x, y, W, H); r.setScissor(x, y, W, H); r.render(scene, cam); });
+  out.views = list; return out;
+};
+window.ready = true;
+</script>

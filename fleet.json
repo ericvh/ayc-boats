@@ -1,0 +1,422 @@
+{
+ "name": "Austin Yacht Club",
+ "shared": [
+  "lib/boat.js",
+  "lib/cat.js",
+  "lib/catlines.js",
+  "lib/defaults.js",
+  "lib/keelboat.js",
+  "lib/parts.js",
+  "lib/rig.js",
+  "lib/shape.js",
+  "lib/spec.js",
+  "lib/trimaran.js"
+ ],
+ "boats": [
+  {
+   "id": "j24",
+   "name": "J/24",
+   "dir": "boats/j24",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "j22",
+   "name": "J/22",
+   "dir": "boats/j22",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "pearson26",
+   "name": "Pearson 26",
+   "dir": "boats/pearson26",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "pearson27",
+   "name": "Pearson 27",
+   "dir": "boats/pearson27",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "ensign",
+   "name": "Ensign",
+   "dir": "boats/ensign",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "southcoast21",
+   "name": "South Coast 21",
+   "dir": "boats/southcoast21",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "catalina22",
+   "name": "Catalina 22",
+   "dir": "boats/catalina22",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "catalina27",
+   "name": "Catalina 27",
+   "dir": "boats/catalina27",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "capri25",
+   "name": "Capri 25",
+   "dir": "boats/capri25",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "elevenmetre",
+   "name": "11:Metre One Design",
+   "dir": "boats/elevenmetre",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "j29",
+   "name": "J/29",
+   "dir": "boats/j29",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "catalina30",
+   "name": "Catalina 30",
+   "dir": "boats/catalina30",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "hunter30",
+   "name": "Hunter 30",
+   "dir": "boats/hunter30",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "catalina320",
+   "name": "Catalina 320",
+   "dir": "boats/catalina320",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "first36s7",
+   "name": "Beneteau First 36s7",
+   "dir": "boats/first36s7",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "first367",
+   "name": "Beneteau First 36.7",
+   "dir": "boats/first367",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "oceanis38",
+   "name": "Beneteau Oceanis 38",
+   "dir": "boats/oceanis38",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "oceanis401",
+   "name": "Beneteau Oceanis 40.1",
+   "dir": "boats/oceanis401",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "potter15",
+   "name": "West Wight Potter 15",
+   "dir": "boats/potter15",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "diam24",
+   "name": "Diam 24",
+   "dir": "boats/diam24",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "f28r",
+   "name": "Corsair F-28R",
+   "dir": "boats/f28r",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "sprint750",
+   "name": "Corsair Sprint 750 Mk2",
+   "dir": "boats/sprint750",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "f27",
+   "name": "Corsair F-27",
+   "dir": "boats/f27",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "corsair31",
+   "name": "Corsair 31 (F-31 1D)",
+   "dir": "boats/corsair31",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "nacra55",
+   "name": "Nacra 5.5 (sloop)",
+   "dir": "boats/nacra55",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "nacra57",
+   "name": "Nacra 5.7",
+   "dir": "boats/nacra57",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "nacra60",
+   "name": "Nacra 6.0",
+   "dir": "boats/nacra60",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "prindle19",
+   "name": "Prindle 19",
+   "dir": "boats/prindle19",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "c2",
+   "name": "Goodall C2",
+   "dir": "boats/c2",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "laser",
+   "name": "Laser (ILCA 7)",
+   "dir": "boats/laser",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "sunfish",
+   "name": "Sunfish",
+   "dir": "boats/sunfish",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "fj",
+   "name": "Club FJ",
+   "dir": "boats/fj",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "opti",
+   "name": "Optimist",
+   "dir": "boats/opti",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "weta",
+   "name": "Weta 4.4",
+   "dir": "boats/weta",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "c420",
+   "name": "Club 420",
+   "dir": "boats/c420",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "v15",
+   "name": "Vanguard 15",
+   "dir": "boats/v15",
+   "files": [
+    "boat.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "catalina25",
+   "name": "Catalina 25",
+   "dir": "boats/catalina25",
+   "files": [
+    "deck.js",
+    "hull.js",
+    "interior.js",
+    "lines.js",
+    "mats.js",
+    "polars.js",
+    "rig.js",
+    "sailing.js",
+    "trunk.js",
+    "util.js"
+   ]
+  },
+  {
+   "id": "j80",
+   "name": "J/80",
+   "dir": "boats/j80",
+   "files": [
+    "cabin.js",
+    "deck.js",
+    "gear.js",
+    "hull.js",
+    "lines.js",
+    "polars.js",
+    "rig.js",
+    "sailing.js"
+   ]
+  },
+  {
+   "id": "melges15",
+   "name": "Melges 15",
+   "dir": "boats/melges15",
+   "files": [
+    "deck.js",
+    "hull.js",
+    "lines.js",
+    "polars.js",
+    "rig.js",
+    "sailing.js"
+   ]
+  }
+ ]
+}

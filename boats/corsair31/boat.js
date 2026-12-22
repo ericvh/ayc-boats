@@ -1,0 +1,27 @@
+// Corsair 31, the F-31 with the one-design racing rig (Ian Farrier, 1991).
+// Published: LOA 9.40 m (30 ft 10 in), LWL 9.14 m, beam 6.83 m, draft 1.68 m down and 0.41 m up, 1,647 to 2,087 kg by version (1,750 taken); 55.6 m2 of mainsail and jib; spade rudder with a tiller, reverse transom, board under the mast.
+// Estimated: the shapes of the three hulls, how the sail area divides, the light sails, the layout and all positions. She is shown unfolded.
+
+export default {
+  id: 'corsair31', name: 'Corsair 31 (F-31 1D)', type: 'trimaran', layout: 'trailerable folding trimaran, one-design racing rig, aft cockpit',
+  loa: 9.4, lwl: 9.14, beam: 6.83, hullBeam: 2.15, draft: 1.68, weight: 1750, crew: { n: 4, kg: 80 },
+  sections: 'float', overhang: 0.1, widest: 0.42, transom: 0.72, bowFull: 2.3, freeboard: [0.94, 0.98, 1.16], reverse: 0.18, counter: 0.02, stem: 1.1,
+  amas: { x: 3.12, half: 0.3, s0: 1.0, s1: 8.9, deck: 0.82, keelLine: [[1.0, 0.18], [2.7, 0.03], [5.0, -0.04], [7.1, 0.05], [8.3, 0.22], [8.9, 0.5]], beams: [3.15, 6.1], netY: 0.84, beamR: 0.1, stays: true },
+  unballasted: true, kg: 0.6, rail: 3.02, heel: 12, residuary: ['slim', 1.8],
+  keel: { kind: 'board', up: 0.41, centre: 4.75, chord: 0.62, sweep: 0.1, deckY: 0.98 },
+  rudder: { hung: false, s: 0.55, chord: 0.4, draft: 1.3, head: 1.04, top: 0.84 }, tiller: { y: 1.12, length: 1.15, wood: false },
+  rig: { I: 10.2, J: 3.85, P: 11.4, E: 4.0, tack: 9.1, boom: 1.95, spreaders: 1, sweep: 1.1, chainAt: [3.07, 0.86, 3.75], rake: 0.35 }, sprit: 1.3,
+  main: { area: 36.5, battens: { n: 6, full: 6 }, boomMax: 70 },
+  sails: [
+    { id: 'jib', name: 'Jib', kind: 'jib', area: 19.1, lp: 1.1 },
+    { id: 'screecher', name: 'Screecher', kind: 'code0', area: 43 },
+    { id: 'spinnaker', name: 'Asymmetric spinnaker', kind: 'spinnaker', area: 93 },
+  ],
+  cockpit: { aft: 0.35, fwd: 2.95, half: 0.88, well: 0.32, sole: 0.36, rim: 0.08 },
+  trunk: { half: 0.78, fwd: 6.6, rake: 0.7, halfFwd: 0.32, aftH: 0.6, fwdH: 0.36, lean: 0.3, windows: [[3.35, 5.1, 0.36, 0.76]] },
+  cabin: { type: 'cuddy', sole: -0.24, vee: 6.0, seat: 0.42, aisle: 0.26, end: 8.1 },
+  fit: { sheetS: 0.24, sheetY: 1.06, track: 0.55 }, lifelines: false, toeRail: 'none', skin: 0.025,
+  windage: { front: 4.9, side: 10.5, y: 0.7 }, engine: { n: 1, kw: 7.3, sep: 0 },
+  outboard: { t: -0.52, y: 0.32 },
+  colours: { stripe: 0x146b6b, boot: 0x146b6b, cover: 0x23272d, spar: 0x1b1d20, foil: 0xe8e8e4 },
+};

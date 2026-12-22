@@ -1,0 +1,19 @@
+// Catalina 27 (Frank Butler, 1971), standard rig.
+// Published: LOA 26 ft 10 in, LWL 21 ft 9 in, beam 8 ft 10 in, draft 4 ft, 6,850 lb with 2,700 lb of ballast; I 34.5, J 11.25, P 28.67, E 10.5 ft.
+// Estimated: hull sections, freeboard, the layout inside and all positions.
+
+export default {
+  id: 'catalina27', name: 'Catalina 27', type: 'keelboat', layout: 'masthead sloop, fin keel and spade rudder, dinette interior',
+  loa: 8.18, lwl: 6.63, beam: 2.69, draft: 1.22, weight: 3107, ballast: 1225, crew: { n: 3, kg: 80 },
+  sections: 'cruiser', overhang: 0.55, widest: 0.45, transom: 0.7, freeboard: [0.94, 0.95, 1.2], reverse: 0.14,
+  keel: { centre: 4.05, chord: 1.2, root: 1.5, tip: 0.92, sweep: 0.46 },
+  rudder: { s: 0.78, chord: 0.46, draft: 1.0 },
+  rig: { I: 10.52, J: 3.43, P: 8.74, E: 3.2, spreaders: 1, forwardLowers: true },
+  sails: [
+    { id: 'jib', name: '110% jib', kind: 'jib', lp: 1.1 },
+    { id: 'genoa', name: '150% genoa', kind: 'genoa', lp: 1.50 },
+    { id: 'symmetric', kind: 'symmetric' },
+  ],
+  cockpit: { fwd: 2.8 }, trunk: { fwd: 6.05, half: 0.88, windows: [[3.12, 4.2], [4.35, 5.1]] }, cabin: { headroom: 1.85, sole: -0.33 },
+  toeRail: 'alu', outboard: { t: -0.6, y: 0.5 }, colours: { stripe: 0x7c4a22, boot: 0x7c4a22, cover: 0x2f4d6a, cushion: 0x9c7d56 },
+};

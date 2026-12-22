@@ -1,0 +1,21 @@
+// Club FJ, the collegiate version of the Flying Junior.
+// Published: 13 ft 3 in long, beam 4 ft 11 in, 100 kg, draft 0.76 m down and 0.18 m up; mainsail 65 and jib 36.5 sq ft.
+// Estimated: 5 kg of sails, the sections, side tanks and all positions.
+
+export default {
+  id: 'fj', name: 'Club FJ', type: 'dinghy', dinghy: true, layout: 'two-person collegiate dinghy, centreboard, sloop',
+  loa: 4.04, lwl: 3.85, beam: 1.5, draft: 0.76, weight: 100, extra: 5, crew: { n: 2, kg: 65 },
+  sections: 'dinghy', overhang: 0.03, widest: 0.42, transom: 0.8, freeboard: [0.4, 0.4, 0.5], stem: 1.15, camber: 0.06, counter: 0.01,
+  unballasted: true, kg: -0.5, residuary: 'dinghy', mastArea: 0.4,
+  keel: { kind: 'board', up: 0.18, centre: 2.15, chord: 0.34, sweep: 0.12, top: 0.4, deckY: 0.3, box: [1.75, 2.55, 0.34] },
+  rudder: { hung: true, s: -0.12, chord: 0.24, draft: 0.62, head: 0.46, top: 0.3 }, tiller: { y: 0.54, length: 0.95, wood: false },
+  rig: { I: 4.05, J: 1.35, P: 4.8, E: 2.4, tack: 3.98, boom: 0.95, spreaders: 1, sweep: 0.3, rake: 0.2 },
+  main: { area: 6.04, boomMax: 80, battens: { n: 4, full: 0 } },
+  sails: [
+    { id: 'jib', name: 'Jib', kind: 'jib', area: 3.39, lp: 1.15 },
+  ],
+  cockpit: { flush: true, aft: 0.12, fwd: 2.55, half: 0.55, well: 0.5, sole: 0.05, rim: 0.2 }, trunk: null, straps: [-0.22, 0.22],
+  fit: { sheetS: 1.7, sheetY: 0.36, track: 0, roll: 0.5 }, boomBlock: 0.55, lifelines: false, toeRail: 'low', sheerStripe: null, foreHatch: false,
+  windage: { front: 0.55, side: 1.5, y: 0.5 }, engine: { n: 1, kw: 0, sep: 0 },
+  colours: { boot: 0xf3f2ee, bottom: 0xf3f2ee, stripe: 0x1f4f9a, cover: 0xf2f1ec, foil: 0xf0efe9 },
+};

@@ -1,0 +1,24 @@
+// J/22 (Rod Johnstone, 1983).
+// Published: LOA 22 ft 6 in, LWL 19 ft, beam 8 ft, draft 3 ft 10 in, 700 lb of ballast; I 24.8, J 8.8, P 26.1, E 9 ft; spinnaker 342 sq ft. Weight and crew are those of an ORC certificate.
+// Estimated: hull sections, freeboard, the layout and all positions.
+
+export default {
+  id: 'j22', name: 'J/22', type: 'keelboat', layout: 'fractional sloop, fixed keel, long flush cockpit and a cuddy',
+  loa: 6.86, lwl: 5.79, beam: 2.44, draft: 1.17, weight: 857, ballast: 318, crew: { n: 4, kg: 69 }, weighed: 'as her ORC certificate has her, with a crew of four (276 kg)',
+  sections: 'sport', overhang: 0.36, widest: 0.42, transom: 0.74, freeboard: [0.68, 0.7, 0.86], reverse: -0.1, camber: 0.05,
+  keel: { centre: 3.5, chord: 0.72, root: 0.95, tip: 0.55, sweep: 0.38 },
+  residuary: ['sport', 0.92],
+  rudder: { hung: true, s: -0.15, chord: 0.33, draft: 0.86, head: 0.8, top: 0.55 }, tiller: { y: 0.9, length: 1.1 },
+  rig: { I: 7.56, J: 2.68, P: 7.96, E: 2.74, tack: 6.78, boom: 1.45, spreaders: 1, sweep: 0.3 },
+  main: { area: 12.2 },
+  sails: [
+    { id: 'jib', name: 'Class jib', kind: 'jib', area: 9.26, lp: 1 },
+    { id: 'genoa', name: 'Genoa', kind: 'genoa', area: 13.75, lp: 1.5 },
+    { id: 'symmetric', kind: 'symmetric', area: 31.8, foot: 4.4 },
+  ],
+  cockpit: { flush: true, aft: 0.35, fwd: 2.75, half: 0.86, well: 0.34, sole: 0.22 },
+  trunk: { half: 0.72, fwd: 4.75, halfFwd: 0.3, aftH: 0.22, fwdH: 0.1, rake: 0.55, lean: 0.5, hatch: 0.5, sill: 0.42, windows: [[3.0, 3.85, 0.25, 0.78]] },
+  cabin: { type: 'cuddy', sole: -0.16, vee: 4.4, from: 3.0, seat: 0.3, end: 5.95 },
+  fit: { sheetS: 1.6, sheetY: 0.78, track: 0.5, bar: 0.68 }, boomBlock: 0.62, toeRail: 'low',
+  colours: { stripe: 0x8a1f2b, boot: 0x8a1f2b, cover: 0x2b3440, bottom: 0x20262e },
+};

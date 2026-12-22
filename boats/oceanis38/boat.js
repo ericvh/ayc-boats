@@ -1,0 +1,20 @@
+// Beneteau Oceanis 38 (Finot-Conq, 2013). The club's results say only "Beneteau 38"; this is the closest current model.
+// Published: LOA 37 ft 9 in, LWL 35 ft 2 in, beam 13 ft 1 in, draft 6 ft 10 in, 15,102 lb with 3,946 lb of ballast; I 46, J 15.7, P 43.5, E 13.8 ft.
+// Estimated: hull sections, freeboard, the layout inside (the after cabins are only doors) and all positions.
+
+export default {
+  id: 'oceanis38', name: 'Beneteau Oceanis 38', type: 'keelboat', layout: 'cruising sloop, twin wheels, mainsheet arch, wide stern',
+  loa: 11.5, lwl: 10.72, beam: 3.99, draft: 2.08, weight: 6850, ballast: 1790, crew: { n: 4, kg: 80 },
+  sections: 'wide', overhang: 0.3, widest: 0.38, transom: 0.92, freeboard: [1.24, 1.28, 1.5], reverse: 0.1,
+  keel: { centre: 5.7, chord: 1.2, root: 1.4, tip: 1.05, sweep: 0.3, bulb: [1.9, 0.17], ballastY: -1.65 },
+  residuary: ['surfer', 1],
+  rudder: { s: 1.0, chord: 0.5, draft: 1.75 }, wheels: [-0.92, 0.92], wheel: { r: 0.42, y: 1.52 },
+  rig: { I: 14.0, J: 4.79, P: 13.25, E: 4.21, boom: 2.9, spreaders: 2, sweep: 0.5, furler: true, vang: 'rod', backstay: 'split' },
+  sails: [
+    { id: 'genoa', name: '105% genoa', kind: 'genoa', lp: 1.05 },
+    { id: 'symmetric', kind: 'symmetric' },
+  ],
+  cockpit: { aft: 0.3, fwd: 4.0, half: 1.45, well: 0.62, open: true }, trunk: { fwd: 8.4, half: 1.25, fwdH: 0.24, rake: 0.9 }, cabin: { type: 'cruiser', headroom: 1.98, sole: -0.42, fore: 7.75, main: 6.9 },
+  arch: { s: 3.55, y: 3.0 }, sheetEnds: [[-0.22, 2.96, 3.55], [0.22, 2.96, 3.55]], fit: { sheetS: 3.55, sheetY: 2.96, track: 0 }, boomBlock: 0.62, engine: { n: 1, kw: 22, sep: 0 }, toeRail: 'alu',
+  colours: { stripe: 0x3a3f46, boot: 0x3a3f46, cover: 0x8d949c, cushion: 0xb8b1a4 },
+};

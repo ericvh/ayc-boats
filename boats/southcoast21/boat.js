@@ -1,0 +1,23 @@
+// South Coast 21 (Carl Alberg, 1960s).
+// Published: LOA 21 ft 4 in, LWL 14 ft 4 in, beam 6 ft 11 in, draft 3 ft with the fin keel, 2,000 lb with 625 lb of ballast; I 22, J 7.3, P 24, E 10.5 ft; mainsail 126 and jib 80.3 sq ft; 39 in of headroom.
+// Estimated: hull sections, freeboard, the rudder, the layout and all positions.
+
+export default {
+  id: 'southcoast21', name: 'South Coast 21', type: 'keelboat', layout: 'small masthead sloop with long overhangs, fin keel and a cuddy cabin',
+  loa: 6.5, lwl: 4.37, beam: 2.11, draft: 0.91, weight: 907, ballast: 283, crew: { n: 2, kg: 80 },
+  sections: 'classic', overhang: 0.95, widest: 0.47, transom: 0.6, freeboard: [0.66, 0.62, 0.84], reverse: -0.12, stem: 1.6, counter: 0.28,
+  keel: { centre: 3.2, chord: 1.02, root: 1.4, tip: 0.72, sweep: 0.42 },
+  rudder: { s: 1.12, chord: 0.36, draft: 0.72 }, tiller: { y: 0.86, length: 0.95 },
+  rig: { I: 6.71, J: 2.22, P: 7.32, E: 3.2, boom: 1.32, tack: 6.35, spreaders: 1 },
+  main: { area: 11.7, roach: 1 },
+  sails: [
+    { id: 'jib', name: 'Jib', kind: 'jib', area: 7.46, lp: 1 },
+    { id: 'genoa', name: '150% genoa', kind: 'genoa', lp: 1.50 },
+    { id: 'symmetric', kind: 'symmetric' },
+  ],
+  cockpit: { aft: 0.55, fwd: 2.55, half: 0.72, well: 0.3, sole: 0.2, seat: 0.5, coaming: 0.76 },
+  trunk: { half: 0.66, fwd: 4.85, aftH: 0.34, fwdH: 0.2, windows: [[2.85, 4.1, 0.34, 0.74]], hatch: 0.55 },
+  cabin: { type: 'cuddy', sole: -0.12, vee: 4.2, seat: 0.3, end: 5.4 },
+  fit: { sheetS: 0.25, sheetY: 0.8, track: 0.3 }, outboard: { t: -0.4, y: 0.3 },
+  colours: { stripe: 0xa3342c, boot: 0xa3342c, cover: 0xa3342c, bottom: 0x27323d },
+};

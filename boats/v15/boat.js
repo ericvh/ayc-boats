@@ -1,0 +1,21 @@
+// Vanguard 15 (Bob Ames, 1992).
+// Published: 15 ft 3 in long, LWL 15 ft, beam 5 ft 6 in, draft 3 ft 5 in, 200 lb; mainsail 77 and jib 48 sq ft; raked stem, daggerboard, two crew.
+// Estimated: 8 kg of sails, the sections, side decks and all positions.
+
+export default {
+  id: 'v15', name: 'Vanguard 15', type: 'dinghy', dinghy: true, layout: 'light two-person planing dinghy, daggerboard, no spinnaker',
+  loa: 4.65, lwl: 4.57, beam: 1.68, draft: 1.04, weight: 91, extra: 8, crew: { n: 2, kg: 70 },
+  sections: 'dinghy', overhang: 0.01, widest: 0.4, transom: 0.82, freeboard: [0.38, 0.38, 0.47], stem: 1.1, camber: 0.08, counter: 0.01,
+  unballasted: true, kg: -0.65, residuary: 'skiff', mastArea: 0.4,
+  keel: { kind: 'board', up: 0.15, centre: 2.45, chord: 0.33, sweep: 0.05, top: 0.52, deckY: 0.3, box: [2.22, 2.68, 0.36] },
+  rudder: { hung: true, s: -0.12, chord: 0.24, draft: 0.72, head: 0.44, top: 0.28 }, tiller: { y: 0.52, length: 1.05, wood: false },
+  rig: { I: 4.8, J: 1.7, P: 5.25, E: 2.55, tack: 4.5, boom: 0.98, spreaders: 1, sweep: 0.4, rake: 0.2 },
+  main: { area: 7.2, boomMax: 75, battens: { n: 4, full: 1 } },
+  sails: [
+    { id: 'jib', name: 'Jib', kind: 'jib', area: 4.5, lp: 1.1 },
+  ],
+  cockpit: { flush: true, open: true, aft: 0.02, fwd: 2.8, half: 0.6, well: 0.54, sole: 0.08, rim: 0.2 }, trunk: null, straps: [-0.22, 0.22],
+  fit: { sheetS: 1.7, sheetY: 0.4, track: 0, roll: 0.55 }, boomBlock: 0.55, lifelines: false, toeRail: 'none', sheerStripe: null, foreHatch: false, wet: { drain: 4 },
+  windage: { front: 0.55, side: 1.6, y: 0.5 }, engine: { n: 1, kw: 0, sep: 0 },
+  colours: { boot: 0xf3f2ee, bottom: 0xf3f2ee, stripe: 0x22303f, cover: 0xf2f1ec, foil: 0xf0efe9 },
+};

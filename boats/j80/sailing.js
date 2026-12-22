@@ -1,0 +1,56 @@
+// What the simulator's physics runs on. Came from the simulator's own src/sail/specs.js and sheeting.js, where each number's source was
+// marked; NOTES.md has the sources. Fields: see the README of the simulator's boat-template.
+
+export const SAILING = {
+  displacement: 1665,
+  weighed: 'as published, with the 350 kg of crew her class allows',
+  crewIn: { n: 4, kg: 87.5 },
+  mono: true,
+  lwl: 6.71,
+  hull: {
+    c: 0,
+    keelLine: [[0, 0.06], [0.3, 0], [0.8, -0.08], [1.5, -0.17], [2.5, -0.25], [3.5, -0.29], [4.3, -0.29], [5, -0.26], [5.8, -0.2], [6.5, -0.11], [7.05, 0], [7.4, 0.24], [7.7, 0.5], [7.9, 0.77], [8, 0.95]],
+    deckHalf: [[0, 0.93], [0.5, 1.03], [1, 1.11], [1.5, 1.17], [2, 1.215], [2.5, 1.243], [3, 1.255], [3.5, 1.255], [4, 1.243], [4.5, 1.215], [5, 1.165], [5.5, 1.09], [6, 0.98], [6.5, 0.83], [7, 0.63], [7.4, 0.44], [7.7, 0.27], [7.9, 0.12], [8, 0.03]],
+    nS: [[0, 3.2], [1, 3.6], [2.5, 3.6], [4, 3.2], [5, 2.6], [6, 1.9], [7, 1.4], [8, 1.2]],
+    mS: [[0, 2.6], [1, 2.5], [2.5, 2.2], [4, 1.9], [5, 1.6], [6, 1.3], [7, 1.1], [8, 1]],
+    deck: 0.78,
+    ends: [0.3, 7.05],
+  },
+  kg: -0.45,
+  keel: { kind: 'fixed', draft: 1.49, chord: 0.8, s: 4.45 },
+  rudder: { draft: 1.12, chord: 0.36, s: -0.2, tiller: true },
+  main: { area: 17.42, neck: [1.78, 5.08], clew: [1.78, 1.27], head: [10.92, 5.08], boomMax: 80 },
+  headsails: [{ id: 'jib', name: 'Jib', kind: 'jib', area: 13.9, tack: [1, 7.9], head: [10.25, 5.12], clew: [1.3, 4.75], src: 'pub' }, {
+  id: 'spinnaker',
+  name: 'Asymmetric spinnaker',
+  kind: 'spinnaker',
+  area: 65,
+  tack: [1.05, 9.25],
+  head: [10.4, 5.12],
+  clew: [1.5, 1.4],
+  src: 'pub',
+}],
+  windage: { front: 1.9, side: 5.4, y: 0.7 },
+  engine: { n: 1, kw: 3, sep: 0 },
+  residuary: {
+    fn: [0, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.8, 1, 1.5],
+    rr: [0, 0.0003, 0.0009, 0.0024, 0.0055, 0.0112, 0.023, 0.038, 0.048, 0.055, 0.061, 0.07, 0.078, 0.1],
+  },
+  fit: {
+    traveller: [0, 0.4, 1.05],
+    track: 0.45,
+    lead: 0.62,
+    leadAft: 3.3,
+    shroud: [1.05, 2, 5],
+    roll: 1,
+    below: [0.3, 3.8],
+    tiller: [0.92, 1.3],
+    dials: [0, 1.02, 3.74],
+  },
+  sheeting: {
+    main: { block: 1, drop: 0.1, ends: [[0, 0.5, 1.05]], track: 0.38, over: { t: 0.5, y: 0.64 } },
+    jib: { car: [0.93, 0.89, 4.28], stbd: [[1.08, 0.85, 3.27]], fitted: true, over: { t: 0.8, y: 1.18 } },
+    spinnaker: { car: [0.9, 0.89, 0.62], stbd: [[1.07, 0.98, 2], [1.09, 0.85, 3.13]] },
+  },
+  name: 'J/80',
+};

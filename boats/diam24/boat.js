@@ -1,0 +1,25 @@
+// Diam 24 One Design (VPLP, 2011).
+// Published: LOA 7.25 m, beam 5.62 m, draft 1.5 m down and 0.2 m up, 450 to 500 kg, rotating carbon mast 12.2 m above the water; P 10.8 m, E 2.9 m; mainsail 24, jib 9.5, gennaker 32, spinnaker 54 m2; crew of three or four.
+// Estimated: the shapes of the three hulls and all positions.
+
+export default {
+  id: 'diam24', name: 'Diam 24', type: 'trimaran', layout: 'one-design racing trimaran, no cabin, rotating carbon mast, long bowsprit',
+  loa: 7.25, lwl: 7.1, beam: 5.62, hullBeam: 1.1, draft: 1.5, weight: 480, crew: { n: 3, kg: 80 },
+  sections: 'float', overhang: 0.05, widest: 0.42, transom: 0.72, bowFull: 2.3, freeboard: [0.62, 0.64, 0.74], reverse: 0.0, counter: 0.02, stem: 1.1,
+  amas: { x: 2.56, half: 0.23, s0: 0.1, s1: 7.15, deck: 0.62, keelLine: [[0.1, 0.1], [1.8, 0.02], [3.8, -0.02], [5.5, 0.0], [6.7, 0.02], [7.15, 0.08]], beams: [2.1, 4.35], netY: 0.6, beamR: 0.1, stays: true },
+  unballasted: true, kg: 0.2, rail: 2.46, heel: 12, residuary: ['slim', 1.8],
+  keel: { kind: 'board', up: 0.2, centre: 3.6, chord: 0.36, sweep: 0.1, deckY: 0.64 },
+  rudder: { hung: true, s: -0.15, chord: 0.26, draft: 1.0, head: 0.72, top: 0.52 }, tiller: { y: 0.80, length: 1.15, wood: false },
+  rig: { I: 9.0, J: 2.55, P: 10.8, E: 2.9, tack: 6.95, boom: 1.3, spreaders: 1, sweep: 1.1, chainAt: [2.51, 0.66, 3.35], rake: 0.35 }, sprit: 1.7,
+  main: { area: 24, battens: { n: 6, full: 6 }, boomMax: 70 },
+  sails: [
+    { id: 'jib', name: 'Jib', kind: 'jib', area: 9.5, lp: 1.1 },
+    { id: 'screecher', name: 'Screecher', kind: 'code0', area: 32 },
+    { id: 'spinnaker', name: 'Asymmetric spinnaker', kind: 'spinnaker', area: 54 },
+  ],
+  cockpit: { flush: true, open: true, aft: 0.1, fwd: 2.95, half: 0.42, well: 0.3, sole: 0.2, rim: 0.08 },
+  trunk: null,
+  fit: { sheetS: 0.24, sheetY: 0.74, track: 0.55 }, lifelines: false, toeRail: 'none', skin: 0.025,
+  windage: { front: 2.3, side: 4.6, y: 0.7 }, engine: { n: 1, kw: 0, sep: 0 }, straps: [-0.12, 0.12], foreHatch: false,
+  colours: { hull: 0xf5f5f3, stripe: 0x1a1d21, boot: 0xd13a30, cover: 0x23272d, spar: 0x17191c, foil: 0x17191c, bottom: 0xf5f5f3 },
+};

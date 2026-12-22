@@ -1,0 +1,20 @@
+// Beneteau Oceanis 40.1 (Marc Lombard, 2019).
+// Published: hull 39 ft 4 in (42 ft 3 in over the bowsprit), LWL 38 ft 5 in, beam 13 ft 9 in, draft 7 ft 1 in, 17,604 lb with 4,425 lb of ballast; I 49.6, J 15.7, P 48.2, E 16.7 ft; twin rudders.
+// Estimated: hull sections, freeboard, the layout inside (the after cabins are only doors) and all positions.
+
+export default {
+  id: 'oceanis401', name: 'Beneteau Oceanis 40.1', type: 'keelboat', layout: 'cruising sloop, twin wheels and rudders, mainsheet arch, full bow',
+  loa: 11.99, lwl: 11.7, beam: 4.18, draft: 2.17, weight: 7985, ballast: 2007, crew: { n: 4, kg: 80 },
+  sections: 'wide', overhang: 0.14, widest: 0.38, transom: 0.94, bowFull: 2.9, freeboard: [1.3, 1.34, 1.56], reverse: 0.08,
+  keel: { centre: 5.95, chord: 1.2, root: 1.4, tip: 1.05, sweep: 0.3, bulb: [2.0, 0.18], ballastY: -1.72 },
+  residuary: ['surfer', 1],
+  rudder: { s: 0.95, chord: 0.42, draft: 1.55, twin: { x: 1.15, cant: 14 } }, wheels: [-1.0, 1.0], wheel: { r: 0.42, y: 1.58 },
+  rig: { I: 15.13, J: 4.77, P: 14.69, E: 5.08, boom: 3.0, spreaders: 2, sweep: 0.55, furler: true, vang: 'rod', backstay: 'split' },
+  sails: [
+    { id: 'genoa', name: '105% genoa', kind: 'genoa', lp: 1.05 },
+    { id: 'symmetric', kind: 'symmetric' },
+  ],
+  cockpit: { aft: 0.3, fwd: 4.2, half: 1.5, well: 0.68, open: true }, trunk: { fwd: 8.9, half: 1.3, fwdH: 0.24, rake: 0.9 }, cabin: { type: 'cruiser', headroom: 2.0, sole: -0.44, fore: 8.15, main: 7.25 },
+  arch: { s: 3.7, y: 3.1 }, sheetEnds: [[-0.22, 3.06, 3.7], [0.22, 3.06, 3.7]], fit: { sheetS: 3.7, sheetY: 3.06, track: 0 }, boomBlock: 0.66, engine: { n: 1, kw: 33, sep: 0 }, toeRail: 'alu',
+  colours: { stripe: 0x4a4f55, boot: 0x4a4f55, cover: 0x9aa0a6, cushion: 0xc4bdb0 },
+};
