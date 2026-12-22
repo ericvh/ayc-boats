@@ -30,6 +30,7 @@ export default {
     stem: -0.3,
     stripes: [[0.5, 0.86, 'stripe', 0.3, 1], [0.3, 0.42, 'boot', 0.3, 0.92]],
     selfTack: true,
+    grip: [0.3, 3.9],
     tramp: { sides: 'track' },
     castings: 'stock',
     tip: 'square',
@@ -52,5 +53,5 @@ export default {
   ],
   sprit: 1.2,
   // colours
-  colours: { stripe: 0x1a1d21, boot: 0xc23a2e, spar: 0x23262a, foil: 0x17191c, beam: 0x2a2d31, tiller: 0x1d1f22, cover: 0xc23a2e, grip: 0xc9cccd },
+  colours: { stripe: 0x1a1d21, boot: 0xc23a2e, spar: 0x23262a, foil: 0x17191c, beam: 0x2a2d31, tiller: 0x1d1f22, casting: 0x53575c, cover: 0xc23a2e, grip: 0x80858a },
 };

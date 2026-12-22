@@ -312,6 +312,7 @@
    "dir": "boats/c2",
    "files": [
     "boat.js",
+    "detail.js",
     "polars.js",
     "sailing.js"
    ]
