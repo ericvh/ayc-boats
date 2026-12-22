@@ -223,6 +223,7 @@
    "dir": "boats/diam24",
    "files": [
     "boat.js",
+    "detail.js",
     "polars.js",
     "sailing.js"
    ]

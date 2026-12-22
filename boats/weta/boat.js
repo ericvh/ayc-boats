@@ -55,7 +55,7 @@ export default {
   rudder: { hung: true, s: -0.12, chord: 0.22, draft: 0.66, head: 0.4, top: 0.24 },
   tiller: { y: 0.46, length: 0.85, wood: false },
   // rig and sails
-  rig: { I: 4.9, J: 1.5, P: 5.55, E: 2.3, tack: 4.2, boom: 0.86, spreaders: 0, sweep: 0.5, chainAt: [1.58, 0.4, 2.35], rake: 0.35 },
+  rig: { I: 4.9, J: 1.5, P: 5.55, E: 2.3, tack: 4.2, boom: 0.86, spreaders: 0, sweep: 0.5, chainAt: [1.58, 0.4, 2.35], rake: 0.35, rotating: false, section: 'round', boomless: true },
   main: { area: 9.3, battens: { n: 5, full: 5 }, boomMax: 75 },
   mastArea: 0.4,
   sails: [
@@ -71,6 +71,9 @@ export default {
   toeRail: 'none',
   lifelines: false,
   foreHatch: false,
+  straps: [-0.19, 0.19],
+  sheerStripe: null,
+  bootTop: 0,
   // colours
   colours: { stripe: 0xd4472a, boot: 0xd4472a, cover: 0xf2f1ec, spar: 0x1b1d20, foil: 0x1b1d20, bottom: 0xf5f5f3 },
 };
