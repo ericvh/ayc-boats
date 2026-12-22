@@ -47,9 +47,9 @@ export default {
   windage: { front: 4, side: 8.6, y: 0.7 },
   engine: { n: 1, kw: 6, sep: 0 },
   // keel, rudder and steering
-  keel: { kind: 'board', up: 0.36, centre: 4.15, chord: 0.55, sweep: 0.1, deckY: 0.9 },
+  keel: { kind: 'board', up: 0.36, centre: 4.15, chord: 0.55, sweep: 0.1, deckY: 1.42, top: 1.5, le: 4.3 },
   rudder: { hung: true, s: -0.18, chord: 0.36, draft: 1.05, head: 0.96, top: 0.76 },
-  tiller: { y: 1.04, length: 1.15, wood: false },
+  tiller: { y: 1.04, length: 1.15, wood: false, rise: 0.3 },
   outboard: { t: -0.47, y: 0.32 },
   // rig and sails
   rig: { I: 8.6, J: 3.45, P: 9.3, E: 3.35, tack: 7.95, boom: 1.75, spreaders: 1, sweep: 1.1, chainAt: [2.61, 0.78, 3.3], rake: 0.35 },
@@ -61,12 +61,13 @@ export default {
   sprit: 0.9,
   fit: { sheetS: 0.24, sheetY: 0.98, track: 0.55 },
   // deck and cockpit
-  cockpit: { aft: 0.35, fwd: 2.5, half: 0.8, well: 0.32, sole: 0.32, rim: 0.18 },
-  trunk: { half: 0.68, fwd: 5.6, rake: 0.7, halfFwd: 0.32, aftH: 0.5, fwdH: 0.3, lean: 0.3, windows: [[2.85, 4.3, 0.36, 0.76]] },
+  cockpit: { aft: 1.1, fwd: 2.5, half: 0.8, well: 0.32, sole: 0.32, rim: 0.18 },
+  trunk: { half: 0.68, fwd: 5.6, rake: 0.7, halfFwd: 0.32, aftH: 0.5, fwdH: 0.3, lean: 0.3, windows: [[2.85, 4.55, 0.36, 0.76]], popTop: [2.62, 3.62] },
   toeRail: 'none',
   lifelines: false,
   // below
   cabin: { type: 'cuddy', sole: -0.24, vee: 5.2, seat: 0.42, aisle: 0.26, end: 7, galley: 'port' },
+  places: [{ id: 'saloon', label: 'Cabin', t: 0.16, s: 3.2, y: -0.22, heading: 0 }],
   // colours
   colours: { stripe: 0x1f4b8f, boot: 0x1f4b8f, cover: 0x1f4b8f, foil: 0xe8e8e4 },
 };

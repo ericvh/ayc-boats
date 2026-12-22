@@ -46,7 +46,7 @@ export default {
   windage: { front: 3.3, side: 6.8, y: 0.7 },
   engine: { n: 1, kw: 4.5, sep: 0 },
   // keel, rudder and steering
-  keel: { kind: 'board', up: 0.3, centre: 3.57, chord: 0.5, sweep: 0.1, deckY: 0.82 },
+  keel: { kind: 'board', up: 0.3, centre: 3.57, chord: 0.5, sweep: 0.1, deckY: 1.23, top: 1.31, le: 3.74 },
   rudder: { hung: true, s: -0.17, chord: 0.36, draft: 1.05, head: 0.88, top: 0.68 },
   tiller: { y: 0.96, length: 1.15, wood: false },
   outboard: { t: -0.41, y: 0.32 },
@@ -67,6 +67,7 @@ export default {
   lifelines: false,
   // below
   cabin: { type: 'cuddy', sole: -0.24, vee: 4.35, seat: 0.42, aisle: 0.26, end: 6.1 },
+  places: [{ id: 'saloon', label: 'Cabin', t: 0.16, s: 3.0, y: -0.22, heading: 0 }],
   // colours
   colours: { stripe: 0xd8641c, boot: 0xd8641c, cover: 0x2a2f36, spar: 0x1b1d20, foil: 0xe8e8e4 },
 };

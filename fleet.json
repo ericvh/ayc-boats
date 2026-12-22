@@ -10,6 +10,7 @@
   "lib/deck.js",
   "lib/defaults.js",
   "lib/dinghy.js",
+  "lib/farrier.js",
   "lib/fittings.js",
   "lib/foils.js",
   "lib/galley.js",
@@ -232,6 +233,7 @@
    "dir": "boats/f28r",
    "files": [
     "boat.js",
+    "detail.js",
     "polars.js",
     "sailing.js"
    ]
@@ -242,6 +244,7 @@
    "dir": "boats/sprint750",
    "files": [
     "boat.js",
+    "detail.js",
     "polars.js",
     "sailing.js"
    ]
@@ -252,6 +255,7 @@
    "dir": "boats/f27",
    "files": [
     "boat.js",
+    "detail.js",
     "polars.js",
     "sailing.js"
    ]
@@ -262,6 +266,7 @@
    "dir": "boats/corsair31",
    "files": [
     "boat.js",
+    "detail.js",
     "polars.js",
     "sailing.js"
    ]

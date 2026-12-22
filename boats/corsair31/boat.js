@@ -47,8 +47,8 @@ export default {
   windage: { front: 4.9, side: 10.5, y: 0.7 },
   engine: { n: 1, kw: 7.3, sep: 0 },
   // keel, rudder and steering
-  keel: { kind: 'board', up: 0.41, centre: 4.75, chord: 0.62, sweep: 0.1, deckY: 0.98 },
-  rudder: { hung: false, s: 0.55, chord: 0.4, draft: 1.3, head: 1.04, top: 0.84 },
+  keel: { kind: 'board', up: 0.41, centre: 4.75, chord: 0.62, sweep: 0.1, deckY: 1.59, top: 1.67, le: 5.02 },
+  rudder: { hung: true, s: 0.55, chord: 0.4, draft: 1.3, head: 1.04, top: 0.84 },
   tiller: { y: 1.12, length: 1.15, wood: false },
   outboard: { t: -0.52, y: 0.32 },
   // rig and sails
@@ -63,11 +63,12 @@ export default {
   fit: { sheetS: 0.24, sheetY: 1.06, track: 0.55 },
   // deck and cockpit
   cockpit: { aft: 0.35, fwd: 2.95, half: 0.88, well: 0.32, sole: 0.36, rim: 0.18 },
-  trunk: { half: 0.78, fwd: 6.6, rake: 0.7, halfFwd: 0.32, aftH: 0.6, fwdH: 0.36, lean: 0.3, windows: [[3.35, 5.1, 0.36, 0.76]] },
+  trunk: { half: 0.78, fwd: 6.6, rake: 0.7, halfFwd: 0.32, aftH: 0.6, fwdH: 0.36, lean: 0.3, windows: [[3.3, 5.6, 0.36, 0.76]], popTop: [3.07, 4.2] },
   toeRail: 'none',
   lifelines: false,
   // below
-  cabin: { type: 'cuddy', sole: -0.24, vee: 6, seat: 0.42, aisle: 0.26, end: 8.1, galley: 'port' },
+  cabin: { type: 'weekend', sole: -0.24, seat: 0.42, aisle: 0.26, end: 8.1, galley: 'port' },
+  places: [{ id: 'saloon', label: 'Saloon', t: 0.16, s: 4.15, y: -0.22, heading: 0 }],
   // colours
   colours: { stripe: 0x146b6b, boot: 0x146b6b, cover: 0x23272d, spar: 0x1b1d20, foil: 0xe8e8e4 },
 };
