@@ -32,6 +32,7 @@
    "dir": "boats/j24",
    "files": [
     "boat.js",
+    "detail.js",
     "polars.js",
     "sailing.js"
    ]
@@ -42,6 +43,7 @@
    "dir": "boats/j22",
    "files": [
     "boat.js",
+    "detail.js",
     "polars.js",
     "sailing.js"
    ]
@@ -72,6 +74,7 @@
    "dir": "boats/ensign",
    "files": [
     "boat.js",
+    "detail.js",
     "polars.js",
     "sailing.js"
    ]
@@ -112,6 +115,7 @@
    "dir": "boats/capri25",
    "files": [
     "boat.js",
+    "detail.js",
     "polars.js",
     "sailing.js"
    ]
@@ -122,6 +126,7 @@
    "dir": "boats/elevenmetre",
    "files": [
     "boat.js",
+    "detail.js",
     "polars.js",
     "sailing.js"
    ]
@@ -132,6 +137,7 @@
    "dir": "boats/j29",
    "files": [
     "boat.js",
+    "detail.js",
     "polars.js",
     "sailing.js"
    ]
