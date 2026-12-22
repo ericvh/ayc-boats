@@ -197,6 +197,7 @@
    "dir": "boats/oceanis38",
    "files": [
     "boat.js",
+    "detail.js",
     "polars.js",
     "sailing.js"
    ]
@@ -207,6 +208,7 @@
    "dir": "boats/oceanis401",
    "files": [
     "boat.js",
+    "detail.js",
     "polars.js",
     "sailing.js"
    ]
