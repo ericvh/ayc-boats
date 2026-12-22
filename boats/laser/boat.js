@@ -36,7 +36,7 @@ export default {
   rudder: { hung: true, s: -0.12, chord: 0.22, draft: 0.62, head: 0.3, top: 0.18 },
   tiller: { y: 0.36, length: 0.98, wood: false },
   // rig and sails
-  rig: { I: 5.2, J: 0.8, P: 5.13, E: 2.74, mast: 3.3, tack: 4.1, boom: 0.86, free: true, rake: 0.3, taper: 0.5, noJib: true },
+  rig: { I: 5.2, J: 0.8, P: 5.13, E: 2.74, mast: 3.3, tack: 4.1, boom: 0.86, free: true, rake: 0.3, taper: 0.5, noJib: true, stow: false },
   main: { area: 7.06, rise: 0.05, boomMax: 90, battens: { n: 3, full: 0 } },
   mastArea: 0.35,
   sails: [

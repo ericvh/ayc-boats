@@ -52,7 +52,8 @@ export default {
   foreHatch: false,
   straps: [-0.22, 0.22],
   tub: { step: 'deck' },
-  kit: { dagger: true, traveller: { s: 0.12 } },
+  sheetEnds: [[0, 0.2, 1.7]],
+  kit: { dagger: true, traveller: { s: 0.12 }, controls: 0, jib: 'lead' },
   // colours
   colours: { boot: 0xf3f2ee, bottom: 0xf3f2ee, stripe: 0x22303f, cover: 0xf2f1ec, foil: 0xf0efe9 },
   sheerStripe: null,

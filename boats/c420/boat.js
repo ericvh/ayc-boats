@@ -31,7 +31,6 @@ export default {
   windage: { front: 0.6, side: 1.6, y: 0.5 },
   engine: { n: 1, kw: 0, sep: 0 },
   rubRail: 'rubber',
-  chute: true,
   // keel, rudder and steering
   keel: { kind: 'board', pivots: true, up: 0.16, centre: 2.2, chord: 0.34, sweep: 0.14, top: 0.4, deckY: 0.3, box: [1.75, 2.65, 0.34] },
   rudder: { hung: true, s: -0.12, chord: 0.24, draft: 0.66, head: 0.46, top: 0.3 },
@@ -47,13 +46,15 @@ export default {
   boomBlock: 0.58,
   fit: { sheetS: 1.6, sheetY: 0.36, track: 0, roll: 0.54 },
   // deck and cockpit
-  cockpit: { flush: true, aft: 0.12, fwd: 2.62, half: 0.62, well: 0.56, sole: 0.05, rim: 0.2 },
+  cockpit: { flush: true, aft: 0.03, fwd: 2.62, half: 0.62, well: 0.5, sole: 0.05, rim: 0.2 },
   trunk: null,
   toeRail: 'low',
   lifelines: false,
   foreHatch: false,
   straps: [-0.22, 0.22],
-  kit: { trapeze: true },
+  jibLead: 0.62,
+  tub: { gate: true, fore: 2.45, cuddy: 0.72 },
+  kit: { trapeze: true, bar: true, sheetCam: false, jib: 'lead', flaps: false, traveller: { s: 0.1 } },
   // colours
   colours: { boot: 0xf3f2ee, bottom: 0xf3f2ee, stripe: 0xb02a2a, cover: 0xf2f1ec, foil: 0xf0efe9 },
   sheerStripe: null,

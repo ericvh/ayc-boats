@@ -55,6 +55,7 @@ export default {
   straps: [-0.1, 0.1],
   thwarts: [1.93],
   thwartY: 0.27,
+  sheetEnds: [[0, 0.1, 0.894]],
   // colours
   colours: { boot: 0xf3f2ee, bottom: 0xf3f2ee, cover: 0xf2f1ec, foil: 0xf0efe9 },
   sheerStripe: null,

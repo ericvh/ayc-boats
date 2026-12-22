@@ -53,7 +53,8 @@ export default {
   toeRail: 'alu',
   lifelines: false,
   foreHatch: false,
+  tub: { stripe: 2, grip: 'floor' },
   // colours
-  colours: { hull: 0xf3f2ee, boot: 0xf3f2ee, bottom: 0xf3f2ee, deck: 0xf2c230, grip: 0xf2c230, foil: 0xb98a4e },
+  colours: { hull: 0xf3f2ee, boot: 0xf3f2ee, bottom: 0xf3f2ee, deck: 0xf2f1ec, grip: 0xeceae3, stripe: 0xd23a2e, foil: 0xb98a4e },
   sheerStripe: null,
 };
