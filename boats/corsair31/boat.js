@@ -65,6 +65,12 @@ export default {
   ],
   sprit: 1.3,
   fit: { sheetS: 0.24, sheetY: 1.06, track: 0.55 },
+  sheeting: {      // as the builder leads them, but the light sails' sheets to a block on each float's stern
+    main: { block: 0.95, drop: 0.1, ends: [[0, 1.06, 0.24]], track: 0.55 },
+    jib: { car: [0.91, 1.08, 4.99], stbd: [[0.98, 1.23, 1.96]], fitted: true },
+    screecher: { car: [3.1, 0.92, 1.6], stbd: [[0.98, 1.23, 1.96]] },
+    spinnaker: { car: [3.1, 0.92, 1.6], stbd: [[0.98, 1.23, 1.96]] },
+  },
   // deck and cockpit
   cockpit: { aft: 0.35, fwd: 2.95, half: 0.88, well: 0.32, sole: 0.36, rim: 0.18 },
   trunk: { half: 0.78, fwd: 6.6, rake: 0.7, halfFwd: 0.32, aftH: 0.6, fwdH: 0.36, lean: 0.3, windows: [[3.3, 5.6, 0.36, 0.76]], popTop: [3.07, 4.2] },
