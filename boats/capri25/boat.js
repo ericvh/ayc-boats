@@ -16,7 +16,7 @@ export default {
   id: 'capri25',
   name: 'Capri 25',
   type: 'keelboat',
-  layout: 'light masthead racer, fin keel, outboard rudder, four berths under a low coachroof',
+  layout: 'light masthead racer, fin keel, spade rudder and tiller, four berths under a low wedge of a coachroof',
   // hull and weights
   loa: 7.49,
   lwl: 5.84,

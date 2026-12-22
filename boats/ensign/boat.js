@@ -37,7 +37,7 @@ export default {
   stem: 1.6,
   // keel, rudder and steering
   keel: { centre: 2.95, chord: 2, ballastY: -0.62, rows: [[-0.14, 4.75, 3.45, 0.055], [-0.4, 4.25, 2.72, 0.075], [-0.68, 3.86, 2.16, 0.09], [-0.91, 3.55, 1.72, 0.09]] },
-  rudder: { s: 1.55, drawS: 1.27, chord: 0.48, draft: 0.86, rows: [[-0.1, 1.42, 0.42, 0.06], [-0.4, 1.5, 0.52, 0.06], [-0.86, 1.78, 0.5, 0.06]] },
+  rudder: { s: 1.55, drawS: 1.27, chord: 0.48, draft: 0.86, rows: [[-0.1, 1.42, 0.42, 0.06], [-0.4, 1.56, 0.56, 0.06], [-0.86, 1.86, 0.56, 0.06]] },
   tiller: { y: 0.78, length: 1, head: 0.44 },
   // rig and sails
   rig: { I: 7.62, J: 2.29, P: 7.75, E: 3.38, tack: 6.6, boom: 1.42, spreaders: 1, keelStepped: true, forwardLowers: true, backstay: 'single', backstayAdj: 'none' },
@@ -57,7 +57,7 @@ export default {
   outboard: { t: -0.27, y: 0.5, size: 0.7 },
   // below
   cabin: { type: 'cuddy', sole: -0.12, vee: 4.7, from: 3.7, seat: 0.3, end: 5.7, head: false },
-  placeAt: [{ id: 'saloon', s: 3.8 }],
+  placeAt: [{ id: 'companionway', s: 3.68 }, { id: 'saloon', s: 3.85 }],
   // colours
   colours: { hull: 0x20406b, stripe: 0xe9e2cf, boot: 0xe9e2cf, bottom: 0x7a2a26, cover: 0x20406b, grip: 0xe8dfc4 },
 };

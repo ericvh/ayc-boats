@@ -13,7 +13,7 @@ export default {
   id: 'j22',
   name: 'J/22',
   type: 'keelboat',
-  layout: 'fractional sloop, fixed keel, long flush cockpit and a cuddy',
+  layout: 'fractional sloop, fixed keel, outboard rudder, long cockpit without coamings and a low cuddy',
   // hull and weights
   loa: 6.86,
   lwl: 5.79,

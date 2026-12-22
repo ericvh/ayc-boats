@@ -13,7 +13,7 @@ export default {
   id: 'j29',
   name: 'J/29',
   type: 'keelboat',
-  layout: 'masthead racer, fixed keel, outboard rudder, long flush cockpit',
+  layout: 'masthead racer, fixed keel, outboard rudder and tiller, long cockpit, two settees and two quarter berths under a low coachroof',
   // hull and weights
   loa: 8.99,
   lwl: 7.62,
