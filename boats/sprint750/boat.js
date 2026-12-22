@@ -1,6 +1,8 @@
 // Corsair Sprint 750 Mk2.
 // Published: LOA 7.40 m (24 ft 3 in), 2.5 m folded, 816 kg, mast 10.5 m; mainsail 24, jib 15, spinnaker 58 m2.
-// Estimated: the beam unfolded (5.5 m), the draft, the shapes of the three hulls, the screecher, the layout and all positions.
+// Published (the Corsair 24 Mk II, whose hulls she has): a rotating mast, a daggerboard, a kick-up rudder on the transom, a folding bowsprit.
+// Estimated: the beam unfolded (5.5 m), the draft, the shapes of the three hulls, the screecher, the cuddy and all positions.
+// Not as she is: her real cockpit is about half as long again (the companionway's place is part of her sailing data, left as it was).
 
 export default {
   // what she is

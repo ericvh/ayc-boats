@@ -1,6 +1,9 @@
 // Corsair 31, the F-31 with the one-design racing rig (Ian Farrier, 1991).
 // Published: LOA 9.40 m (30 ft 10 in), LWL 9.14 m, beam 6.83 m, draft 1.68 m down and 0.41 m up, 1,647 to 2,087 kg by version (1,750 taken); 55.6 m2 of mainsail and jib; spade rudder with a tiller, reverse transom, board under the mast.
-// Estimated: the shapes of the three hulls, how the sail area divides, the light sails, the layout and all positions. She is shown unfolded.
+// Published, from Corsair's sailing manual of 1997 and reviews (boats.com, Practical Sailor): the aft-cockpit boat's rudder hangs on the transom and kicks up (her sailing data
+// keep the place it was given, under the cockpit); a boarding step on the transom; a rotating mast and a retractable carbon bowsprit; a pop-top, 1.88 m under it; grey windows
+// the length of the cabin; a galley with a two-burner stove and a sink, settees, an enclosed head forward and a double V-berth; the board's red and blue lines; winches and lines led aft.
+// Estimated: the shapes of the three hulls, how the sail area divides, the light sails, the sides things are on below and all positions. She is shown unfolded.
 
 export default {
   // what she is
@@ -69,7 +72,7 @@ export default {
   lifelines: false,
   // below
   cabin: { type: 'weekend', sole: -0.24, seat: 0.42, aisle: 0.26, end: 8.1, galley: 'port' },
-  places: [{ id: 'saloon', label: 'Saloon', t: 0.16, s: 4.15, y: -0.22, heading: 0 }],
+  places: [{ id: 'saloon', label: 'Saloon', t: 0.16, s: 4.15, y: -0.22, heading: 0 }, { id: 'bulkhead', label: 'Main bulkhead, looking aft', t: 0.17, s: 5.2, y: -0.22, heading: 180 }],
   // colours
   colours: { stripe: 0x146b6b, boot: 0x146b6b, cover: 0x23272d, spar: 0x1b1d20, foil: 0xe8e8e4 },
 };

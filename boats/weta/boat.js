@@ -1,6 +1,8 @@
 // Weta 4.4 (Roger, Chris and TC Kitchen, New Zealand, 2006).
 // Published: 4.40 m long, 3.50 m beam, about 120 kg ready to sail, 6.6 m carbon mast; mainsail 9.3, jib 3.2, gennaker 8.0 m2; sailed by one to three.
-// Estimated: the shapes of the three hulls, board and rudder, and all positions.
+// Published, from the class's rigging guide and pages: a two-piece carbon mast with the sail in a track and no boom (the sheet goes to the clew); shrouds to the floats;
+// a gennaker rolled on a furler at the end of a carbon prod; a rudder that kicks up; hulls in one colour without stripes (white, grey, yellow, red or blue).
+// Estimated: the shapes of the three hulls, board and rudder, and all positions; that the mast is round and does not rotate (from memory).
 
 export default {
   // what she is
@@ -63,6 +65,7 @@ export default {
     { id: 'gennaker', name: 'Gennaker', kind: 'gennaker', area: 8, high: 0.4 },
   ],
   sprit: 1.1,
+  spritR: 0.021,
   boomBlock: 0.72,
   fit: { sheetS: 0.95, sheetY: 0.42, track: 0 },
   // deck and cockpit

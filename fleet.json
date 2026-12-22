@@ -368,6 +368,7 @@
    "dir": "boats/weta",
    "files": [
     "boat.js",
+    "detail.js",
     "polars.js",
     "sailing.js"
    ]

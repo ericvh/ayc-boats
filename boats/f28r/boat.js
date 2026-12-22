@@ -1,6 +1,8 @@
 // Corsair F-28R (Ian Farrier, 1997), the racing version.
 // Published: LOA 8.66 m (28 ft 5 in), LWL 8.0 m, beam 6.05 m, draft 1.5 m down and 0.36 m up, 1,224 kg; mainsail 29.8, jib 16.3, asymmetric spinnaker 78 m2.
-// Estimated: the shapes of the three hulls, the rig's proportions, the screecher, the layout and all positions. She is shown unfolded.
+// Published, from Corsair's sailing manual of 1997 and the class's pages: an aft cockpit, a rotating mast and a bowsprit, both of carbon on the R; a kick-up rudder on the transom;
+// a daggerboard with a red line to raise it and a blue one to lower it; a pop-top; nets each side and ahead of the forward beams; no backstay, the cap shrouds to the floats.
+// Estimated: the shapes of the three hulls, the rig's proportions, the screecher, the layout below and all positions. She is shown unfolded.
 
 export default {
   // what she is

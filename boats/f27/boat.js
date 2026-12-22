@@ -1,13 +1,18 @@
 // Corsair F-27 (Ian Farrier, 1985).
 // Published: LOA 8.25 m (27 ft 1 in), LWL 8.0 m, beam 5.82 m (2.57 m folded), draft 1.5 m down and 0.36 m up, 1,179 kg; mainsail 25, jib 16.3, spinnaker 76.4 m2.
-// Estimated: the shapes of the three hulls, the rig's proportions, the layout and all positions. She is shown unfolded.
+// Published, from Practical Sailor's review of her and the class's pages: an after cabin for two behind a small cockpit for four, with two windows in the transom; a pop-top over
+// the galley by the companionway; settees facing each other, a table hung on the daggerboard's case, a head forward by the V-berth; the outboard on the port quarter; a kick-up
+// rudder on the transom; board and rudder lines led to the cockpit; no backstay, the cap shrouds to the floats.
+// Estimated: the shapes of the three hulls, the rig's proportions (a rotating aluminium mast, from memory), where the traveller is, and all positions. She is shown unfolded.
+// Not as she is: her cockpit is further aft and her after cabin's top shorter than the real one's (the companionway's place is part of her sailing data, left as it was),
+// and her tiller stops short of the cockpit for the same reason: the helmsman has the extension.
 
 export default {
   // what she is
   id: 'f27',
   name: 'Corsair F-27',
   type: 'trimaran',
-  layout: 'trailerable folding trimaran, daggerboard, cabin with four berths',
+  layout: 'trailerable folding trimaran, daggerboard, pop-top cabin and an after cabin behind the cockpit',
   // hull and weights
   loa: 8.25,
   lwl: 8,
