@@ -1,6 +1,7 @@
 // Catalina 22 (Frank Butler, 1969), the swing-keel boat.
 // Published: LOA 21 ft 6 in, LWL 19 ft 4 in, beam 7 ft 8 in, draft 5 ft down and 2 ft up, 2,250 lb with 550 lb in the keel; I 25.83, J 8, P 21, E 9.66 ft; 150 sq ft genoa.
 // Estimated: hull sections, freeboard, the layout inside and all positions. The pop-top is known (it is in every description of her); where it begins and ends is estimated.
+// Below (estimated): the dinette to port, the galley that slides out from under the cockpit shown as a unit to starboard, the keel's winch under the step.
 
 export default {
   // what she is
@@ -39,7 +40,7 @@ export default {
   cockpit: { aft: 0.3, fwd: 2.15, half: 0.86, well: 0.32, sole: 0.24, seat: 0.62, coaming: 0.9 },
   trunk: { half: 0.76, fwd: 4.95, aftH: 0.4, fwdH: 0.26, windows: [[2.45, 3.5, 0.3, 0.72], [3.65, 4.25, 0.3, 0.7]], popTop: [2.2, 3.72] },
   // below
-  cabin: { type: 'cuddy', sole: -0.12, vee: 4.05, seat: 0.36, end: 5.75, aisle: 0.26 },
+  cabin: { type: 'cuddy', sole: -0.12, vee: 4.05, seat: 0.36, end: 5.75, aisle: 0.26, saloon: 'dinette', galley: 'starboard' },
   // colours
   colours: { stripe: 0x2c5fa5, boot: 0x2c5fa5, cover: 0x2c5fa5, cushion: 0x8d7f63 },
   sheerStripe: [0.15, 0.05, 0.025, 0.018],

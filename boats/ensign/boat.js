@@ -45,7 +45,7 @@ export default {
   lifelines: false,
   foreHatch: false,
   // below
-  cabin: { type: 'cuddy', sole: -0.12, vee: 4.7, from: 3.7, seat: 0.3, end: 5.7 },
+  cabin: { type: 'cuddy', sole: -0.12, vee: 4.7, from: 3.7, seat: 0.3, end: 5.7, head: false },
   // colours
   colours: { hull: 0x20406b, stripe: 0xe9e2cf, boot: 0xe9e2cf, bottom: 0x7a2a26, cover: 0x20406b, grip: 0xe8dfc4 },
 };

@@ -42,7 +42,7 @@ export default {
   trunk: { half: 1.02, fwd: 6.5, halfFwd: 0.45, aftH: 0.32, fwdH: 0.14, rake: 0.8, lean: 0.45, hatch: 0.6, sill: 0.62, windows: [[3.95, 5.2, 0.26, 0.76]] },
   toeRail: 'alu',
   // below
-  cabin: { type: 'cuddy', sole: -0.26, vee: 5.75, from: 4.1, seat: 0.42, end: 7.9, aisle: 0.32 },
+  cabin: { type: 'cuddy', sole: -0.26, vee: 5.75, from: 4.1, seat: 0.42, end: 7.9, aisle: 0.32, galley: 'port', cots: true },
   // colours
   colours: { stripe: 0x1a6b56, boot: 0x1a6b56, cover: 0x1f3d36, bottom: 0x1e2a2a },
 };

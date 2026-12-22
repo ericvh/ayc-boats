@@ -1,6 +1,7 @@
 // Beneteau First 36.7 (Bruce Farr, 2001), deep keel.
 // Published: LOA 35 ft 9 in, LWL 30 ft 3 in, beam 11 ft 4 in, draft 7 ft 3 in, 12,941 lb with 3,847 lb of ballast; I 46.4, J 13.0, P 45.4, E 15.6 ft.
-// Estimated: hull sections, freeboard, the layout inside (the after cabins are only doors) and all positions.
+// Estimated: hull sections, freeboard, the layout inside and all positions.
+// Below (estimated): the three-cabin boat, two after cabins, the head aft to starboard, the galley to port, pale cherry-coloured joinery.
 
 export default {
   // what she is
@@ -44,7 +45,7 @@ export default {
   trunk: { fwd: 8, half: 1.02, fwdH: 0.16, rake: 1 },
   toeRail: 'alu',
   // below
-  cabin: { type: 'cruiser', headroom: 1.88, sole: -0.38, fore: 7.75 },
+  cabin: { type: 'cruiser', wood: 0xb5804f, headroom: 1.88, sole: -0.38, aft: 2, head: 'aft', galleyTo: 5.75, main: 7.5, fore: 7.85, end: 9.7 },
   // colours
   colours: { stripe: 0xb42b2b, boot: 0xb42b2b, cover: 0x2b2f36, cushion: 0x3b5575 },
 };

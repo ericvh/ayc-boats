@@ -1,6 +1,7 @@
 // Beneteau First 36s7 (Jean Berret, 1990s).
 // Published: LOA 35 ft 9 in, LWL 31 ft 1 in, beam 12 ft 5 in, draft 6 ft 1 in, 11,684 lb with 3,650 lb of ballast; I 44.6, J 12.9, P 42, E 15.1 ft.
-// Estimated: hull sections, freeboard, the layout inside (the after cabins are only doors) and all positions.
+// Estimated: hull sections, freeboard, the layout inside and all positions.
+// Below (estimated): one after cabin, the head aft to starboard, the galley to port, a table round the mast's post, warm mahogany-coloured joinery.
 
 export default {
   // what she is
@@ -43,7 +44,7 @@ export default {
   trunk: { fwd: 8, half: 1.1, fwdH: 0.2, rake: 0.9 },
   toeRail: 'alu',
   // below
-  cabin: { type: 'cruiser', headroom: 1.9, sole: -0.38, fore: 7.75 },
+  cabin: { type: 'cruiser', wood: 0xa2643c, headroom: 1.9, sole: -0.38, aft: 1, head: 'aft', galleyTo: 5.7, main: 7.5, fore: 7.85, end: 9.8 },
   // colours
   colours: { stripe: 0x18407c, boot: 0x18407c, cover: 0x18407c, cushion: 0x39577c },
 };

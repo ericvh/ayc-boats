@@ -42,7 +42,7 @@ export default {
   trunk: { fwd: 6.1, windows: [[3.2, 4.25], [4.4, 5.15]] },
   toeRail: 'alu',
   // below
-  cabin: { headroom: 1.83, sole: -0.27 },
+  cabin: { headroom: 1.83, sole: -0.27, head: 'aft' },
   // colours
   colours: { stripe: 0x1c5a66, boot: 0x1c5a66, cover: 0x1c5a66, cushion: 0x557a86 },
 };
