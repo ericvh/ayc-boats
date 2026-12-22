@@ -1,6 +1,6 @@
 // Vanguard 15 (Bob Ames, 1992).
 // Published: 15 ft 3 in long, LWL 15 ft, beam 5 ft 6 in, draft 3 ft 5 in, 200 lb; mainsail 77 and jib 48 sq ft; raked stem, daggerboard, two crew.
-// Estimated: 8 kg of sails, the sections, side decks and all positions.
+// Estimated: 8 kg of sails, the sections, side decks and all positions; the mast is taken to stand on the foredeck's after edge.
 
 export default {
   // what she is
@@ -52,6 +52,7 @@ export default {
   foreHatch: false,
   straps: [-0.22, 0.22],
   tub: { step: 'deck' },
+  kit: { dagger: true },
   // colours
   colours: { boot: 0xf3f2ee, bottom: 0xf3f2ee, stripe: 0x22303f, cover: 0xf2f1ec, foil: 0xf0efe9 },
   sheerStripe: null,
