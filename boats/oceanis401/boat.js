@@ -8,8 +8,6 @@
 //   table, a chart table that faces aft, pale oak.
 // Estimated: hull sections, freeboard, every position and size; the keel's L shape; the saildrive (one test says a shaft);
 //   the second head forward and the galley to port. Not modelled: the chine and the step in her topsides forward.
-// The sailing specification still has the mainsheet's foot where an arch would hold it (fit.sheetS, fit.sheetY): her polars were made
-//   so. The sheet that is drawn goes to the coachroof (sheetEnds, boomBlock).
 
 export default {
   // what she is
@@ -50,7 +48,7 @@ export default {
   ],
   boomBlock: 0.44,
   sheetEnds: [[-0.5, 1.69, 4.95], [0.5, 1.69, 4.95]],
-  fit: { sheetS: 3.7, sheetY: 3.06, track: 0 },
+  fit: { sheetS: 4.95, sheetY: 1.69, track: 0 },
   // deck and cockpit
   cockpit: { aft: 0.3, fwd: 4.2, half: 1.5, well: 0.68, open: true, teak: true },
   trunk: { fwd: 8.9, half: 1.3, fwdH: 0.24, rake: 0.9, windows: [[4.6, 6.6, 0.3, 0.76], [6.8, 7.85, 0.34, 0.74]] },

@@ -53,8 +53,8 @@ export default {
   windage: { front: 2.3, side: 4.6, y: 0.7 },
   engine: { n: 1, kw: 0, sep: 0 },
   // keel, rudder and steering
-  keel: { kind: 'board', up: 0.2, centre: 3.6, chord: 0.36, sweep: 0.1, deckY: 0.64 },
-  rudder: { hung: true, s: -0.15, chord: 0.26, draft: 1, head: 0.72, top: 0.52, draw: false },
+  keel: { kind: 'board', up: 0.2, centre: 4, chord: 0.36, sweep: 0.1, deckY: 0.64 },
+  rudder: { hung: true, s: 0.07, chord: 0.24, draft: 0.72, twin: { x: 2.56, cant: 0 }, head: 0.72, top: 0.52, draw: false },
   tiller: { y: 0.8, length: 1.15, wood: false },
   // rig and sails
   rig: { I: 9, J: 2.55, P: 10.8, E: 2.9, tack: 6.95, boom: 1.3, spreaders: 1, sweep: 1.1, chainAt: [2.51, 0.66, 3.35], rake: 0.35, furler: true },

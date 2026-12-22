@@ -8,8 +8,7 @@
 //   steps, a galley in a line along the starboard side, a settee to port with a fixed table and two stools bolted to the sole,
 //   a small chart table, a post under the mast.
 // Estimated: hull sections, freeboard, every position and size; the saildrive; pale oak.
-// Not modelled: the hard chine aft. The sailing specification has one rudder (rudder.s, chord, draft): her polars were made so, and it
-//   is left. The two that are drawn come from rudder.pair.
+// Not modelled: the hard chine aft.
 
 export default {
   // what she is
@@ -36,7 +35,7 @@ export default {
   hullPorts: [[4.7, 6.4, 0.36, 0.2], [7.7, 8.4, 0.36, 0.17]],
   // keel, rudder and steering
   keel: { centre: 5.7, chord: 1.2, root: 1.4, tip: 1.05, sweep: 0.3, bulb: [1.9, 0.17, -0.3], ballastY: -1.65 },
-  rudder: { s: 1, chord: 0.5, draft: 1.75, pair: { x: 1.05, cant: 14, chord: 0.42, draft: 1.5 } },
+  rudder: { s: 1, chord: 0.42, draft: 1.5, twin: { x: 1.05, cant: 14 } },
   drive: 'saildrive',
   wheels: [-0.92, 0.92],
   wheel: { r: 0.42, y: 1.44, stand: 0.52 },

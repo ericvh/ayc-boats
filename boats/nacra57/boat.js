@@ -1,5 +1,5 @@
 // Nacra 5.7 (1984).
-// Published (data sheets, first round): 18 ft 6 in long, 375 lb, no boards and no boom; the 570 Sport's sails are 16.55 and 4.9 m2. The beam here is 8 ft 6 in; other sheets give 8 ft (left: it is what she sails on).
+// Published (data sheets, first round): 18 ft 6 in long, 375 lb, no boards and no boom; the 570 Sport's sails are 16.55 and 4.9 m2. The beam is 2.5 m (8 ft 2 in), as one data sheet has the 570's; others give 8 ft.
 // Published (owners on thebeachcats.com): skeg hulls with no boards, a boomless mainsail on which sheet tension does the work of a boom, a big uncluttered trampoline,
 // a mast extrusion of 29 ft, longer rudders than the 5.2's, sharp bows; early boats were solid glass.
 // Estimated: the sail areas (those of the later 570 taken), hull sections, the skegs' outline, all positions.
@@ -15,13 +15,13 @@ export default {
   // hull and weights
   loa: 5.64,
   lwl: 5.45,
-  beam: 2.59,
+  beam: 2.5,
   draft: 0.42,
   weight: 170,
   crew: { n: 2, kg: 72 },
   kg: 0.45,
   cat: {
-    c: 1.08,
+    c: 1.035,
     half: 0.17,
     deck: 0.42,
     sheer: 0.06,

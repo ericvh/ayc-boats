@@ -49,7 +49,7 @@ export default {
   sails: [
   ],
   boomBlock: 0.5,
-  fit: { sheetS: 1, sheetY: 0.12, track: 0, roll: 0.36, shroudT: 0.4 },
+  fit: { sheetS: 0.894, sheetY: 0.12, track: 0, roll: 0.36, shroudT: 0.4 },
   // deck and cockpit
   cockpit: { flush: true, aft: 0.05, fwd: 2.14, half: 0.6, well: 0.6, sole: 0.02, rim: 0.03 },
   trunk: null,

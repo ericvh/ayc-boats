@@ -10,7 +10,6 @@
 // bow and stern cleats and chocks at the bow; a small outboard.
 // Estimated: hull sections, freeboard, the long keel's outline, every position and size, the curve of the coamings round the after end,
 // the lazarette's lid, the outboard on a bracket and its side, her colours (a dark hull with a pale stripe is one of many).
-// The physics has her rudder post 0.3 m further forward than it is drawn (rudder.s: 1.55, kept so that her polars stand).
 
 export default {
   // what she is
@@ -37,7 +36,7 @@ export default {
   stem: 1.6,
   // keel, rudder and steering
   keel: { centre: 2.95, chord: 2, ballastY: -0.62, rows: [[-0.14, 4.75, 3.45, 0.055], [-0.4, 4.25, 2.72, 0.075], [-0.68, 3.86, 2.16, 0.09], [-0.91, 3.55, 1.72, 0.09]] },
-  rudder: { s: 1.55, drawS: 1.27, chord: 0.48, draft: 0.86, rows: [[-0.1, 1.42, 0.42, 0.06], [-0.4, 1.56, 0.56, 0.06], [-0.86, 1.86, 0.56, 0.06]] },
+  rudder: { s: 1.27, chord: 0.48, draft: 0.86, rows: [[-0.1, 1.42, 0.42, 0.06], [-0.4, 1.56, 0.56, 0.06], [-0.86, 1.86, 0.56, 0.06]] },
   tiller: { y: 0.78, length: 1, head: 0.44 },
   // rig and sails
   rig: { I: 7.62, J: 2.29, P: 7.75, E: 3.38, tack: 6.6, boom: 1.42, spreaders: 1, keelStepped: true, forwardLowers: true, backstay: 'single', backstayAdj: 'none' },

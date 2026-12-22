@@ -28,7 +28,7 @@ Speeds are the simulator's own, in 12 knots of true wind on flat water: at 60 de
 | Boat | id | Length | Speed at 60° | Best speed |
 |---|---|---|---|---|
 | J/24 | `j24` | 7.3 m | 6.2 kn | 6.4 kn |
-| J/22 | `j22` | 6.9 m | 6.1 kn | 6.3 kn |
+| J/22 | `j22` | 6.9 m | 6.0 kn | 6.1 kn |
 | Pearson 26 | `pearson26` | 8.0 m | 5.9 kn | 6.1 kn |
 | Pearson 27 | `pearson27` | 8.2 m | 6.0 kn | 6.1 kn |
 | Ensign | `ensign` | 6.9 m | 5.0 kn | 5.3 kn |
@@ -99,8 +99,8 @@ sailboat databases. Hull sections, freeboards, layouts below and where things st
 The comment at the top of each `boat.js` says which is which. The Catalina 25, J/80 and Melges 15 came from the simulator's
 repository, and have a `NOTES.md` each.
 
-Three of the boats have published speeds to compare with. Against ORC's tables, from 6 to 20 knots of wind, the J/24 and the J/22
-are 3.9% off on average and the 11:Metre 4.6% (`node tests/sail.mjs j24 j22 elevenmetre`). The speeds of the rest follow from the same physics and
+Three of the boats have published speeds to compare with. Against ORC's tables, from 6 to 20 knots of wind, the J/24 is 3.9% off on average,
+the J/22 4.3% and the 11:Metre 4.6% (`node tests/sail.mjs j24 j22 elevenmetre`). The speeds of the rest follow from the same physics and
 their dimensions, and are not checked against anything. The multihulls' are the least certain.
 
 ## Changing one, or adding one

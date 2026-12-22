@@ -4,8 +4,8 @@
 // the galley by the companionway; settees facing each other, a table hung on the daggerboard's case, a head forward by the V-berth; the outboard on the port quarter; a kick-up
 // rudder on the transom; board and rudder lines led to the cockpit; no backstay, the cap shrouds to the floats.
 // Estimated: the shapes of the three hulls, the rig's proportions (a rotating aluminium mast, from memory), where the traveller is, and all positions. She is shown unfolded.
-// Not as she is: her cockpit is further aft and her after cabin's top shorter than the real one's (the companionway's place is part of her sailing data, left as it was),
-// and her tiller stops short of the cockpit for the same reason: the helmsman has the extension.
+// Not certain: her cockpit may be further aft and her after cabin's top shorter than the real boat's. No drawing with stations was found, so both are left
+// as estimated. Her tiller reaches over the after cabin into the cockpit.
 
 export default {
   // what she is
@@ -55,7 +55,7 @@ export default {
   // keel, rudder and steering
   keel: { kind: 'board', up: 0.36, centre: 4.15, chord: 0.55, sweep: 0.1, deckY: 1.42, top: 1.5, le: 4.3 },
   rudder: { hung: true, s: -0.18, chord: 0.36, draft: 1.05, head: 0.96, top: 0.76 },
-  tiller: { y: 1.04, length: 1.15, wood: false, rise: 0.3 },
+  tiller: { y: 1.04, length: 1.75, wood: false, rise: 0.3 },
   outboard: { t: -0.47, y: 0.32 },
   // rig and sails
   rig: { I: 8.6, J: 3.45, P: 9.3, E: 3.35, tack: 7.95, boom: 1.75, spreaders: 1, sweep: 1.1, chainAt: [2.61, 0.78, 3.3], rake: 0.35 },

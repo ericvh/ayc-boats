@@ -8,8 +8,6 @@
 // 4 ft of headroom, a V-berth with a portable head under its after end, settees that run under the cockpit, a sink to port and an icebox under
 // the companionway step.
 // Estimated: hull sections, freeboard, every position and size, the one long window a side, the wedge of the coachroof.
-// The physics has her rudder on the transom (rudder.s: -0.15, an error kept so that her polars stand); she is drawn with the spade rudder she
-// has (rudder.drawS).
 
 export default {
   // what she is
@@ -34,7 +32,7 @@ export default {
   residuary: ['sport', 1],
   // keel, rudder and steering
   keel: { centre: 3.75, chord: 0.86, root: 1.1, tip: 0.66, sweep: 0.42 },
-  rudder: { s: -0.15, drawS: 0.3, chord: 0.36, draft: 0.98 },
+  rudder: { s: 0.3, chord: 0.36, draft: 0.98 },
   tiller: { y: 1.04, length: 1.15, head: 0.66 },
   // rig and sails
   rig: { I: 9.37, J: 3, P: 8.08, E: 2.9, spreaders: 1, forwardLowers: true, backstay: 'split', backstayAdj: 'tackle' },
