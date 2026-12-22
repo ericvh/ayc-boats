@@ -142,6 +142,7 @@
    "dir": "boats/catalina30",
    "files": [
     "boat.js",
+    "detail.js",
     "polars.js",
     "sailing.js"
    ]
@@ -152,6 +153,7 @@
    "dir": "boats/hunter30",
    "files": [
     "boat.js",
+    "detail.js",
     "polars.js",
     "sailing.js"
    ]
