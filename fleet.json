@@ -323,6 +323,7 @@
    "dir": "boats/laser",
    "files": [
     "boat.js",
+    "detail.js",
     "polars.js",
     "sailing.js"
    ]
@@ -333,6 +334,7 @@
    "dir": "boats/sunfish",
    "files": [
     "boat.js",
+    "detail.js",
     "polars.js",
     "sailing.js"
    ]
@@ -343,6 +345,7 @@
    "dir": "boats/fj",
    "files": [
     "boat.js",
+    "detail.js",
     "polars.js",
     "sailing.js"
    ]
@@ -373,6 +376,7 @@
    "dir": "boats/c420",
    "files": [
     "boat.js",
+    "detail.js",
     "polars.js",
     "sailing.js"
    ]

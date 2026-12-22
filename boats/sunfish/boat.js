@@ -1,6 +1,11 @@
 // Sunfish (Alex Bryan and Cortlandt Heyniger, 1951).
 // Published: 13 ft 10 in long, LWL 13 ft, beam 4 ft 1 in, 129 lb; sail 75 sq ft (luff and foot 13 ft 4 in, leech 14 ft 4 in).
-// Estimated: 9 kg of rig and foils, the sections, where the mast stands, and all positions.
+// From the builder's rigging guide: the halyard through the mast's cap and a fairlead on deck to a cleat, a wire bridle over the
+// tiller, the mainsheet's block on an eye strap on the deck between the daggerboard well and the cockpit, a bailer in the cockpit.
+// From what the class is known for: a hard chine, an aluminium trim round the gunwale, a footwell with a locker aft, a splash rail.
+// Estimated: 9 kg of rig and foils, the sections (her bottom is drawn flat between the chines), where the mast stands, all
+// positions, and her paint: a white deck with one stripe down the middle is one of many the class has carried.
+// Her own pieces are in detail.js.
 
 export default {
   // what she is
@@ -30,6 +35,7 @@ export default {
   stem: 1.1,
   camber: 0.07,
   residuary: 'dinghy',
+  chine: true,
   windage: { front: 0.4, side: 1, y: 0.42 },
   engine: { n: 1, kw: 0, sep: 0 },
   wet: { drain: 5 },
@@ -52,7 +58,9 @@ export default {
   toeRail: 'alu',
   lifelines: false,
   foreHatch: false,
+  tub: { stripe: 2, grip: 'floor' },
+  kit: { traveller: { s: 0.22, t: 0.33, wire: true } },
   // colours
-  colours: { hull: 0xf3f2ee, boot: 0xf3f2ee, bottom: 0xf3f2ee, deck: 0xf2c230, grip: 0xf2c230, foil: 0xb98a4e },
+  colours: { hull: 0xf3f2ee, boot: 0xf3f2ee, bottom: 0xf3f2ee, deck: 0xf2f1ec, grip: 0xeceae3, stripe: 0xd23a2e, foil: 0xb98a4e },
   sheerStripe: null,
 };

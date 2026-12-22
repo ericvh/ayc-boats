@@ -1,6 +1,11 @@
 // Laser, now the ILCA 7 (Bruce Kirby, 1970).
 // Published: 4.20 m long, LWL 3.81 m, beam 1.39 m, bare hull 59 kg; sail 7.06 m2 (luff 5.13, foot 2.74, leech 5.55 m).
-// Estimated: 16 kg of spars, sail and foils, the sections, and all positions. The centre of gravity stands for a sailor hiking out.
+// From the builder's rigging manual and the class rules (how she is rigged, not where to the centimetre): an unstayed mast in two
+// halves, a sleeved sail, the mainsheet's ratchet block on a spring at the forward end of the cockpit by the hiking strap, the
+// traveller through two fairleads on the stern to a cleat on the deck, the cunningham and outhaul from a block plate by the mast
+// to a plate of two cleats by the daggerboard well, the vang on the mast, a bailer, a shock cord on the daggerboard.
+// Estimated: 16 kg of spars, sail and foils, the sections, the size and depth of the cockpit, and all positions.
+// The centre of gravity stands for a sailor hiking out. Her own pieces are in detail.js.
 
 export default {
   // what she is
@@ -36,7 +41,7 @@ export default {
   rudder: { hung: true, s: -0.12, chord: 0.22, draft: 0.62, head: 0.3, top: 0.18 },
   tiller: { y: 0.36, length: 0.98, wood: false },
   // rig and sails
-  rig: { I: 5.2, J: 0.8, P: 5.13, E: 2.74, mast: 3.3, tack: 4.1, boom: 0.86, free: true, rake: 0.3, taper: 0.5, noJib: true },
+  rig: { I: 5.2, J: 0.8, P: 5.13, E: 2.74, mast: 3.3, tack: 4.1, boom: 0.86, free: true, rake: 0.3, taper: 0.5, noJib: true, stow: false },
   main: { area: 7.06, rise: 0.05, boomMax: 90, battens: { n: 3, full: 0 } },
   mastArea: 0.35,
   sails: [
@@ -44,7 +49,7 @@ export default {
   boomBlock: 0.52,
   fit: { sheetS: 1.98, sheetY: 0.36, track: 0, roll: 0.45 },
   // deck and cockpit
-  cockpit: { flush: true, aft: 0.5, fwd: 1.95, half: 0.4, well: 0.3, sole: 0.1, rim: 0.2 },
+  cockpit: { flush: true, aft: 0.5, fwd: 1.95, half: 0.4, well: 0.26, sole: 0.1, rim: 0.2 },
   trunk: null,
   toeRail: 'none',
   lifelines: false,
