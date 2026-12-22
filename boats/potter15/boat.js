@@ -1,6 +1,6 @@
 // West Wight Potter 15 (Stanley Smith).
 // Published: LOA 15 ft, LWL 11 ft 10 in, beam 5 ft 6 in, draft 3 ft down and 7 in up, 475 lb; I 11, J 4.58, P 13.5, E 8.25 ft; mainsail 54 and jib 23 sq ft.
-// Estimated: hull sections, freeboard, the board, the cabin and all positions.
+// Estimated: hull sections, freeboard, the board, the cabin and all positions. Her rig has no backstay: swept shrouds and the forestay hold the mast (as built).
 
 export default {
   // what she is
@@ -34,7 +34,7 @@ export default {
   tiller: { y: 0.7, length: 0.8 },
   outboard: { t: -0.4, y: 0.2 },
   // rig and sails
-  rig: { I: 3.35, J: 1.4, P: 4.11, E: 2.51, tack: 4.5, boom: 1.42, spreaders: 0 },
+  rig: { I: 3.35, J: 1.4, P: 4.11, E: 2.51, tack: 4.5, boom: 1.42, spreaders: 0, backstay: 'none' },
   main: { area: 5.05, roach: 1 },
   sails: [
     { id: 'jib', name: 'Working jib', kind: 'jib', area: 2.18, lp: 1 },
