@@ -47,10 +47,12 @@ export default {
   toeRail: 'low',
   lifelines: false,
   pulpit: true,
+  winches: false,
   chine: 13,
   foreHatch: false,
   // below
   cabin: { type: 'cuddy', sole: -0.06, vee: 3.1, seat: 0.18, end: 3.95, aisle: 0.16 },
+  placeAt: { saloon: { y: -0.3 }, vberth: { y: -0.3, t: 0.2, s: 2.75 } },
   // colours
   colours: { stripe: 0x2a5b9c, boot: 0x2a5b9c, cover: 0x2a5b9c, bottom: 0xe8e6df, foil: 0xb9bec3 },
 };

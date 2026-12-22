@@ -42,7 +42,7 @@ export default {
   ],
   // deck and cockpit
   cockpit: { fwd: 2.75 },
-  trunk: { fwd: 6.2, fwdH: 0.19, step: [4.62, 0.16], windows: [[3.02, 4.36, 0.3, 0.76], [5.2, 5.7, 0.24, 0.72]] },
+  trunk: { fwd: 6.2, fwdH: 0.19, step: [4.62, 0.2], windows: [[3.02, 4.36, 0.3, 0.76], [5.2, 5.7, 0.24, 0.72]] },
   toeRail: 'low',
   rubRail: 'rubber',
   anchorLocker: false,

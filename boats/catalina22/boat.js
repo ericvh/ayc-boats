@@ -29,7 +29,7 @@ export default {
   tiller: { y: 0.96, length: 1 },
   outboard: { t: -0.5, y: 0.35 },
   // rig and sails
-  rig: { I: 7.87, J: 2.44, P: 6.4, E: 2.94, spreaders: 1, forwardLowers: true },
+  rig: { I: 7.87, J: 2.44, P: 6.4, E: 2.94, spreaders: 1, forwardLowers: true, backstayT: 0.3 },
   sails: [
     { id: 'jib', name: '110% jib', kind: 'jib', lp: 1.1 },
     { id: 'genoa', name: '150% genoa', kind: 'genoa', lp: 1.5, area: 13.94 },
@@ -37,10 +37,17 @@ export default {
   ],
   fit: { sheetS: 0.12, sheetY: 0.9, track: 0.2 },
   // deck and cockpit
-  cockpit: { aft: 0.3, fwd: 2.15, half: 0.86, well: 0.32, sole: 0.24, seat: 0.62, coaming: 0.9 },
+  cockpit: { aft: 0.3, fwd: 2.15, half: 0.86, well: 0.32, sole: 0.24, seat: 0.62, coaming: 0.9, lockers: [] },
   trunk: { half: 0.76, fwd: 4.95, aftH: 0.4, fwdH: 0.26, windows: [[2.45, 3.5, 0.3, 0.72], [3.65, 4.25, 0.3, 0.7]], popTop: [2.2, 3.72] },
+  toeRail: 'low',
+  rubRail: 'alu',
+  anchorLocker: false,
+  foreHatch: 4.5,
+  vents: [],
+  ladder: 0.42,
   // below
   cabin: { type: 'cuddy', sole: -0.12, vee: 4.05, seat: 0.36, end: 5.75, aisle: 0.26, saloon: 'dinette', galley: 'starboard' },
+  placeAt: { vberth: { t: 0.14, s: 3.4 } },
   // colours
   colours: { stripe: 0x2c5fa5, boot: 0x2c5fa5, cover: 0x2c5fa5, cushion: 0x8d7f63 },
   sheerStripe: [0.15, 0.05, 0.025, 0.018],
