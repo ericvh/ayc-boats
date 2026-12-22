@@ -66,7 +66,7 @@ export default {
   toeRail: 'none',
   lifelines: false,
   // below
-  cabin: { type: 'cuddy', sole: -0.24, vee: 5.4, seat: 0.42, aisle: 0.26, end: 7.3 },
+  cabin: { type: 'cuddy', sole: -0.24, vee: 5.4, seat: 0.42, aisle: 0.26, end: 7.3, galley: 'port' },
   // colours
   colours: { stripe: 0xc23a2e, boot: 0xc23a2e, cover: 0x23272d, spar: 0x1b1d20, foil: 0xe8e8e4 },
 };

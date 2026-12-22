@@ -1,6 +1,7 @@
 // Catalina 27 (Frank Butler, 1971), standard rig.
 // Published: LOA 26 ft 10 in, LWL 21 ft 9 in, beam 8 ft 10 in, draft 4 ft, 6,850 lb with 2,700 lb of ballast; I 34.5, J 11.25, P 28.67, E 10.5 ft.
 // Estimated: hull sections, freeboard, the layout inside and all positions.
+// Below (estimated): the dinette boat, with the dinette to port and the galley to starboard.
 
 export default {
   // what she is
@@ -38,7 +39,7 @@ export default {
   trunk: { fwd: 6.05, half: 0.88, windows: [[3.12, 4.2], [4.35, 5.1]] },
   toeRail: 'alu',
   // below
-  cabin: { headroom: 1.85, sole: -0.33 },
+  cabin: { headroom: 1.85, sole: -0.33, galley: 'starboard', saloon: 'dinette', nav: false, quarter: false },
   // colours
   colours: { stripe: 0x7c4a22, boot: 0x7c4a22, cover: 0x2f4d6a, cushion: 0x9c7d56 },
 };

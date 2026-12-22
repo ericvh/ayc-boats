@@ -1,6 +1,7 @@
 // Beneteau Oceanis 38 (Finot-Conq, 2013). The club's results say only "Beneteau 38"; this is the closest current model.
 // Published: LOA 37 ft 9 in, LWL 35 ft 2 in, beam 13 ft 1 in, draft 6 ft 10 in, 15,102 lb with 3,946 lb of ballast; I 46, J 15.7, P 43.5, E 13.8 ft.
-// Estimated: hull sections, freeboard, the layout inside (the after cabins are only doors) and all positions.
+// Estimated: hull sections, freeboard, the layout inside and all positions.
+// Below (estimated): two after cabins, the head aft to starboard, the galley to port, a U-shaped settee, light oak.
 
 export default {
   // what she is
@@ -44,7 +45,7 @@ export default {
   toeRail: 'alu',
   arch: { s: 3.55, y: 3 },
   // below
-  cabin: { type: 'cruiser', headroom: 1.98, sole: -0.42, fore: 7.75, main: 6.9 },
+  cabin: { type: 'cruiser', headroom: 1.98, sole: -0.42, aft: 2, head: 'aft', saloon: 'u', galleyTo: 6.1, main: 7.9, fore: 8.3 },
   // colours
   colours: { stripe: 0x3a3f46, boot: 0x3a3f46, cover: 0x8d949c, cushion: 0xb8b1a4 },
 };

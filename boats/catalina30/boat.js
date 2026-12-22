@@ -1,6 +1,7 @@
 // Catalina 30 (Frank Butler, 1974), standard rig and fin keel.
 // Published: LOA 29 ft 11 in, LWL 25 ft, beam 10 ft 10 in, 10,200 lb with 4,200 lb of ballast; I 41, J 11.5, P 35, E 11.5 ft. Draft 5 ft 3 in.
 // Estimated: hull sections, freeboard, the layout inside and all positions.
+// Below (estimated from the usual description of her): galley to starboard, chart table and quarter berth to port, a U-shaped dinette, the head forward.
 
 export default {
   // what she is
@@ -39,7 +40,7 @@ export default {
   trunk: { fwd: 6.75, half: 1.08 },
   toeRail: 'alu',
   // below
-  cabin: { type: 'cruiser', headroom: 1.93, sole: -0.36, fore: 6.55 },
+  cabin: { type: 'cruiser', headroom: 1.93, sole: -0.36, fore: 6.55, galley: 'starboard', saloon: 'u' },
   // colours
   colours: { stripe: 0x1f4f8f, boot: 0x1f4f8f, cover: 0x1f4f8f, cushion: 0x55708f },
 };
