@@ -30,6 +30,7 @@ export default {
     stem: -0.3,
     stripes: [[0.5, 0.86, 'stripe', 0.3, 1], [0.3, 0.42, 'boot', 0.3, 0.92]],
     selfTack: true,
+    tramp: { sides: 'track' },
   },
   trapeze: 2.34,
   windage: { front: 1.1, side: 2.2, y: 0.6 },
