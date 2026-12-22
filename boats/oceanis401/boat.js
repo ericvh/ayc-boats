@@ -1,7 +1,7 @@
 // Beneteau Oceanis 40.1 (Marc Lombard, 2019).
 // Published: hull 39 ft 4 in (42 ft 3 in over the bowsprit), LWL 38 ft 5 in, beam 13 ft 9 in, draft 7 ft 1 in, 17,604 lb with 4,425 lb of ballast; I 49.6, J 15.7, P 48.2, E 16.7 ft; twin rudders.
 // Estimated: hull sections, freeboard, the layout inside (the after cabins are only doors) and all positions.
-// Estimated too: the cast iron keel's L shape (its bulb runs aft), and the saildrive.
+// Estimated too: the cast iron keel's L shape (its bulb runs aft), the saildrive, and where the windows in the topsides are.
 
 export default {
   // what she is
@@ -26,6 +26,7 @@ export default {
   reverse: 0.08,
   residuary: ['surfer', 1],
   engine: { n: 1, kw: 33, sep: 0 },
+  hullPorts: [[4.9, 6.8, 0.38, 0.21], [8.0, 8.9, 0.38, 0.18]],
   // keel, rudder and steering
   keel: { centre: 5.95, chord: 1.2, root: 1.4, tip: 1.05, sweep: 0.3, bulb: [2, 0.18, -0.32], ballastY: -1.72 },
   rudder: { s: 0.95, chord: 0.42, draft: 1.55, twin: { x: 1.15, cant: 14 } },
