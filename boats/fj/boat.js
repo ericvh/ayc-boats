@@ -58,7 +58,7 @@ export default {
   straps: [-0.22, 0.22],
   jibLead: 0.56,
   tub: { gate: true },
-  kit: { flaps: false, sheetCam: false, jib: 'ratchet' },
+  kit: { flaps: false, sheetCam: false, jib: 'ratchet', controls: 0 },
   // colours
   colours: { boot: 0xf3f2ee, bottom: 0xf3f2ee, stripe: 0x1f4f9a, cover: 0xf2f1ec, foil: 0xf0efe9 },
   sheerStripe: null,

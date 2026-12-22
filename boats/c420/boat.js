@@ -59,7 +59,7 @@ export default {
   straps: [-0.22, 0.22],
   jibLead: 0.62,
   tub: { gate: true, fore: 2.45, cuddy: 0.72 },
-  kit: { trapeze: true, bar: true, sheetCam: false, jib: 'lead', flaps: false, traveller: { s: 0.1 } },
+  kit: { trapeze: true, bar: true, sheetCam: false, jib: 'lead', flaps: false, controls: 0, traveller: { s: 0.1 } },
   // colours
   colours: { boot: 0xf3f2ee, bottom: 0xf3f2ee, stripe: 0xb02a2a, cover: 0xf2f1ec, foil: 0xf0efe9 },
   sheerStripe: null,
