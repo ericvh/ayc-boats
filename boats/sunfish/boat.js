@@ -22,6 +22,7 @@ export default {
   weight: 59,
   extra: 9,
   crew: { n: 1, kg: 78 },
+  phrf: { rating: 264, est: true, src: "US Sailing's Portsmouth number 99.2 (2021), by its conversion 6 x D-PN - 330" },
   unballasted: true,
   kg: -0.4,
   sections: 'pram',

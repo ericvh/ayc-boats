@@ -5,6 +5,7 @@ export const SAILING = {
   displacement: 2042,
   weighed: 'as published, with a crew of two (160 kg): no fuel, water or stores',
   crewIn: { n: 2, kg: 80 },
+  phrf: { rating: 222, src: "Austin Yacht Club; some of the club's are 228" },
   mono: true,
   lwl: 6.76,
   hull: {

@@ -24,6 +24,7 @@ export default {
   weighed: 'as published, with a crew of five (410 kg)',
   ballast: 725,
   crew: { n: 5, kg: 82 },
+  phrf: { rating: 69, src: 'Austin Yacht Club' },
   sections: 'sport',
   overhang: 0.75,
   widest: 0.44,

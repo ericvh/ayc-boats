@@ -19,6 +19,7 @@ export default {
   draft: 1.3,
   weight: 180,
   crew: { n: 2, kg: 75 },
+  phrf: { rating: 45, est: true, src: "US Sailing's Portsmouth number 62.4 (2017, Formula 18), by its conversion 6 x D-PN - 330" },
   kg: 0.45,
   cat: {
     c: 1.09,

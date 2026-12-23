@@ -21,6 +21,7 @@ export default {
   weight: 215,
   ballast: 45,
   crew: { n: 2, kg: 75 },
+  phrf: { rating: 498, est: true, src: "US Sailing's Portsmouth number 138.1 (2017), by its conversion 6 x D-PN - 330" },
   unballasted: true,
   kg: -0.1,
   sections: 'pram',

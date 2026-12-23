@@ -92,6 +92,20 @@ Speeds are the simulator's own, in 12 knots of true wind on flat water: at 60 de
 - **Nacra 5.5**: sailed as a sloop. Some at the club sail with the mainsail alone.
 - **"Beneteau 28"** in the results is not modelled, because it is not clear which boat it is.
 
+## Handicaps
+
+Races between boats of different kinds are scored on corrected time in the simulator, from the `phrf` in each `boat.js` (`sailing.js` for the
+boats copied from there). `src` says where it is from:
+
+- **Keelboats, the F-27 and the Corsair 31**: Austin Yacht Club's own ratings, from its [list of 2018](https://austinyachtclub.net/wp-content/uploads/PHRF_Ratings_2018-active.pdf)
+  and the later lists linked from its [handicap page](https://austinyachtclub.net/handicap-rating-information/). Where the club has several for a class, a common one is used.
+  The Oceanis 38's 168 is marked provisional there and looks slow for her (the larger Oceanis 40.1 has 111).
+- **F-28R and Sprint 750**: the [Corsair ratings sheet](https://www.regattanetwork.com/clubmgmt/regatta_uploads/11954/SBMRRatingsandAdjustments.pdf). The club's own lists have 15 for an F-28R, and 24 and 36 for two Sprint 750s.
+- **Beach cats, dinghies, the Weta and the Potter 15** are not normally rated under PHRF. Theirs come from US Sailing's Portsmouth numbers
+  ([2017](https://www.ussailing.org/wp-content/uploads/2018/01/2017-Portsmouth-Precalculated-Classes.pdf), [2021 update](https://www.regattanetwork.com/clubmgmt/regatta_uploads/25171/DIYRAPortsmouthNumberDPNUpdate.pdf))
+  by the relation in its handbook, PHRF = 6 × D-PN − 330, and are marked `est`. The Optimist and the Potter lie beyond the end of the handbook's table.
+- **Diam 24 and Melges 15**: no number was found, so the simulator rates them from their polars.
+
 ## How true they are
 
 Lengths, beams, drafts, weights and rigs are published ones: builders' and class associations' figures, ORC certificates and the usual
