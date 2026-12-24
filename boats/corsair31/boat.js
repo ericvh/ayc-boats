@@ -19,6 +19,7 @@ export default {
   draft: 1.68,
   weight: 1750,
   crew: { n: 4, kg: 80 },
+  phrf: { rating: -51, src: 'Austin Yacht Club' },
   unballasted: true,
   kg: 0.6,
   sections: 'float',

@@ -5,6 +5,7 @@ export const SAILING = {
   displacement: 1665,
   weighed: 'as published, with the 350 kg of crew her class allows',
   crewIn: { n: 4, kg: 87.5 },
+  phrf: { rating: 117, src: 'Austin Yacht Club' },
   mono: true,
   lwl: 6.71,
   hull: {

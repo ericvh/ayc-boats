@@ -19,6 +19,7 @@ export default {
   weight: 907,
   ballast: 283,
   crew: { n: 2, kg: 80 },
+  phrf: { rating: 246, src: 'Austin Yacht Club' },
   sections: 'classic',
   overhang: 0.95,
   widest: 0.47,

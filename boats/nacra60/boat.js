@@ -17,6 +17,7 @@ export default {
   draft: 0.97,
   weight: 190,
   crew: { n: 2, kg: 75 },
+  phrf: { rating: 33, est: true, src: "US Sailing's Portsmouth number 60.4 (2017, with a spinnaker), by its conversion 6 x D-PN - 330" },
   kg: 0.45,
   cat: {
     c: 1.08,

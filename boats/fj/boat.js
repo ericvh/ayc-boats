@@ -22,6 +22,7 @@ export default {
   weight: 100,
   extra: 5,
   crew: { n: 2, kg: 65 },
+  phrf: { rating: 258, est: true, src: "US Sailing's Portsmouth number 97.9 (2017, International FJ), by its conversion 6 x D-PN - 330" },
   unballasted: true,
   kg: -0.5,
   sections: 'dinghy',

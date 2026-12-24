@@ -18,6 +18,7 @@ export default {
   draft: 1.65,
   weight: 816,
   crew: { n: 3, kg: 80 },
+  phrf: { rating: 33, src: 'Corsair ratings sheet the club refers to' },
   unballasted: true,
   kg: 0.45,
   sections: 'float',

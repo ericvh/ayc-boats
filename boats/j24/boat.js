@@ -22,6 +22,7 @@ export default {
   weighed: 'as her ORC certificate has her, with a crew of five (350 kg)',
   ballast: 431,
   crew: { n: 5, kg: 70 },
+  phrf: { rating: 168, src: 'Austin Yacht Club' },
   sections: 'sport',
   overhang: 0.42,
   widest: 0.42,

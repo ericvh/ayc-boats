@@ -19,6 +19,7 @@ export default {
   draft: 0.42,
   weight: 170,
   crew: { n: 2, kg: 72 },
+  phrf: { rating: 105, est: true, src: "US Sailing's Portsmouth number 72.6 (2017), by its conversion 6 x D-PN - 330" },
   kg: 0.45,
   cat: {
     c: 1.035,
