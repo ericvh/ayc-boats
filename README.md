@@ -1,7 +1,7 @@
 # Austin Yacht Club boats
 
 The boats that race at Austin Yacht Club on Lake Travis, as models for the [sailing simulator](https://github.com/ericvh/boats):
-39 of them, one design fleets, handicap boats from recent results, multihulls and dinghies. They work in the
+40 of them, one design fleets, handicap boats from recent results, multihulls and dinghies. They work in the
 web version and can be built into the Vision Pro app.
 
 ![Every boat, sailing in 12 knots](docs/fleet.jpg)
@@ -40,6 +40,7 @@ Speeds are the simulator's own, in 12 knots of true wind on flat water: at 60 de
 | J/29 | `j29` | 9.0 m | 6.7 kn | 6.9 kn |
 | Catalina 30 | `catalina30` | 9.1 m | 6.1 kn | 6.2 kn |
 | Hunter 30 | `hunter30` | 9.3 m | 6.3 kn | 6.4 kn |
+| Islander Bahama 30 | `bahama30` | 9.1 m | 6.2 kn | 6.3 kn |
 | Catalina 320 | `catalina320` | 9.9 m | 6.5 kn | 6.6 kn |
 | Beneteau First 36s7 | `first36s7` | 10.9 m | 7.0 kn | 7.1 kn |
 | Beneteau First 36.7 | `first367` | 10.9 m | 7.0 kn | 7.2 kn |
@@ -89,6 +90,7 @@ Speeds are the simulator's own, in 12 knots of true wind on flat water: at 60 de
 - **Beneteau Oceanis 38**: the results say only "Beneteau 38".
 - **J/29**: the masthead version with the outboard rudder. The results do not say which theirs is.
 - **Hunter 30**: the first one, from the 1970s. The results do not give the year.
+- **Islander Bahama 30**: the fin keel, with a wheel. She is traced from the builder's profile and plan; the Islander 30 and 30 Mk II are other boats.
 - **Nacra 5.5**: sailed as a sloop. Some at the club sail with the mainsail alone.
 - **"Beneteau 28"** in the results is not modelled, because it is not clear which boat it is.
 

@@ -166,6 +166,17 @@
    ]
   },
   {
+   "id": "bahama30",
+   "name": "Islander Bahama 30",
+   "dir": "boats/bahama30",
+   "files": [
+    "boat.js",
+    "detail.js",
+    "polars.js",
+    "sailing.js"
+   ]
+  },
+  {
    "id": "catalina320",
    "name": "Catalina 320",
    "dir": "boats/catalina320",
